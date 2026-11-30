@@ -41,7 +41,6 @@ for key, title, name in [
     banner(key, title, name+'.jpg')
 cover('mark',(512,512)).save(out/'gregsingularity.png',optimize=True)
 cover('core',(512,512)).save(out/'gregsingularity-core.png',optimize=True)
-cover('core',(256,256)).save(root/'addons/gtibd-core/resources/logo.png',optimize=True)
 cover('hero',(1672,941)).save(menu/'foundry.png',optimize=True)
 cover('space',(1672,941)).save(menu/'transfer.png',optimize=True)
 cover('mark',(128,128)).save(root/'pack/overrides/icon.png',optimize=True)
