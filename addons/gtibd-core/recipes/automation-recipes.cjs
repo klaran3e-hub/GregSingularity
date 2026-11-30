@@ -799,7 +799,27 @@ function automationRecipes(catalog) {
   consolidateMachineInputs(catalog,add);
   const disabled = new Set(remove);
   for (const id of disabled) delete add[id];
+  useCoreToolRecipes(catalog,add,disabled);
   return {add,remove:[...disabled],suppress_recycling:suppressRecycling};
+}
+
+// Core's own serializers replace KubeJS ingredient actions, so tool wear no longer depends on KubeJS.
+// This runs last because the machine routes above read kubejs:actions to leave tools out of inputs.
+function useCoreToolRecipes(catalog, add, disabled) {
+  const types = {'kubejs:shaped':'gregsingularity:tool_shaped', 'kubejs:shapeless':'gregsingularity:tool_shapeless'};
+  for (const [id, original] of Object.entries({...catalog.add, ...add})) {
+    if (!types[original.type] || disabled.has(id)) continue;
+    const {'kubejs:actions':actions = [], ...recipe} = add[id] ?? original;
+    recipe.type = types[original.type];
+    recipe.tool_actions = actions.map(action => {
+      const converted = {type:action.type, ingredient:action.filter_ingredient};
+      if (action.type === 'damage') converted.damage = action.damage ?? 1;
+      else if (action.type === 'replace') converted.result = action.item;
+      else if (action.type !== 'keep') throw Error('Unsupported KubeJS action '+action.type+' in '+id);
+      return converted;
+    });
+    add[id] = recipe;
+  }
 }
 
 module.exports = {automationRecipes};
