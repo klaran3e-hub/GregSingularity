@@ -4,3 +4,7 @@ enable_dungeon_loot = false
 [Villagers]
 addMechanicHouse = 0
 mechanicTrades = "PCB_BLUEPRINT"
+
+[Amadron]
+# Amadron would otherwise resell villager gear and enchanted books.
+numVillagerOffers = 0

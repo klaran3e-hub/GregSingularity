@@ -160,6 +160,13 @@ final class NativeRecipeCatalog {
                 recipes.add(entry.getKey(), entry.getValue());
                 removals.remove(new com.google.gson.JsonPrimitive(entry.getKey()));
             }
+            // Items whose recipes the patch rebuilt must not recycle into GTCEu's stock bill of materials.
+            if (patch.has("suppress_recycling")) {
+                var suppressed = catalog.getAsJsonArray("suppress_recycling");
+                for (var id : patch.getAsJsonArray("suppress_recycling")) {
+                    if (!suppressed.contains(id)) suppressed.add(id);
+                }
+            }
         }
     }
 

@@ -1,3 +1,4 @@
+const {progressionFixes} = require('./progression-fixes.cjs');
 const FLINT_FILE = 'gtceu:gregsingularity_stone_chisel';
 const FILES = 'gtceu:tools/crafting_files';
 const gs = name => 'gtceu:gregsingularity_' + name;
@@ -793,11 +794,12 @@ function automationRecipes(catalog) {
   resolveMachineConflicts(add,remove);
   reviewDecorationRecipes(catalog,add);
   addHarvesters(add);
+  const suppressRecycling = progressionFixes(catalog,add,remove);
   shareLvCircuitInputs(catalog,add);
   consolidateMachineInputs(catalog,add);
   const disabled = new Set(remove);
   for (const id of disabled) delete add[id];
-  return {add,remove:[...disabled]};
+  return {add,remove:[...disabled],suppress_recycling:suppressRecycling};
 }
 
 module.exports = {automationRecipes};

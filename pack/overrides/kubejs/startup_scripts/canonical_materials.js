@@ -39,4 +39,7 @@ GTCEuStartupEvents.materialModification(() => {
   ;[materials.Gold, materials.Copper, materials.Lead, materials.Silver, materials.Nickel, materials.Electrum, materials.Uranium238].forEach(material => {
     if (!material.hasFlag(flags.GENERATE_ROD)) material.addFlags(flags.GENERATE_ROD)
   })
+  // The GT-- EV neutron accelerator is assembled from magnetic iron plates.
+  const magneticIron = materials.get('magnetic_iron')
+  if (magneticIron != null && !magneticIron.hasFlag(flags.GENERATE_PLATE)) magneticIron.addFlags(flags.GENERATE_PLATE)
 })
