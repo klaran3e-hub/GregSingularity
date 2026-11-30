@@ -433,7 +433,7 @@ const tierValue = new Map(shelves.map(([chapter], index) => [chapter, Math.min(1
 
 // Early side chapters run alongside the start and steam shelves, so they pay like the start shelf.
 // At 5 tokens a quest, woodworking and drawers alone used to fund every steam machine in the shop.
-export const sideChapters = new Set(['woodworking', 'drawers', 'masonry', 'forestry', 'gregcrops', 'railway']);
+export const sideChapters = new Set(['woodworking', 'drawers', 'forestry', 'gregcrops', 'railway']);
 export const sideChapterBase = 1;
 export const otherChapterBase = 5;
 // A machine or part from an industrial offer is sold only after the player obtained one in its chapter.

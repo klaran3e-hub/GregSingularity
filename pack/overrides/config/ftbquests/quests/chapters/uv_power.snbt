@@ -6,7 +6,7 @@
   icon: "gtceu:gregsingularity_uv_commissioning_report",
   title: "UV",
   id: "4EB8138E5258158E",
-  order_index: 9,
+  order_index: 11,
   quest_links: [],
   images: [
     {

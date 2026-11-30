@@ -6,7 +6,7 @@
   icon: "gtceu:gregsingularity_reclaim_reclamation_certificate",
   title: "Регенерация",
   id: "43A88D4425C41E02",
-  order_index: 11,
+  order_index: 14,
   quest_links: [],
   images: [
     {

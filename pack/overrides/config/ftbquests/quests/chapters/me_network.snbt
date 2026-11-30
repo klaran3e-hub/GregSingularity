@@ -2,11 +2,11 @@
   default_hide_dependency_lines: true,
   default_quest_shape: "",
   filename: "me_network",
-  group: "468EF37A10F16FBE",
+  group: "49C57C767912BC15",
   icon: "ae2:controller",
   title: "AE2",
   id: "4743A75391EE8955",
-  order_index: 14,
+  order_index: 5,
   quest_links: [],
   images: [
     {

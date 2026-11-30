@@ -6,7 +6,7 @@
   icon: "gtceu:gregsingularity_post_uv_operations_certificate",
   title: "Эксплуатация после UV",
   id: "4FA9B89ED1A1E937",
-  order_index: 10,
+  order_index: 13,
   quest_links: [],
   images: [
     {

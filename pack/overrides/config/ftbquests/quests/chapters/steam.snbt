@@ -1,12 +1,12 @@
 {
-  default_hide_dependency_lines: true,
+  default_hide_dependency_lines: false,
   default_quest_shape: "",
   filename: "steam",
   group: "49C57C767912BC15",
   icon: "gtceu:lp_steam_solid_boiler",
   title: "Паровой век",
   id: "44EDC4A9FA1CF254",
-  order_index: 1,
+  order_index: 2,
   quest_links: [],
   images: [
     {

@@ -6,7 +6,7 @@
   icon: "gtceu:gregsingularity_zpm_commissioning_report",
   title: "ZPM",
   id: "40982894BEC49CD0",
-  order_index: 8,
+  order_index: 10,
   quest_links: [],
   images: [
     {

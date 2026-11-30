@@ -1,12 +1,12 @@
 {
-  default_hide_dependency_lines: true,
+  default_hide_dependency_lines: false,
   default_quest_shape: "",
   filename: "masonry",
-  group: "468EF37A10F16FBE",
+  group: "49C57C767912BC15",
   icon: "minecraft:stonecutter",
   title: "Камень и стекло",
   id: "4F1646F95F4E803F",
-  order_index: 17,
+  order_index: 1,
   quest_links: [],
   images: [
     {
@@ -39,7 +39,7 @@
         {
           type: "item",
           item: "gtceu:gregsingularity_factory_token",
-          count: 1,
+          count: 5,
           id: "4C3F921049144031"
         }
       ]
@@ -65,7 +65,7 @@
         {
           type: "item",
           item: "gtceu:gregsingularity_factory_token",
-          count: 1,
+          count: 5,
           id: "44DDB1700442E364"
         }
       ]
@@ -91,7 +91,7 @@
         {
           type: "item",
           item: "gtceu:gregsingularity_factory_token",
-          count: 1,
+          count: 5,
           id: "45FB5D58866F05BC"
         }
       ]
@@ -118,7 +118,7 @@
         {
           type: "item",
           item: "gtceu:gregsingularity_factory_token",
-          count: 1,
+          count: 5,
           id: "4E1E4CEEAE32824E"
         }
       ]
@@ -145,7 +145,7 @@
         {
           type: "item",
           item: "gtceu:gregsingularity_factory_token",
-          count: 1,
+          count: 5,
           id: "4B806A2106C890CD"
         }
       ]
@@ -172,7 +172,7 @@
         {
           type: "item",
           item: "gtceu:gregsingularity_factory_token",
-          count: 1,
+          count: 5,
           id: "4DF84AC6A03AAE65"
         }
       ]
@@ -199,7 +199,7 @@
         {
           type: "item",
           item: "gtceu:gregsingularity_factory_token",
-          count: 1,
+          count: 5,
           id: "4F7E5198C24D9965"
         }
       ]
@@ -225,7 +225,7 @@
         {
           type: "item",
           item: "gtceu:gregsingularity_factory_token",
-          count: 1,
+          count: 5,
           id: "4ADC9ED24173D20F"
         }
       ]
@@ -252,7 +252,7 @@
         {
           type: "item",
           item: "gtceu:gregsingularity_factory_token",
-          count: 1,
+          count: 5,
           id: "4F8144D517F951E5"
         }
       ]
@@ -278,7 +278,7 @@
         {
           type: "item",
           item: "gtceu:gregsingularity_factory_token",
-          count: 1,
+          count: 5,
           id: "4EFBD46339C4BDBC"
         }
       ]
@@ -304,7 +304,7 @@
         {
           type: "item",
           item: "gtceu:gregsingularity_factory_token",
-          count: 1,
+          count: 5,
           id: "49E68686324E2032"
         }
       ]
@@ -330,7 +330,7 @@
         {
           type: "item",
           item: "gtceu:gregsingularity_factory_token",
-          count: 1,
+          count: 5,
           id: "42C926B44EDA7F35"
         }
       ]
@@ -357,7 +357,7 @@
         {
           type: "item",
           item: "gtceu:gregsingularity_factory_token",
-          count: 1,
+          count: 5,
           id: "47611E23793ACD42"
         }
       ]
@@ -384,7 +384,7 @@
         {
           type: "item",
           item: "gtceu:gregsingularity_factory_token",
-          count: 1,
+          count: 5,
           id: "4BE58098F3F3B3A2"
         }
       ]
@@ -411,7 +411,7 @@
         {
           type: "item",
           item: "gtceu:gregsingularity_factory_token",
-          count: 1,
+          count: 5,
           id: "42FECC3B19E0ED95"
         }
       ]
@@ -438,7 +438,7 @@
         {
           type: "item",
           item: "gtceu:gregsingularity_factory_token",
-          count: 1,
+          count: 5,
           id: "4367A45688DD0404"
         }
       ]
@@ -465,7 +465,7 @@
         {
           type: "item",
           item: "gtceu:gregsingularity_factory_token",
-          count: 1,
+          count: 5,
           id: "45EE262012C412DB"
         }
       ]
@@ -492,7 +492,7 @@
         {
           type: "item",
           item: "gtceu:gregsingularity_factory_token",
-          count: 1,
+          count: 5,
           id: "4AC3A1EB23C5BFD4"
         }
       ]
@@ -519,7 +519,7 @@
         {
           type: "item",
           item: "gtceu:gregsingularity_factory_token",
-          count: 1,
+          count: 5,
           id: "42D32B67821B97DE"
         }
       ]
@@ -546,7 +546,7 @@
         {
           type: "item",
           item: "gtceu:gregsingularity_factory_token",
-          count: 1,
+          count: 5,
           id: "4C70C0232AB7E977"
         }
       ]
@@ -573,7 +573,7 @@
         {
           type: "item",
           item: "gtceu:gregsingularity_factory_token",
-          count: 1,
+          count: 5,
           id: "44A3E4C6779F6D48"
         }
       ]
@@ -600,7 +600,7 @@
         {
           type: "item",
           item: "gtceu:gregsingularity_factory_token",
-          count: 1,
+          count: 5,
           id: "410D82DC8CA67D61"
         }
       ]
@@ -627,7 +627,7 @@
         {
           type: "item",
           item: "gtceu:gregsingularity_factory_token",
-          count: 1,
+          count: 5,
           id: "4329F58AAA979042"
         }
       ]
@@ -654,7 +654,7 @@
         {
           type: "item",
           item: "gtceu:gregsingularity_factory_token",
-          count: 1,
+          count: 5,
           id: "480300C031974090"
         }
       ]

@@ -6,7 +6,7 @@
   icon: "gtceu:gregsingularity_ev_commissioning_report",
   title: "EV",
   id: "4DAF76623397E938",
-  order_index: 5,
+  order_index: 7,
   quest_links: [],
   images: [
     {
