@@ -36,15 +36,12 @@
     concurrent: { seconds: 120, lots: 4, next: 'concurrent_repeat', record: 'concurrent_record', overlap: true },
     concurrent_repeat: { seconds: 120, lots: 4, next: 'complete', record: 'repeat_load_record', overlap: true }
   }
-  const names = {
-    primary: 'основной накопитель', reserve: 'резервный накопитель',
-    steel: 'линия стали', polymer: 'линия полимера', logic: 'линия электроники',
-    black_start: 'Холодный пуск', normal_one: 'Работа от основной сети',
-    outage: 'Первый провал питания', normal_two: 'Первое восстановление питания',
-    outage_repeat: 'Повторный провал питания', normal_three: 'Второе восстановление питания',
-    concurrent: 'Совместная нагрузка трёх линий', concurrent_repeat: 'Повторная совместная нагрузка',
-    complete: 'Смена принята'
-  }
+  // A message is a lang key plus arguments, which may be messages themselves. Reasons are kept in the shift
+  // state as JSON, so each player reads them in their own language.
+  const msg = function (key) { return { k: 'gregsingularity.final.' + key, a: Array.prototype.slice.call(arguments, 1) } }
+  const names = {}
+  ;['primary', 'reserve', 'steel', 'polymer', 'logic'].forEach(role => { names[role] = msg('name.' + role) })
+  Object.keys(phases).concat(['complete']).forEach(phase => { names[phase] = msg('phase.' + phase) })
   const MetaMachine = Java.loadClass('com.gregtechceu.gtceu.api.machine.MetaMachine')
   const GTCapabilityHelper = Java.loadClass('com.gregtechceu.gtceu.api.capability.GTCapabilityHelper')
   const ItemHandlerHelper = Java.loadClass('net.minecraftforge.items.ItemHandlerHelper')
@@ -61,14 +58,51 @@
   const clock = String(UUID.randomUUID())
   let ticks = 0
 
+  function text(message) {
+    if (message === null || message === undefined) return Text.of('')
+    if (typeof message !== 'object' || message.k === undefined) {
+      let raw = String(message)
+      if (raw.charAt(0) === '{') {
+        try { return text(JSON.parse(raw)) } catch (error) { }
+      }
+      return Text.of(raw)
+    }
+    let args = message.a.map(arg => typeof arg === 'object' ? text(arg) : String(arg))
+    if (args.length === 0) return Text.translate(message.k)
+    if (args.length === 1) return Text.translate(message.k, args[0])
+    if (args.length === 2) return Text.translate(message.k, args[0], args[1])
+    return Text.translate(message.k, args[0], args[1], args[2])
+  }
   function tell(player, message) {
-    player.tell(Text.of('[GregSingularity] ' + message))
+    player.tell(Text.of('[GregSingularity] ').append(text(message)))
+  }
+  function reasonValue(message) {
+    return message ? JSON.stringify(message) : ''
+  }
+  // The shift belongs to the player's FTB team: teammates share bindings, progress and records.
+  const teamsApi = Platform.isLoaded('ftbteams') ? Java.loadClass('dev.ftb.mods.ftbteams.api.FTBTeamsAPI') : null
+  function owner(player) {
+    if (teamsApi != null) {
+      let api = teamsApi.api()
+      if (api.isManagerLoaded()) {
+        let team = api.getManager().getTeamForPlayer(player).orElse(null)
+        if (team != null) return 'team:' + team.getId()
+      }
+    }
+    return 'player:' + player.uuid
   }
   function stateOf(player) {
+    const shifts = player.server.persistentData.getCompound(rootKey)
+    const key = owner(player)
+    if (shifts.contains(key)) return shifts.getCompound(key)
+    // Shifts started before team storage were kept on the player.
     return player.persistentData.getCompound(rootKey)
   }
   function store(player, state) {
-    player.persistentData.put(rootKey, state)
+    const data = player.server.persistentData
+    const shifts = data.getCompound(rootKey)
+    shifts.put(owner(player), state)
+    data.put(rootKey, shifts)
   }
   function position(state, role) {
     const point = state.getCompound(role)
@@ -82,22 +116,22 @@
     site.archives = {}
     for (let index = 0; index < roles.length; index++) {
       let role = roles[index]
-      if (!state.contains(role)) return { reason: 'Привяжи ' + names[role] + '.' }
+      if (!state.contains(role)) return { reason: msg('reason.bind', names[role]) }
       let pos = position(state, role)
-      if (!level.hasChunkAt(pos)) return { reason: 'Ожидание загруженных чанков.' }
+      if (!level.hasChunkAt(pos)) return { reason: msg('reason.chunks') }
       let machine = MetaMachine.getMachine(level, pos)
       if (machine == null || String(machine.getDefinition().getId()) !== blocks[role] ||
           String(level.getBlockEntity(pos).getPersistentData().getString(bindingKey)) !== token(state, role)) {
-        return { reason: 'Потеряна привязка: ' + names[role] + '. Сбрось смену и привяжи новый блок.' }
+        return { reason: msg('reason.lost', names[role]) }
       }
       site[role] = machine
       if (production.includes(role)) {
         let archive = pos.below()
         if (String(level.getBlock(archive).id) !== 'minecraft:barrel') {
-          return { reason: 'Поставь бочку под станком: ' + names[role] + '.' }
+          return { reason: msg('reason.barrel', names[role]) }
         }
         let storage = GTCapabilityHelper.getItemHandler(level, archive, Direction.UP)
-        if (storage == null) return { reason: 'Недоступна выдача: ' + names[role] + '.' }
+        if (storage == null) return { reason: msg('reason.output', names[role]) }
         site.archives[role] = storage
       }
     }
@@ -109,7 +143,7 @@
   function bind(event, state) {
     const player = event.player
     if (state.getString('phase')) {
-      tell(player, 'Для перепривязки сначала сбрось текущую смену.')
+      tell(player, msg('rebind_reset'))
       return
     }
     const pos = event.block.getPos()
@@ -117,7 +151,7 @@
     let role = roles.find(name => blocks[name] === id)
     if (role === 'primary' && state.contains('primary') && !clickedPrimary(state, pos)) role = 'reserve'
     if (role !== 'primary' && (!state.contains('primary') || position(state, 'primary').distSqr(pos) > 2304)) {
-      tell(player, 'Сначала привяжи основной накопитель. Остальные блоки должны быть в пределах 48 блоков.')
+      tell(player, msg('bind_primary_first'))
       return
     }
     const holder = event.block.getEntity()
@@ -136,7 +170,7 @@
     entry.putString('token', marker)
     state.put(role, entry)
     store(player, state)
-    tell(player, 'Привязан ' + names[role] + ' [' + pos.getX() + ', ' + pos.getY() + ', ' + pos.getZ() + '].')
+    tell(player, msg('bound', names[role], pos.getX() + ', ' + pos.getY() + ', ' + pos.getZ()))
   }
   function countIn(inventory, id) {
     let count = 0
@@ -193,17 +227,17 @@
   }
   function arm(player, state, site) {
     if (!machinesReady(site)) {
-      tell(player, 'Выключи автовывод предметов на трёх станках. Подключай импорт ME к бочкам под ними.')
+      tell(player, msg('arm.auto_output'))
       return
     }
     if (!emptyBatterySlots(site)) {
-      tell(player, 'Убери аккумуляторы из трёх станков перед испытанием питания.')
+      tell(player, msg('arm.batteries'))
       return
     }
     if (site.primary.isWorkingEnabled() || site.reserve.isWorkingEnabled() ||
         Number(site.primary.energyContainer.getEnergyStored()) !== 0 ||
         Number(site.reserve.energyContainer.getEnergyStored()) < reserveStart) {
-      tell(player, 'Выключи оба накопителя. Основной должен быть пуст, резерв должен содержать от 3000000000 EU.')
+      tell(player, msg('arm.banks'))
       return
     }
     for (let index = 0; index < production.length; index++) {
@@ -211,21 +245,21 @@
       let machine = site[role]
       if (Number(machine.energyContainer.getEnergyStored()) !== 0 ||
           machine.recipeLogic.isActive() || machine.recipeLogic.getProgress() > 0 || !emptyExports(machine)) {
-        tell(player, 'Разряди буферы станков до нуля, останови старые циклы и освободи выходы.')
+        tell(player, msg('arm.buffers'))
         return
       }
     }
     const inventory = player.getInventory()
     if (countIn(inventory, item('backup_module')) < 1 ||
         cargo.some(id => countIn(inventory, item(id)) < coldCargo)) {
-      tell(player, 'Нужен модуль резерва и по шестнадцать грузовых партий из каждого измерения.')
+      tell(player, msg('arm.cargo'))
       return
     }
     cargo.forEach(id => consume(inventory, item(id), coldCargo))
     beginPhase(state, 'black_start')
     state.putInt('claimed', 0)
     store(player, state)
-    tell(player, 'Смена открыта. Включи только резерв и запусти три холодных линии.')
+    tell(player, msg('arm.open'))
   }
   function claim(player, state) {
     const mask = state.getInt('earned') & ~state.getInt('claimed')
@@ -235,7 +269,7 @@
       let entry = records[index]
       if ((mask & entry[1]) === 0) continue
       if (!inventory.add(Item.of(item(entry[0])))) {
-        tell(player, 'Для протокола нужно свободное место в инвентаре.')
+        tell(player, msg('claim.space'))
         return
       }
       state.putInt('claimed', state.getInt('claimed') | entry[1])
@@ -245,19 +279,20 @@
   function status(player, state, site) {
     const phase = state.getString('phase')
     if (!phase) {
-      tell(player, 'Привязано блоков: ' + roles.filter(role => state.contains(role)).length + '/5.')
+      tell(player, msg('status.bound', roles.filter(role => state.contains(role)).length + '/5'))
       return
     }
     const spec = phases[phase]
-    let summary = names[phase]
-    if (spec) summary += ' · ' + state.getInt('elapsed') + '/' + spec.seconds + ' с · партии ' +
-      production.map(role => state.getInt(role + '_count')).join('/') + ' из ' + spec.lots
+    const summary = text(names[phase] || String(phase))
+    const part = message => summary.append(Text.of(' · ')).append(text(message))
+    if (spec) part(msg('status.progress', state.getInt('elapsed') + '/' + spec.seconds,
+      production.map(role => state.getInt(role + '_count')).join('/'), spec.lots))
     const ready = state.getString('ready')
-    if (ready) summary += ' · ключом подтверди: ' + (names[ready] || ready)
+    if (ready) part(msg('status.confirm', names[ready] || String(ready)))
     const reason = site.reason || state.getString('reason')
-    if (reason) summary += ' · ' + reason
-    if (!site.reason) summary += ' · резерв ' + site.reserve.energyContainer.getEnergyStored() + ' EU'
-    tell(player, summary + '.')
+    if (reason) part(reason)
+    if (!site.reason) part(msg('status.reserve', String(site.reserve.energyContainer.getEnergyStored())))
+    player.tell(Text.of('[GregSingularity] ').append(summary))
   }
 
   function click(event) {
@@ -270,7 +305,7 @@
   function handleClick(event, id) {
     const player = event.player
     if (String(event.level.dimension) !== 'minecraft:overworld') {
-      tell(player, 'Пульт заводской смены работает в обычном мире.')
+      tell(player, msg('overworld_only'))
       return
     }
     const state = stateOf(player)
@@ -280,13 +315,13 @@
       return
     }
     if (!clickedPrimary(state, event.block.getPos())) {
-      tell(player, 'Используй предмет на основном накопителе.')
+      tell(player, msg('use_on_primary'))
       return
     }
     const phase = state.getString('phase')
     if (id === item('backup_module') && crouch) {
       if (phase === 'complete' && (state.getInt('earned') & ~state.getInt('claimed')) !== 0) {
-        tell(player, 'Сначала получи все протоколы пультом. Затем можно открыть новую смену.')
+        tell(player, msg('reset.claim_first'))
         return
       }
       state.putString('phase', '')
@@ -296,7 +331,7 @@
       state.putInt('claimed', 0)
       clearWindows(state)
       store(player, state)
-      tell(player, 'Смена сброшена. Привязки сохранены, принятые грузы использованы.')
+      tell(player, msg('reset.done'))
       return
     }
     const site = readSite(event.level, state)
@@ -324,18 +359,18 @@
       return
     }
     if (phases[ready].emergency && ready !== 'black_start' && Number(site.reserve.energyContainer.getEnergyStored()) < reserveOutage) {
-      tell(player, 'Перед аварийной проверкой заряди резерв до 9000000000 EU.')
+      tell(player, msg('reserve_charge'))
       return
     }
     if (phases[ready].overlap && (!archivesClear(site) || production.some(role =>
       site[role].recipeLogic.isActive() || site[role].recipeLogic.getProgress() > 0))) {
-      tell(player, 'Останови три станка и освободи их выходы перед совместным испытанием.')
+      tell(player, msg('overlap_stop'))
       return
     }
     beginPhase(state, ready)
     state.putString('reason', '')
     store(player, state)
-    tell(player, names[ready] + '. Пульт засчитает секунды после переключения источника.')
+    tell(player, msg('phase_started', names[ready]))
   }
   function hasCoolantOutputSpace(machine) {
     const coolant = Fluid.of('kubejs:final_return_coolant', 3200)
@@ -463,9 +498,8 @@
     if (!valid || batteryFault || feedFault) {
       clearWindows(state)
       if (exportsControlled) production.forEach(role => collect(state, role, site[role], site.archives[role], 0, false))
-      state.putString('reason', batteryFault ? 'Пауза. Убери аккумуляторы из трёх станков.' : feedFault
-        ? 'Пауза. Подключи три станка к выбранному накопителю кабелями GT. Отключи сторонние источники от линий.'
-        : 'Пауза. Проверь переключатели, входы и выдачу выбранного накопителя.')
+      state.putString('reason', reasonValue(batteryFault ? msg('pause.batteries') : feedFault
+        ? msg('pause.feed') : msg('pause.switches')))
       return
     }
     var machineInput = production.reduce((sum, role) => sum + Number(site[role].energyContainer.getInputPerSec()), 0)
@@ -537,12 +571,12 @@
       phase === 'black_start' ? !state.getBoolean(role + '_seen') : state.getInt(role + '_count') < spec.lots)) {
       var archiveWait = exportsCleared ? 0 : state.getInt('archiveWait') + 1
       state.putInt('archiveWait', Math.min(archiveWait, maxArchiveWait))
-      state.putString('reason', archiveWait >= maxArchiveWait ? 'Проверь свободное место в бочках выдачи и выходы станков.' :
-        simultaneous && elapsed >= spec.seconds ? 'Ожидание выдачи подтверждённых партий трёх линий.' :
-        !hasCoolantOutputSpace(site.polymer) ? 'Отведи возвратный теплоноситель из выходного бака реактора.' :
-        !measured ? 'Пауза. Недостаточная выдача выбранного накопителя.' :
-          !eligible ? 'Стабилизация показаний питания.' : simultaneous && !together && elapsed < spec.seconds ?
-          'Все три линии должны работать одновременно без остановок.' : !working ? 'Жду работающую линию партии UV.' : '')
+      state.putString('reason', reasonValue(archiveWait >= maxArchiveWait ? msg('wait.archive') :
+        simultaneous && elapsed >= spec.seconds ? msg('wait.lots') :
+        !hasCoolantOutputSpace(site.polymer) ? msg('wait.coolant') :
+        !measured ? msg('pause.output') :
+          !eligible ? msg('wait.stabilise') : simultaneous && !together && elapsed < spec.seconds ?
+          msg('wait.together') : !working ? msg('wait.working') : null))
       return
     }
 
@@ -551,14 +585,18 @@
     if (spec.record) state.putInt('earned', state.getInt('earned') | award[spec.record])
     if (spec.next === 'complete') {
       state.putString('phase', 'complete')
-      tell(player, 'Смена принята. Получи протокол правой кнопкой с пультом на основном накопителе.')
+      tell(player, msg('accepted'))
     } else {
       state.putString('ready', spec.next)
-      tell(player, 'Этап принят. Подтверди следующий этап ключом на основном накопителе.')
+      tell(player, msg('stage_accepted'))
     }
   }
+  function nearFactory(player) {
+    const state = stateOf(player)
+    return String(player.level.dimension) === 'minecraft:overworld' && state.contains('primary') &&
+      player.getDistanceSq(position(state, 'primary')) <= 4096
+  }
   function sample(player, now) {
-    if (player instanceof FakePlayer || !player.isAlive()) return
     var state = stateOf(player)
     var phase = state.getString('phase')
     if (!phases[phase] || state.getString('ready')) return
@@ -583,10 +621,10 @@
     state.putLong('lastSample', now)
     state.putLong('lastWorldTick', gameTime)
     var site = String(level.dimension) === 'minecraft:overworld' && state.contains('primary') &&
-      player.getDistanceSq(position(state, 'primary')) <= 4096 ? readSite(level, state) : { reason: 'Пауза. Вернись к заводу.' }
+      player.getDistanceSq(position(state, 'primary')) <= 4096 ? readSite(level, state) : { reason: msg('pause.away') }
     if (site.reason) {
       clearWindows(state)
-      state.putString('reason', site.reason)
+      state.putString('reason', reasonValue(site.reason))
     } else {
       countSecond(player, state, phase, site)
     }
@@ -596,6 +634,14 @@
   ;[bankId, blocks.steel, blocks.polymer, blocks.logic].forEach(id => BlockEvents.rightClicked(id, click))
   ServerEvents.tick(event => {
     ticks++
-    if (ticks % 20 === 0) event.server.players.forEach(player => sample(player, ticks))
+    if (ticks % 20 !== 0) return
+    // One sample per team and second, taken from a teammate at the factory when one is there.
+    const chosen = {}
+    event.server.players.forEach(player => {
+      if (player instanceof FakePlayer || !player.isAlive()) return
+      let key = owner(player)
+      if (!chosen[key] || nearFactory(player) && !nearFactory(chosen[key])) chosen[key] = player
+    })
+    Object.keys(chosen).forEach(key => sample(chosen[key], ticks))
   })
 })()
