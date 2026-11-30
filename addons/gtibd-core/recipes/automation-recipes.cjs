@@ -619,14 +619,29 @@ function balanceRecipes(catalog, add, remove) {
     machineItem('gtceu:tin_plate', 2), machineItem('minecraft:glass_pane'), machineItem('gtceu:rubber_plate')
   ], item('gtceu:universal_fluid_cell'), 120, 24);
 
-  // Rubber sheets come from liquid rubber (LV chemical reactor, then the fluid solidifier or cutter). The only
-  // other source is this deliberately poor bootstrap: three sticky resin per sheet, against three sheets per resin
-  // through the reactor. It exists so the first tin cables, and with them the reactor, can be built.
-  add['zero_shift:alloy_smelter/workshop/cure_rubber_sheets'] = route('alloy_smelter', [
-    machineItem(gs('insulating_gum'), 6)
-  ], item('gtceu:rubber_plate'), 600, 4);
+  // Rubber sheets come only from liquid rubber (LV chemical reactor, then the fluid solidifier or cutter).
   remove.push('gtceu:alloy_smelter/rubber_sheet', 'gtceu:alloy_smelter/rubber_bar',
-    'gtceu:extruder/extrude_rubber_to_plate', 'gtceu:extruder/extrude_rubber_dust_to_plate');
+    'gtceu:extruder/extrude_rubber_to_plate', 'gtceu:extruder/extrude_rubber_dust_to_plate',
+    'zero_shift:alloy_smelter/workshop/cure_rubber_sheets');
+  // Before rubber, the first tin and red alloy cables are wrapped by hand in creosote-tarred cloth, as early
+  // GregTech did with cloth and string. Two strips and a string per cable; the assembler with liquid rubber is cheaper.
+  add['zero_shift:workshop/tar_cloth'] = {
+    type:'kubejs:shapeless', result:item(gs('tarred_cloth'), 3),
+    ingredients:[{item:'minecraft:white_carpet'}, {item:'minecraft:white_carpet'}, {item:'minecraft:white_carpet'},
+      {item:'gtceu:creosote_bucket'}],
+    'kubejs:actions':[{type:'replace', filter_ingredient:{item:'gtceu:creosote_bucket'}, item:item('minecraft:bucket')}]
+  };
+  add['zero_shift:chemical_bath/workshop/tar_cloth'] = {
+    ...route('chemical_bath', [machineItem('minecraft:white_carpet')], item(gs('tarred_cloth')), 200, 7),
+    inputs:{item:[machineItem('minecraft:white_carpet')], fluid:[fluidInput('gtceu:creosote', 250)]}
+  };
+  for (const metal of ['tin', 'red_alloy']) {
+    add['zero_shift:workshop/wrap_'+metal+'_cable_in_cloth'] = {
+      type:'minecraft:crafting_shapeless', category:'misc',
+      ingredients:[{item:'gtceu:'+metal+'_single_wire'}, {item:gs('tarred_cloth')}, {item:gs('tarred_cloth')}, {item:'minecraft:string'}],
+      result:item('gtceu:'+metal+'_single_cable')
+    };
+  }
 
   add['zero_shift:lv/wrap_tin_cable'] = {
     type:'minecraft:crafting_shapeless', category:'misc',

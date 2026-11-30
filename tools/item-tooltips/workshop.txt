@@ -4,6 +4,7 @@ retting_bundle|Погрузи связку в воду, чтобы размоч�
 retted_bundle|Расчеши вымоченные стебли ножом и отдели волокно.|Comb the soaked stalks with a knife to free the fibres.
 washed_fibre|Из чистых волокон плетут шнур и обмотку инструментов.|Twist the cleaned fibres into cord or tool bindings.
 fibre_cord|Стягивает деревянные соединения и кожаные мехи.|Lashes wooden joints and secures the leather bellows.
+tarred_cloth|Ткань, пропитанная креозотом. Две полосы и нить изолируют оловянный или красный провод.|Cloth soaked in creosote. Two strips and a string insulate a tin or red alloy wire.|Жидкая резина в сборщике выходит дешевле.|Liquid rubber in an Assembler is cheaper.
 tool_binding|Крепит рабочую часть инструмента к рукояти.|Binds a tool head to its handle.
 rough_slat|Из реек набирают столешницу верстака и стенки жёлоба.|Forms the workbench top and the sides of a washing trough.
 wooden_peg|Фиксирует шип в гнезде и соединяет детали жёлоба.|Pins a tenon in its socket and joins trough sections.

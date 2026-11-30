@@ -53,6 +53,7 @@ StartupEvents.registry('item', event => {
     'insulating_gum',
     'impregnated_fibre',
     'pressed_insulation',
+    'tarred_cloth',
     'tin_wire_blank',
     'copper_contact_strip',
     'circuit_laminate',

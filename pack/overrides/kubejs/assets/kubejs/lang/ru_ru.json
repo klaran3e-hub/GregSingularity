@@ -624,5 +624,6 @@
   "subtitles.kubejs.spaceport.launch_roar": "Рёв ракеты",
   "subtitles.kubejs.spaceport.clamp_release": "Шипят захваты стола",
   "subtitles.kubejs.spaceport.pad_alarm": "Сирена стартового стола",
-  "subtitles.kubejs.suit.oxygen_low": "Мало кислорода в скафандре"
+  "subtitles.kubejs.suit.oxygen_low": "Мало кислорода в скафандре",
+  "item.gtceu.gregsingularity_tarred_cloth": "Просмолённая ткань"
 }

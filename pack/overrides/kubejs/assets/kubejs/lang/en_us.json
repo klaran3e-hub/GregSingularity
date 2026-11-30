@@ -624,5 +624,6 @@
   "subtitles.kubejs.spaceport.launch_roar": "Rocket roars",
   "subtitles.kubejs.spaceport.clamp_release": "Pad clamps hiss",
   "subtitles.kubejs.spaceport.pad_alarm": "Launch pad alarm",
-  "subtitles.kubejs.suit.oxygen_low": "Suit oxygen low"
+  "subtitles.kubejs.suit.oxygen_low": "Suit oxygen low",
+  "item.gtceu.gregsingularity_tarred_cloth": "Tarred Cloth"
 }
