@@ -1,0 +1,4 @@
+{
+  "gui.pipio.filter.blacklist": "Blacklist: pass everything except these items",
+  "gui.pipio.filter.whitelist": "Whitelist: pass only these items"
+}
