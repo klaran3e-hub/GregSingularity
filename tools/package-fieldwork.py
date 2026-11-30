@@ -10,25 +10,33 @@ ROOT = Path(__file__).resolve().parents[1]
 PACK = ROOT / 'pack'
 # Core ships the KubeJS scripts. The pack keeps only its own assets and config under kubejs.
 SCRIPTS = ('server_scripts', 'startup_scripts', 'client_scripts')
+CORE_PROJECT = 1815128
+GREGCROPS_PROJECT = 1814088
 
 
-def package(core=None):
+def package(core=None, core_file_id=None):
     manifest = json.loads((PACK / 'manifest.json').read_text(encoding='utf-8'))
+    if core_file_id is not None:
+        # CurseForge upload: pin the approved Core file instead of embedding the JAR.
+        manifest['files'].append({'projectID': CORE_PROJECT, 'fileID': core_file_id, 'required': True, 'isLocked': False})
     revision = manifest['version'].removeprefix('fieldwork-')
-    core_pins = [entry for entry in manifest['files'] if entry['projectID'] == 1815128]
+    core_pins = [entry for entry in manifest['files'] if entry['projectID'] == CORE_PROJECT]
     if len(core_pins) > 1 or any(not entry['required'] or entry['fileID'] <= 0 for entry in core_pins):
         raise ValueError('Invalid CurseForge Core dependency')
     if bool(core_pins) == (core is not None):
         raise ValueError('Use either a CurseForge Core pin or --core with a local Core JAR')
-    output = ROOT / 'dist' / ('GregSingularity-' + revision)
+    name = 'GregSingularity-' + revision + ('-CurseForge' if core_file_id is not None else '')
+    output = ROOT / 'dist' / name
     output.mkdir(parents=True, exist_ok=True)
-    target = output / ('GregSingularity-' + revision + '.zip')
+    target = output / (name + '.zip')
     overrides = PACK / manifest['overrides']
     if any(p.name.lower().startswith(('gtibd-core-', 'gregsingularity-core-')) for p in (overrides / 'mods').glob('*.jar')):
         raise ValueError('Duplicate Core in overrides/mods')
-    # GregCrops is part of the default pack.
-    if len([p for p in (overrides / 'mods').glob('*.jar') if p.name.lower().startswith('gregcrops-')]) != 1:
-        raise ValueError('The pack needs exactly one GregCrops JAR in overrides/mods')
+    # GregCrops is part of the default pack: one CurseForge pin or one JAR in overrides/mods.
+    crops_jars = [p for p in (overrides / 'mods').glob('*.jar') if p.name.lower().startswith('gregcrops-')]
+    crops_pins = [entry for entry in manifest['files'] if entry['projectID'] == GREGCROPS_PROJECT and entry['required']]
+    if len(crops_jars) + len(crops_pins) != 1:
+        raise ValueError('The pack needs exactly one GregCrops pin or JAR')
     if core is not None:
         with ZipFile(core) as jar:
             if jar.testzip() is not None:
@@ -39,7 +47,7 @@ def package(core=None):
     with TemporaryDirectory(dir=output) as temp:
         archive = Path(temp) / target.name
         with ZipFile(archive, 'w', compression=ZIP_DEFLATED, compresslevel=6) as out:
-            out.write(PACK / 'manifest.json', 'manifest.json')
+            out.writestr('manifest.json', json.dumps(manifest, indent=2, ensure_ascii=False) + '\n')
             for entry in sorted(overrides.rglob('*')):
                 if not entry.is_file():
                     continue
@@ -67,5 +75,7 @@ def package(core=None):
 
 if __name__ == '__main__':
     parser = ArgumentParser()
-    parser.add_argument('--core', type=Path, help='Core JAR for a manifest without a CurseForge Core pin')
-    package(parser.parse_args().core)
+    parser.add_argument('--core', type=Path, help='Core JAR to embed for the GitHub profile')
+    parser.add_argument('--core-file-id', type=int, help='Approved CurseForge Core file to pin for the CurseForge upload')
+    args = parser.parse_args()
+    package(args.core, args.core_file_id)
