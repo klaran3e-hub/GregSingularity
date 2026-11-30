@@ -2908,7 +2908,7 @@
           id: "40E796FA0B8F5912",
           type: "item",
           item: "gtceu:polyethylene_plate",
-          count: 240
+          count: 120
         }
       ],
       rewards: [
@@ -4108,6 +4108,34 @@
           item: "gtceu:gregsingularity_factory_token",
           count: 18,
           id: "43E8CB4122EDEF1A"
+        },
+        {
+          type: "command",
+          command: "/title {p} subtitle {\"translate\":\"gregsingularity.finale.subtitle\",\"color\":\"gray\"}",
+          elevate_perms: true,
+          silent: true,
+          id: "4B80AD0AD93ADA37"
+        },
+        {
+          type: "command",
+          command: "/title {p} title {\"translate\":\"gregsingularity.finale.title\",\"color\":\"gold\"}",
+          elevate_perms: true,
+          silent: true,
+          id: "40664C822D3D0449"
+        },
+        {
+          type: "command",
+          command: "/tellraw @a {\"translate\":\"gregsingularity.finale.broadcast\",\"with\":[\"{p}\"],\"color\":\"gold\"}",
+          elevate_perms: true,
+          silent: true,
+          id: "4804455F2E48C25E"
+        },
+        {
+          type: "command",
+          command: "/playsound minecraft:ui.toast.challenge_complete master {p}",
+          elevate_perms: true,
+          silent: true,
+          id: "47BBE17B9BF2559C"
         }
       ]
     },

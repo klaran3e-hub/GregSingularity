@@ -137,7 +137,7 @@
           id: "47C416C81DC85F5A",
           type: "item",
           item: "gtceu:gregsingularity_uv_neutronium_coupon",
-          count: 576
+          count: 288
         }
       ],
       rewards: [
@@ -267,7 +267,7 @@
           id: "4A7745247C65CFF3",
           type: "item",
           item: "gtceu:gregsingularity_zpm_nether_isotope_salt",
-          count: 576
+          count: 288
         }
       ],
       rewards: [
@@ -397,7 +397,7 @@
           id: "493791C0FC25E266",
           type: "item",
           item: "gtceu:gregsingularity_zpm_end_heavy_concentrate",
-          count: 576
+          count: 288
         }
       ],
       rewards: [

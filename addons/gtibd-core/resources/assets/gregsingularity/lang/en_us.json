@@ -81,5 +81,8 @@
   "gregsingularity.final.wait.working": "Waiting for a running UV lot line.",
   "gregsingularity.final.accepted": "Shift accepted. Right-click the primary battery bank with the console to collect the record.",
   "gregsingularity.final.stage_accepted": "Stage accepted. Confirm the next stage with the key on the primary battery bank.",
-  "gregsingularity.forestry.permit_needed": "Bring the HV commissioning report to use Forestry equipment. One report opens it for your whole team."
+  "gregsingularity.forestry.permit_needed": "Bring the HV commissioning report to use Forestry equipment. One report opens it for your whole team.",
+  "gregsingularity.finale.title": "Main factory accepted",
+  "gregsingularity.finale.subtitle": "Singularity reached. The factory runs on its own.",
+  "gregsingularity.finale.broadcast": "%s has handed over the main factory. GregSingularity is complete."
 }

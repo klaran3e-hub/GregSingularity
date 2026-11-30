@@ -81,5 +81,8 @@
   "gregsingularity.final.wait.working": "Жду работающую линию партии UV.",
   "gregsingularity.final.accepted": "Смена принята. Получи протокол правой кнопкой с пультом на основном накопителе.",
   "gregsingularity.final.stage_accepted": "Этап принят. Подтверди следующий этап ключом на основном накопителе.",
-  "gregsingularity.forestry.permit_needed": "Для работы с оборудованием Forestry принеси протокол приёмки HV. Один протокол открывает его всей команде."
+  "gregsingularity.forestry.permit_needed": "Для работы с оборудованием Forestry принеси протокол приёмки HV. Один протокол открывает его всей команде.",
+  "gregsingularity.finale.title": "Главный завод принят",
+  "gregsingularity.finale.subtitle": "Сингулярность достигнута. Завод работает сам.",
+  "gregsingularity.finale.broadcast": "%s сдал главный завод. GregSingularity пройдена."
 }
