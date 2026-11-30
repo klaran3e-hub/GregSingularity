@@ -1,0 +1,13 @@
+{
+  "name": "Etching Acid",
+  "icon": "pneumaticcraft:etching_acid_bucket",
+  "category": "pneumaticcraft:manufacturing",
+  "advancement": "pneumaticcraft:pressure_chamber",
+  "pages": [
+    {
+      "type": "patchouli:spotlight",
+      "item": "pneumaticcraft:etching_acid_bucket",
+      "text": "Use a GregTech Chemical Reactor to make Etching Acid. Supply sulfuric acid, distilled water, salt dust and polyethylene plates. Pump the acid into the $(l:manufacturing/etching_tank)Etching Tank/$ to develop $(l:components/pcb)PCBs/$."
+    }
+  ]
+}

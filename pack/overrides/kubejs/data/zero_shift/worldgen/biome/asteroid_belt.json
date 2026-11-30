@@ -1,0 +1,31 @@
+{
+  "has_precipitation": false,
+  "temperature": -0.4,
+  "downfall": 0,
+  "effects": {
+    "fog_color": 8351577,
+    "sky_color": 8351577,
+    "water_color": 5531764,
+    "water_fog_color": 1648179
+  },
+  "spawners": {},
+  "spawn_costs": {},
+  "carvers": {
+    "air": []
+  },
+  "features": [
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [
+      "zero_shift:asteroid_belt_chalcopyrite",
+      "zero_shift:asteroid_belt_magnetite",
+      "zero_shift:asteroid_belt_cassiterite_sand",
+      "zero_shift:asteroid_belt_sphalerite",
+      "zero_shift:asteroid_belt_quartzite"
+    ]
+  ]
+}

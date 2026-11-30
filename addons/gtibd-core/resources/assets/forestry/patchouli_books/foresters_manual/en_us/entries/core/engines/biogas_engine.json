@@ -1,0 +1,28 @@
+{
+  "icon": "forestry:engine_biogas",
+  "name": "for.gui.book.patchouli.entry.core.engine.biogas",
+  "category": "forestry:engines",
+  "pages": [
+    {
+      "type": "patchouli:spotlight",
+      "item": "forestry:engine_biogas",
+      "text": "Want to get rid of your surplus saplings?$(br2)Too many milk buckets in your chests?$(br2)Use a biogas engine to power your tree farms!$(p)Find this item in JEI and press $(thing)R/$ to see the $(thing)GregTech Assembler/$ recipe (480 EU/t)."
+    },
+    {
+      "type": "text",
+      "text": "for.gui.book.patchouli.entry.core.engine.biogas2"
+    },
+    {
+      "type": "text",
+      "text": "for.gui.book.patchouli.entry.core.engine.biogas3"
+    },
+    {
+      "type": "text",
+      "text": "for.gui.book.patchouli.entry.core.engine.biogas4"
+    },
+    {
+      "type": "text",
+      "text": "for.gui.book.patchouli.entry.core.engine.biogas5"
+    }
+  ]
+}

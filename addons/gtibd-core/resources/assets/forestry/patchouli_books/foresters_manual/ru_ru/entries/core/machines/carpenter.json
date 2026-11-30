@@ -1,0 +1,16 @@
+{
+  "icon": "forestry:carpenter",
+  "name": "for.gui.book.patchouli.entry.core.machine.carpenter",
+  "category": "forestry:machines",
+  "pages": [
+    {
+      "type": "patchouli:spotlight",
+      "item": "forestry:carpenter",
+      "text": "Плотник аналогичен автоматическому столу создания из мода «Buildcraft», но у него есть набор конкретных рецептов. Например, вы не можете автоматически преобразовать камень в каменные кирпичи.$(p)Найдите предмет в JEI и нажмите $(thing)R/$. Выберите рецепт в категории «$(thing)Сборщик GregTech/$» (480 EU/т)."
+    },
+    {
+      "type": "text",
+      "text": "for.gui.book.patchouli.entry.core.machine.carpenter2"
+    }
+  ]
+}

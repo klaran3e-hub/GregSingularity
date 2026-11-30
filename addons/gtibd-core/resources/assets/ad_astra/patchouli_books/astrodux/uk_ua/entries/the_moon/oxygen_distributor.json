@@ -1,0 +1,30 @@
+{
+  "name": "Кисневий розповсюджувач",
+  "icon": "ad_astra:oxygen_distributor",
+  "sortnum": 2,
+  "category": "ad_astra:the_moon",
+  "pages": [
+    {
+      "type": "patchouli:spotlight",
+      "item": "ad_astra:oxygen_distributor",
+      "text": "Find this item in JEI and press $(thing)R/$ to see the $(thing)GregTech Assembler/$ recipe (480 EU/t)."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Seal the room with walls and an airlock. Supply GregTech oxygen through a fluid pipe and power through a GregTech cable. The distributor accepts up to 512 EU per packet at 1 A."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Check your cylinders in the Space tab before leaving the airlock. The cylinders are conserved in breathable areas."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Якщо у вашій будівлі є отвір, який спричиняє витік кисню, графічний інтерфейс розповсюджувача видасть попередження. Залатайте отвір, щоб уникнути непотрібного споживання енергії та кисню. Після цього ви можете безпечно зняти кисневе спорядження. Кожен кисневий розповсюджувач може підтримувати до 6000 блоків, що дозволяє побудувати космічну станцію або базу середнього розміру. Якщо вам потрібно більше, ви можете розмістити більше розповсюджувачів."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Вентиляція",
+      "text": "Усередині вашої, насиченої киснем, конструкції ви повинні забезпечити належну вентиляцію, щоб потік кисню не блокувався коли двері зачинені. Для цього між стінами можна створити проміжок в один блок або створити простір, що веде до розповсюджувача."
+    }
+  ]
+}

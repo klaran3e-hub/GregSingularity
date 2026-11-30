@@ -1,0 +1,12 @@
+{
+  "loader": "forge:obj",
+  "model": "kubejs:models/block/field_bloomery_lit.obj",
+  "automatic_culling": false,
+  "ambientocclusion": false,
+  "shade_quads": true,
+  "flip_v": true,
+  "emissive_ambient": true,
+  "textures": {
+    "particle": "kubejs:block/bloomery_masonry"
+  }
+}

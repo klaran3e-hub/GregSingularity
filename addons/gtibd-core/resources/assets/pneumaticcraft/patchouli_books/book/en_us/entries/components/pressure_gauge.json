@@ -1,0 +1,17 @@
+{
+  "name": "Pressure Gauge",
+  "icon": "pneumaticcraft:pressure_gauge",
+  "category": "pneumaticcraft:components",
+  "advancement": "pneumaticcraft:root",
+  "pages": [
+    {
+      "type": "text",
+      "text": "This is a crafting component for other devices. It has no use on its own."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "pneumaticcraft:pressure_gauge",
+      "text": "Find this item in JEI and press $(thing)R/$ to see the $(thing)GregTech Assembler/$ recipe (24 EU/t)."
+    }
+  ]
+}

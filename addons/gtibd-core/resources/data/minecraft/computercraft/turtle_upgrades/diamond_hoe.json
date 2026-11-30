@@ -1,0 +1,5 @@
+{
+  "type": "computercraft:tool",
+  "breakable": "computercraft:turtle_hoe_harvestable",
+  "item": "gtceu:diamond_hoe"
+}

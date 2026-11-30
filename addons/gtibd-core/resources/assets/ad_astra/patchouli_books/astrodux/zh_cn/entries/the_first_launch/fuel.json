@@ -1,0 +1,20 @@
+{
+  "name": "燃油",
+  "icon": "ad_astra:fuel_bucket",
+  "sortnum": 4,
+  "category": "ad_astra:the_first_launch",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "先别急着发射。要成功上天，你需要给火箭加满燃料。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Combine diesel and refinery gas in a GregTech Chemical Reactor with cracking catalyst. Distill the stabilized blend in an HV Distillery with a heat exchange core."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Load the finished fuel into the rocket. Use JEI to check ingredients and voltage. Later rockets use their own fuels."
+    }
+  ]
+}

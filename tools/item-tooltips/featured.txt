@@ -1,0 +1,21 @@
+# A section defines the short classification. Each item has RU/EN use, then optional RU/EN handling instructions.
+@Проводная сеть · CC:Tweaked|Wired network · CC:Tweaked
+computercraft:cable|Соединяет проводные модемы CC:Tweaked с компьютерами и периферией.|Connects CC:Tweaked wired modems so computers can access networked peripherals.|Для сети ME используй кабель из Applied Energistics 2.|Use an Applied Energistics 2 cable for an ME network.
+@Горное дело · Медь|Mining · Copper
+copper_mining_hammer|Снимает слой породы 3×3 глубиной в один блок.|Mines a 3×3 face one block deep.|Присядь, чтобы добыть один блок.|Sneak to mine a single block.
+@Квантовая память · ZPM|Quantum storage · ZPM
+zpm_storage_backplane|Плата памяти квантовых сундуков и резервуаров ZPM и UV.|Memory board for ZPM and UV quantum chests and tanks.|Два компонента AE2 по 256k дают две готовые платы.|Two 256k AE2 components make a pair of boards.
+@Грузовая ракета · UV|Cargo rocket · UV
+gtibd_core:freighter|Доставляет груз на Титан и его орбиту.|Carries cargo to Titan and its orbit.|Заправляется лётной матрицей «Титан».|Refuel with Titan Flight Matrix.
+@Межпланетная ракета · ZPM|Transfer rocket · ZPM
+gtibd_core:courier|Доставляет экспедицию на Европу.|Carries an expedition to Europa.|Заправляется перелётной средой «Европа».|Refuel with Europa Transfer Medium.
+@Геодезическая ракета · LuV|Survey rocket · LuV
+gtibd_core:surveyor|Доставляет экспедицию к соляным жилам Цереры.|Carries a survey team to the salt seams on Ceres.|Заправляется геодезическим топливом.|Refuel with Survey Propellant.
+@Обогащение · Марс · EV|Ore processing · Mars · EV
+mill_mars_heavy|Выщелачивается с сырым острумом в реакторе на Марсе.|Leach with raw ostrum in a chemical reactor on Mars.|На одну порцию нужно 625 мБ серной кислоты.|One batch takes 625 mB of sulfuric acid.
+@Складирование|Storage
+storagedrawers:gregsingularity_drawer_cartridge|Вставка для ящиков Storage Drawers.|A cartridge for Storage Drawers.|Серийный маршрут — сборщик LV, 24 EU/т.|Batch route: LV Assembler, 24 EU/t.
+@Огнеупоры|Refractories
+gtceu:gregsingularity_fired_refractory_liner|Обожжённая вставка для высокотемпературных узлов.|A fired lining for high-temperature assemblies.|Обжиг в печи или плавильне сплавов MV, 96 EU/т.|Fire in a furnace or an MV Alloy Smelter, 96 EU/t.
+@Камера давления · MV|Pressure chamber · MV
+pneumaticcraft:gregsingularity_mv_energy_hatch|Заменяет воздушный клапан. Подведи кабель GregTech к наружной стороне.|Replaces the air valve. Connect a GregTech cable to its outer face.|Сборщик MV · 96 EU/т. Вход люка до 128 В и 2 А.|MV Assembler · 96 EU/t. Hatch input up to 128 V and 2 A.

@@ -1,0 +1,12 @@
+{
+  "iris.keybind.wireframe": "Каркасный режим (одиночная игра)",
+  "iris.load.failure.generic": "Emberlens не удалось загрузить шейдеры. Сообщите об ошибке разработчикам Emberlens. ",
+  "iris.load.failure.shader": "Не удалось загрузить набор шейдеров. Сообщите об ошибке его автору. ",
+  "options.iris.colorSpace": "Цветовое пространство",
+  "options.iris.colorSpace.sodium_tooltip": "Преобразует изображение после работы шейдеров. Если не уверены, оставьте sRGB.",
+  "options.iris.shadowInterval": "Интервал обновления теней",
+  "options.iris.shadowInterval.everyFrame": "Каждый кадр",
+  "options.iris.shadowInterval.everyNFrames": "Каждые %s кадр.",
+  "options.iris.shadowInterval.sodium_tooltip": "Чем реже пересчитываются тени, тем ниже нагрузка на GPU и заметнее отставание теней от камеры и движущихся объектов.",
+  "options.iris.shadowInterval.tooltip": "Определяет, как часто пересчитываются тени. Пересчёт каждый кадр даёт самый точный результат и сильнее нагружает видеокарту. При большем интервале карта теней используется повторно, что может повысить FPS, но тени будут отставать от камеры и движущихся объектов."
+}

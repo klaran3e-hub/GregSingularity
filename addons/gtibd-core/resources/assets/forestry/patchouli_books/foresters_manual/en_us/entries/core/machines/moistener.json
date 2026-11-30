@@ -1,0 +1,12 @@
+{
+  "icon": "forestry:moistener",
+  "name": "for.gui.book.patchouli.entry.core.machine.moistener",
+  "category": "forestry:machines",
+  "pages": [
+    {
+      "type": "patchouli:spotlight",
+      "item": "forestry:moistener",
+      "text": "Moisteners are used to produce mycelium from wheat, seeds and water for use in mushroom farms. They can also be used to create mossy cobblestone and mossy stone bricks.$(br)Moisteners work best in dark locations.$(p)Find this item in JEI and press $(thing)R/$ to see the $(thing)GregTech Assembler/$ recipe (480 EU/t)."
+    }
+  ]
+}

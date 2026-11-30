@@ -1,0 +1,5 @@
+{
+  "type": "computercraft:tool",
+  "breakable": "computercraft:turtle_shovel_harvestable",
+  "item": "gtceu:diamond_shovel"
+}

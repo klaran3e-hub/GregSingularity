@@ -1,0 +1,7 @@
+{
+  "gui.ae2insertexportcard.blacklist": "Чёрный список",
+  "gui.ae2insertexportcard.whitelist": "Белый список",
+  "item.ae2insertexportcard.export_card": "Карта вывода",
+  "item.ae2insertexportcard.insert_card": "Карта ввода",
+  "itemGroup.ae2insertexportcard": "Карты ввода и вывода AE2"
+}

@@ -1,0 +1,12 @@
+{
+  "icon": "forestry:centrifuge",
+  "name": "for.gui.book.patchouli.entry.core.machine.centrifuge",
+  "category": "forestry:machines",
+  "pages": [
+    {
+      "type": "patchouli:spotlight",
+      "item": "forestry:centrifuge",
+      "text": "Центрифуга — это машина, задача которой заключается в извлечении продуктов пчеловодства из их сот.$(p)Найдите предмет в JEI и нажмите $(thing)R/$. Выберите рецепт в категории «$(thing)Сборщик GregTech/$» (480 EU/т)."
+    }
+  ]
+}

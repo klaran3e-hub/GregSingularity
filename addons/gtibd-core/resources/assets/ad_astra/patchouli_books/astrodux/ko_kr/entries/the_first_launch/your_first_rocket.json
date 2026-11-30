@@ -1,0 +1,30 @@
+{
+  "name": "당신의 첫 번째 로켓",
+  "icon": "ad_astra:nasa_workbench",
+  "sortnum": 1,
+  "category": "ad_astra:the_first_launch",
+  "pages": [
+    {
+      "type": "patchouli:spotlight",
+      "title": "NASA 제작대",
+      "item": "ad_astra:nasa_workbench",
+      "text": "로켓을 만들기 위해서는 먼저 노즈콘, 날개, 탱크, 금속판, 엔진 등을 모아야 합니다. 재료를 모은 다음 로켓 전용으로 특별 설계된 NASA 제작대에서 로켓을 만들 수 있습니다."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "ad_astra:nasa_workbench",
+      "text": "Find this item in JEI and press $(thing)R/$ to see the $(thing)GregTech Assembler/$ recipe (480 EU/t).",
+      "title": "나사 제작대"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "ad_astra:gregsingularity_launch_pad_tier_1",
+      "text": "Find this item in JEI and press $(thing)R/$ to see the $(thing)GregTech Assembler/$ recipe (480 EU/t).",
+      "title": "발사대"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Place the Tier I Launch Pad as one block on level ground with room for its tower. Place the Tier I rocket in the center. Each rocket needs the pad of the same tier."
+    }
+  ]
+}

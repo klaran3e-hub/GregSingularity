@@ -1,0 +1,24 @@
+{
+  "icon": "forestry:sturdy_machine",
+  "name": "for.gui.book.patchouli.entry.core.casings",
+  "category": "forestry:core",
+  "pages": [
+    {
+      "type": "patchouli:spotlight",
+      "item": "forestry:sturdy_machine",
+      "text": "Casings are crafting components that are used in the construction of nearly every machine.$(p)Find this item in JEI and press $(thing)R/$ to see the $(thing)GregTech Assembler/$ recipe (480 EU/t)."
+    },
+    {
+      "type": "forestry:fabricator/single",
+      "item": "forestry:hardened_machine"
+    },
+    {
+      "type": "forestry:carpenter/single",
+      "item": "forestry:impregnated_casing"
+    },
+    {
+      "type": "forestry:fabricator/single",
+      "item": "forestry:flexible_casing"
+    }
+  ]
+}

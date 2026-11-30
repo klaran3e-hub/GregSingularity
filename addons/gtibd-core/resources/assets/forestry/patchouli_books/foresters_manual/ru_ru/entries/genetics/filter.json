@@ -1,0 +1,24 @@
+{
+  "icon": "forestry:genetic_filter",
+  "name": "for.gui.book.patchouli.entry.genetics.filter",
+  "category": "forestry:genetics",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Генетический фильтр — это блок трубы, который можно использовать для сортировки предметов. Он предоставляет удобные опции сортировки для предметов, проходящих через трубу. Интерфейс фильтра имеет шесть рядов по семь слотов для предметов и один слот для фильтра, по одному ряду для каждой стороны фильтра."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "forestry:genetic_filter",
+      "text": "Найдите предмет в JEI и нажмите $(thing)R/$. Выберите рецепт в категории «$(thing)Сборщик GregTech/$» (480 EU/т)."
+    },
+    {
+      "type": "text",
+      "text": "for.gui.book.patchouli.entry.genetics.filter2"
+    },
+    {
+      "type": "text",
+      "text": "for.gui.book.patchouli.entry.genetics.filter3"
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "name": "Oxygen Distributor",
+  "icon": "ad_astra:oxygen_distributor",
+  "sortnum": 2,
+  "category": "ad_astra:the_moon",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Seal the room with walls and an airlock. Supply GregTech oxygen through a fluid pipe and power through a GregTech cable. The distributor accepts up to 512 EU per packet at 1 A."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Check your cylinders in the Space tab before leaving the airlock. The cylinders are conserved in breathable areas."
+    }
+  ]
+}

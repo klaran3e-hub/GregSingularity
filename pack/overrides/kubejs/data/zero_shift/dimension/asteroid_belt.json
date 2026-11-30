@@ -1,0 +1,11 @@
+{
+  "type": "zero_shift:asteroid_belt",
+  "generator": {
+    "type": "minecraft:noise",
+    "biome_source": {
+      "type": "minecraft:fixed",
+      "biome": "zero_shift:asteroid_belt"
+    },
+    "settings": "zero_shift:asteroid_belt"
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "name": "Кислород и комплект ЭВА",
+  "icon": "ad_astra:gregsingularity_eva_helmet",
+  "category": "ad_astra:the_first_launch",
+  "sortnum": 5,
+  "pages": [
+    {
+      "type": "patchouli:spotlight",
+      "item": "ad_astra:gregsingularity_eva_helmet",
+      "text": "Изготовь четыре детали ЭВА и два кислородных баллона. Открой вкладку космической экипировки в инвентаре и установи комплект и баллоны."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Получи кислород в GregTech и подай его в консервирующую машину. Заправь оба баллона. Перед выходом из кабины проверь запас и оставь на базе баллон для обратного рейса."
+    }
+  ]
+}

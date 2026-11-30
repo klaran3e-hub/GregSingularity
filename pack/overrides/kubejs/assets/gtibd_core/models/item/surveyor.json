@@ -1,0 +1,100 @@
+{
+  "loader": "forge:separate_transforms",
+  "gui_light": "front",
+  "textures": {
+    "particle": "gtibd_core:entity/surveyor"
+  },
+  "base": {
+    "loader": "forge:obj",
+    "model": "gtibd_core:models/vehicle/surveyor.obj",
+    "automatic_culling": false,
+    "shade_quads": true,
+    "flip_v": true,
+    "emissive_ambient": false,
+    "gui_light": "front",
+    "textures": {
+      "particle": "gtibd_core:entity/surveyor"
+    },
+    "display": {
+      "gui": {
+        "rotation": [
+          -41,
+          -170,
+          -26
+        ],
+        "translation": [
+          1.51,
+          -3.96,
+          2.43
+        ],
+        "scale": [
+          0.07456,
+          0.07456,
+          0.07456
+        ]
+      },
+      "ground": {
+        "translation": [
+          0,
+          1.5,
+          0
+        ],
+        "scale": [
+          0.07341,
+          0.07341,
+          0.07341
+        ]
+      },
+      "fixed": {
+        "translation": [
+          0,
+          -5.83,
+          0
+        ],
+        "scale": [
+          0.06402,
+          0.06402,
+          0.06402
+        ]
+      },
+      "head": {
+        "translation": [
+          0,
+          8,
+          0
+        ],
+        "scale": [
+          0.12078,
+          0.12078,
+          0.12078
+        ]
+      }
+    }
+  },
+  "perspectives": {
+    "firstperson_righthand": {
+      "elements": [],
+      "textures": {
+        "particle": "gtibd_core:entity/surveyor"
+      }
+    },
+    "firstperson_lefthand": {
+      "elements": [],
+      "textures": {
+        "particle": "gtibd_core:entity/surveyor"
+      }
+    },
+    "thirdperson_righthand": {
+      "elements": [],
+      "textures": {
+        "particle": "gtibd_core:entity/surveyor"
+      }
+    },
+    "thirdperson_lefthand": {
+      "elements": [],
+      "textures": {
+        "particle": "gtibd_core:entity/surveyor"
+      }
+    }
+  }
+}

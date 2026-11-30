@@ -1,0 +1,16 @@
+{
+  "name": "Выплавка стали",
+  "icon": "gtceu:electric_blast_furnace",
+  "sortnum": 2,
+  "category": "ad_astra:the_first_launch",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Сталь для космических механизмов делают в GregTech. Пластины получают из слитков в листогибе GregTech."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Часть космических механизмов требует нержавеющую сталь. Рецепты деталей доступны в JEI."
+    }
+  ]
+}

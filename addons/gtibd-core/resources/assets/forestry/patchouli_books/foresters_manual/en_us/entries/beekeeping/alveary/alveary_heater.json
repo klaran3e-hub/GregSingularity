@@ -1,0 +1,16 @@
+{
+  "name": "for.gui.book.patchouli.entry.beekeeping.alveary.heater",
+  "category": "forestry:alveary",
+  "icon": "forestry:alveary_heater",
+  "pages": [
+    {
+      "type": "patchouli:spotlight",
+      "item": "forestry:alveary_heater",
+      "text": "As the name implies, the Alveary Heater warms up the temperaure inside the Alveary.$(p)Find this item in JEI and press $(thing)R/$ to see the $(thing)GregTech Assembler/$ recipe (480 EU/t)."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "for.gui.book.patchouli.entry.beekeeping.alveary.heater2"
+    }
+  ]
+}

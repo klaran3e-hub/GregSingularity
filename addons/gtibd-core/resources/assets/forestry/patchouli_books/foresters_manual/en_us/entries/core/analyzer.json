@@ -1,0 +1,12 @@
+{
+  "icon": "forestry:analyzer",
+  "name": "for.gui.book.patchouli.entry.core.analyzer",
+  "category": "forestry:core",
+  "pages": [
+    {
+      "type": "patchouli:spotlight",
+      "item": "forestry:analyzer",
+      "text": "A stationary version of the various hand-held analyzers. Any bees, trees or butterflies placed in the left hand slots will be analyzed and placed in the slots on the bottom right.$(p)Find this item in JEI and press $(thing)R/$ to see the $(thing)GregTech Assembler/$ recipe (480 EU/t)."
+    }
+  ]
+}

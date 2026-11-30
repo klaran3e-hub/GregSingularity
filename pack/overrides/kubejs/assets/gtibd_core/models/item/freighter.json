@@ -1,0 +1,100 @@
+{
+  "loader": "forge:separate_transforms",
+  "gui_light": "front",
+  "textures": {
+    "particle": "gtibd_core:entity/freighter"
+  },
+  "base": {
+    "loader": "forge:obj",
+    "model": "gtibd_core:models/vehicle/freighter.obj",
+    "automatic_culling": false,
+    "shade_quads": true,
+    "flip_v": true,
+    "emissive_ambient": false,
+    "gui_light": "front",
+    "textures": {
+      "particle": "gtibd_core:entity/freighter"
+    },
+    "display": {
+      "gui": {
+        "rotation": [
+          -41,
+          -170,
+          -26
+        ],
+        "translation": [
+          1.76,
+          -4.12,
+          2.6
+        ],
+        "scale": [
+          0.06021,
+          0.06021,
+          0.06021
+        ]
+      },
+      "ground": {
+        "translation": [
+          0,
+          1.5,
+          0
+        ],
+        "scale": [
+          0.05853,
+          0.05853,
+          0.05853
+        ]
+      },
+      "fixed": {
+        "translation": [
+          0,
+          -6.03,
+          0
+        ],
+        "scale": [
+          0.05116,
+          0.05116,
+          0.05116
+        ]
+      },
+      "head": {
+        "translation": [
+          0,
+          8,
+          0
+        ],
+        "scale": [
+          0.097,
+          0.097,
+          0.097
+        ]
+      }
+    }
+  },
+  "perspectives": {
+    "firstperson_righthand": {
+      "elements": [],
+      "textures": {
+        "particle": "gtibd_core:entity/freighter"
+      }
+    },
+    "firstperson_lefthand": {
+      "elements": [],
+      "textures": {
+        "particle": "gtibd_core:entity/freighter"
+      }
+    },
+    "thirdperson_righthand": {
+      "elements": [],
+      "textures": {
+        "particle": "gtibd_core:entity/freighter"
+      }
+    },
+    "thirdperson_lefthand": {
+      "elements": [],
+      "textures": {
+        "particle": "gtibd_core:entity/freighter"
+      }
+    }
+  }
+}

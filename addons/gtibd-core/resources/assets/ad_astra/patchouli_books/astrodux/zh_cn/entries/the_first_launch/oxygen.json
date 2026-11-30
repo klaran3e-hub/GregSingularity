@@ -1,0 +1,21 @@
+{
+  "name": "氧气",
+  "icon": "ad_astra:gregsingularity_eva_helmet",
+  "sortnum": 5,
+  "category": "ad_astra:the_first_launch",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "现在，你终于有能力发射火箭了...等等，我们是不是忘了什么？不带些氧气就飞向月球简直是自寻死路。想要在月球中生存，你需要准备一套航天服和一些氧气。"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "ad_astra:gregsingularity_eva_helmet",
+      "text": "Make the four EVA pieces and two oxygen cylinders. Open the space equipment tab and equip the suit and cylinders."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Produce oxygen in GregTech and pipe it to a canner. Fill both cylinders and check the reserve before leaving the cabin. Keep a spare at the landing site for the return flight."
+    }
+  ]
+}

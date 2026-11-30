@@ -1,0 +1,30 @@
+{
+  "name": "第一枚火箭",
+  "icon": "ad_astra:nasa_workbench",
+  "sortnum": 3,
+  "category": "ad_astra:the_first_launch",
+  "pages": [
+    {
+      "type": "patchouli:spotlight",
+      "title": "NASA工作台",
+      "item": "ad_astra:nasa_workbench",
+      "text": "想要制造火箭，首先要造出各种部件：头锥、板材、尾鳍、燃料储罐和火箭引擎。随后，你就可以在专门为火箭制造而设计的一种工作台——NASA工作台中组装出一枚货真价实的火箭了。"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "ad_astra:nasa_workbench",
+      "text": "Find this item in JEI and press $(thing)R/$ to see the $(thing)GregTech Assembler/$ recipe (480 EU/t).",
+      "title": "NASA工作台"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "ad_astra:gregsingularity_launch_pad_tier_1",
+      "text": "Find this item in JEI and press $(thing)R/$ to see the $(thing)GregTech Assembler/$ recipe (480 EU/t).",
+      "title": "NASA工作台"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Place the Tier I Launch Pad as one block on level ground with room for its tower. Place the Tier I rocket in the center. Each rocket needs the pad of the same tier."
+    }
+  ]
+}

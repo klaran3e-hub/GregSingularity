@@ -1,0 +1,29 @@
+{
+  "name": "Your First Rocket",
+  "icon": "ad_astra:nasa_workbench",
+  "sortnum": 3,
+  "category": "ad_astra:the_first_launch",
+  "pages": [
+    {
+      "type": "patchouli:spotlight",
+      "item": "ad_astra:nasa_workbench",
+      "text": "Collect the nose cone, plates, fins, tanks, and engine. Assemble the Tier I rocket in the NASA Workbench. Search for the rocket in JEI to see the required parts.",
+      "title": "NASA Workbench"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "ad_astra:nasa_workbench",
+      "text": "Find this item in JEI and press $(thing)R/$ to see the $(thing)GregTech Assembler/$ recipe (480 EU/t)."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "ad_astra:gregsingularity_launch_pad_tier_1",
+      "text": "Find this item in JEI and press $(thing)R/$ to see the $(thing)GregTech Assembler/$ recipe (480 EU/t).",
+      "title": "Tier I Launch Pad"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Place the Tier I Launch Pad as one block on level ground with room for its tower. Place the Tier I rocket in the center. Each rocket needs the pad of the same tier."
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "icon": "forestry:engine_clockwork",
+  "name": "for.gui.book.patchouli.entry.core.engine.clockwork",
+  "category": "forestry:engines",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "The Clockwork Engine is an excellent alternative to other early-game power sources. It will output between 5 and 15 RF/tick depending on how much it is wound. Right-clicking on the engine block will wind it.$(br)As the engine works, it will gradually lose tick strength."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "forestry:engine_clockwork",
+      "text": "Find this item in JEI and press $(thing)R/$ to see the $(thing)GregTech Assembler/$ recipe (480 EU/t)."
+    },
+    {
+      "type": "text",
+      "text": "for.gui.book.patchouli.entry.core.engine.clockwork2"
+    }
+  ]
+}

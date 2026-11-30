@@ -1,0 +1,16 @@
+{
+  "icon": "forestry:engine_peat",
+  "name": "for.gui.book.patchouli.entry.core.engine.peat",
+  "category": "forestry:engines",
+  "pages": [
+    {
+      "type": "patchouli:spotlight",
+      "item": "forestry:engine_peat",
+      "text": "Peat-Fired engines use Peat as fuel (or the upgraded version of Peat, Bituminous Peat) and produce Ash as a by-product.$(p)Find this item in JEI and press $(thing)R/$ to see the $(thing)GregTech Assembler/$ recipe (480 EU/t)."
+    },
+    {
+      "type": "text",
+      "text": "for.gui.book.patchouli.entry.core.engine.peat2"
+    }
+  ]
+}

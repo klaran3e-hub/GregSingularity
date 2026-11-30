@@ -1,0 +1,35 @@
+{
+  "name": "Полиэтилен и пластиковые кирпичи",
+  "icon": "gtceu:polyethylene_plate",
+  "category": "pneumaticcraft:components",
+  "advancement": "pneumaticcraft:tp_plant",
+  "pages": [
+    {
+      "type": "patchouli:spotlight",
+      "item": "gtceu:polyethylene_plate",
+      "text": "В рецептах PneumaticCraft используются полиэтиленовые пластины GregTech. Термопневматический завод формует их из 288 мБ полиэтилена при 2,5 бар и температуре не выше 10 °C. Другие способы показаны в JEI."
+    },
+    {
+      "type": "spotlight",
+      "title": "Пластиковый кирпич",
+      "item": "pneumaticcraft:plastic_brick_red",
+      "text": "Обычные пластиковые кирпичи делают из полиэтиленовых пластин и красителя. Они подходят для отделки."
+    },
+    {
+      "type": "spotlight",
+      "title": "Гладкий пластиковый кирпич",
+      "item": "pneumaticcraft:smooth_plastic_brick_red",
+      "text": "Гладкие пластиковые кирпичи подходят для отделки и ускоряют ходьбу по полу."
+    },
+    {
+      "type": "crafting",
+      "recipe": "pneumaticcraft:plastic_brick_red",
+      "recipe2": "pneumaticcraft:smooth_plastic_brick_red",
+      "text": "Рецепты остальных цветов есть в JEI."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Пластиковые кирпичи остаются декоративными блоками. Плавка кирпичей обратно в пластик в GregSingularity недоступна."
+    }
+  ]
+}

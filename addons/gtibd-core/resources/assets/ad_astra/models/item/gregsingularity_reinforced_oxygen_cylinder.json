@@ -1,0 +1,83 @@
+{
+  "loader": "forge:obj",
+  "model": "gtibd_core:models/equipment/gregsingularity_reinforced_oxygen_cylinder.obj",
+  "flip_v": true,
+  "automatic_culling": false,
+  "shade_quads": true,
+  "gui_light": "side",
+  "display": {
+    "gui": {
+      "rotation": [
+        22,
+        -27,
+        0
+      ],
+      "scale": [
+        1.03,
+        1.03,
+        1.03
+      ]
+    },
+    "ground": {
+      "translation": [
+        0,
+        3,
+        0
+      ],
+      "scale": [
+        0.6,
+        0.6,
+        0.6
+      ]
+    },
+    "thirdperson_righthand": {
+      "rotation": [
+        10,
+        0,
+        -14
+      ],
+      "translation": [
+        0,
+        3,
+        1
+      ],
+      "scale": [
+        0.53,
+        0.53,
+        0.53
+      ]
+    },
+    "firstperson_righthand": {
+      "rotation": [
+        0,
+        -21,
+        0
+      ],
+      "translation": [
+        0,
+        1,
+        0
+      ],
+      "scale": [
+        0.56,
+        0.56,
+        0.56
+      ]
+    },
+    "fixed": {
+      "rotation": [
+        0,
+        180,
+        0
+      ],
+      "scale": [
+        0.88,
+        0.88,
+        0.88
+      ]
+    }
+  },
+  "textures": {
+    "particle": "gtibd_core:block/oxygen/tier_2"
+  }
+}

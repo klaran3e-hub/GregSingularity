@@ -1,0 +1,100 @@
+{
+  "loader": "forge:separate_transforms",
+  "gui_light": "front",
+  "textures": {
+    "particle": "gtibd_core:entity/tier_4_rocket"
+  },
+  "base": {
+    "loader": "forge:obj",
+    "model": "gtibd_core:models/vehicle/tier_4_rocket.obj",
+    "automatic_culling": false,
+    "shade_quads": true,
+    "flip_v": true,
+    "emissive_ambient": false,
+    "gui_light": "front",
+    "textures": {
+      "particle": "gtibd_core:entity/tier_4_rocket"
+    },
+    "display": {
+      "gui": {
+        "rotation": [
+          -41,
+          -170,
+          -26
+        ],
+        "translation": [
+          1.68,
+          -3.79,
+          2.38
+        ],
+        "scale": [
+          0.08243,
+          0.08243,
+          0.08243
+        ]
+      },
+      "ground": {
+        "translation": [
+          0,
+          1.5,
+          0
+        ],
+        "scale": [
+          0.08109,
+          0.08109,
+          0.08109
+        ]
+      },
+      "fixed": {
+        "translation": [
+          0,
+          -5.74,
+          0
+        ],
+        "scale": [
+          0.07123,
+          0.07123,
+          0.07123
+        ]
+      },
+      "head": {
+        "translation": [
+          0,
+          8,
+          0
+        ],
+        "scale": [
+          0.13082,
+          0.13082,
+          0.13082
+        ]
+      }
+    }
+  },
+  "perspectives": {
+    "firstperson_righthand": {
+      "elements": [],
+      "textures": {
+        "particle": "gtibd_core:entity/tier_4_rocket"
+      }
+    },
+    "firstperson_lefthand": {
+      "elements": [],
+      "textures": {
+        "particle": "gtibd_core:entity/tier_4_rocket"
+      }
+    },
+    "thirdperson_righthand": {
+      "elements": [],
+      "textures": {
+        "particle": "gtibd_core:entity/tier_4_rocket"
+      }
+    },
+    "thirdperson_lefthand": {
+      "elements": [],
+      "textures": {
+        "particle": "gtibd_core:entity/tier_4_rocket"
+      }
+    }
+  }
+}

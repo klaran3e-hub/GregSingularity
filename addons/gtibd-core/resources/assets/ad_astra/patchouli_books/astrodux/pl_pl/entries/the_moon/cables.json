@@ -1,0 +1,12 @@
+{
+  "name": "Przewody",
+  "icon": "gtceu:gold_single_cable",
+  "sortnum": 4,
+  "category": "ad_astra:the_moon",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Route EU through GregTech cables. Gold cable supports HV. Check the voltage and amperage ratings before connecting equipment."
+    }
+  ]
+}

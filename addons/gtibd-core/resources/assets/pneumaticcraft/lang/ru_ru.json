@@ -1,0 +1,11 @@
+{
+  "block.pneumaticcraft.gregsingularity_mv_energy_hatch": "Энерговвод камеры давления MV",
+  "gregsingularity.pneumatic.status.unformed": "Камера не собрана",
+  "gregsingularity.pneumatic.status.unpowered": "Нет питания EU",
+  "gregsingularity.pneumatic.status.compressing": "Нагнетает давление",
+  "gregsingularity.pneumatic.status.at_pressure": "Рабочее давление достигнуто",
+  "gregsingularity.pneumatic.buffer": "Буфер: %s / %s EU",
+  "gregsingularity.pneumatic.input": "Вход до %s В, %s А · расход %s EU/т",
+  "gregsingularity.pneumatic.summary": "%s · %s · %s",
+  "config.jade.plugin_gtibd_core.pressure_chamber_power": "Питание камеры давления"
+}

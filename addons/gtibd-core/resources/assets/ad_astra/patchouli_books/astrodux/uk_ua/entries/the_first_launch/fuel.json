@@ -1,0 +1,20 @@
+{
+  "name": "Паливо",
+  "icon": "ad_astra:fuel_bucket",
+  "sortnum": 2,
+  "category": "ad_astra:the_first_launch",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Навіть після того, як ви розмістите свою ракету, ви ще не можете полетіти. Для польоту вам потрібно буде заправити ракету паливом."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Combine diesel and refinery gas in a GregTech Chemical Reactor with cracking catalyst. Distill the stabilized blend in an HV Distillery with a heat exchange core."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Load the finished fuel into the rocket. Use JEI to check ingredients and voltage. Later rockets use their own fuels."
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "icon": "forestry:carpenter",
+  "name": "for.gui.book.patchouli.entry.core.machine.carpenter",
+  "category": "forestry:machines",
+  "pages": [
+    {
+      "type": "patchouli:spotlight",
+      "item": "forestry:carpenter",
+      "text": "The Carpenter is similar to an Automatic Crafting Table from the Buildcraft Mod, except it has a specific recipe set. For example, you aren't able to automatically craft Stone into Stone Bricks.$(p)Find this item in JEI and press $(thing)R/$ to see the $(thing)GregTech Assembler/$ recipe (480 EU/t)."
+    },
+    {
+      "type": "text",
+      "text": "for.gui.book.patchouli.entry.core.machine.carpenter2"
+    }
+  ]
+}

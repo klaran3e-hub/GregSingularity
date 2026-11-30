@@ -1,0 +1,20 @@
+{
+  "name": "for.gui.book.patchouli.entry.beekeeping.chest",
+  "category": "forestry:beekeeping",
+  "icon": "forestry:bee_chest",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "В ходе вашей карьеры пчеловода быстро станет очевидно, что производится гораздо больше пчёл, чем вы будете знать, что с ними делать. Поскольку только идентичные трутни могут складываться друг с другом, и это происходит редко, вы вскоре обнаружите, что ваши"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "forestry:bee_chest",
+      "text": "Найдите предмет в JEI и нажмите $(thing)R/$. Выберите рецепт в категории «$(thing)Сборщик GregTech/$» (480 EU/т)."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "for.gui.book.patchouli.entry.beekeeping.chest2"
+    }
+  ]
+}

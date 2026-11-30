@@ -1,0 +1,16 @@
+{
+  "name": "for.gui.book.patchouli.entry.beekeeping.alveary.stabiliser",
+  "category": "forestry:alveary",
+  "icon": "forestry:alveary_stabiliser",
+  "pages": [
+    {
+      "type": "patchouli:spotlight",
+      "item": "forestry:alveary_stabiliser",
+      "text": "The Alveary Stabiliser prevents the offspring of the queen from mutating into new species.$(p)Find this item in JEI and press $(thing)R/$ to see the $(thing)GregTech Assembler/$ recipe (480 EU/t)."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "for.gui.book.patchouli.entry.beekeeping.alveary.stabiliser2"
+    }
+  ]
+}

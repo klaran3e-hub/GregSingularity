@@ -1,0 +1,16 @@
+{
+  "icon": "forestry:squeezer",
+  "name": "for.gui.book.patchouli.entry.core.machine.squeezer",
+  "category": "forestry:machines",
+  "pages": [
+    {
+      "type": "patchouli:spotlight",
+      "item": "forestry:squeezer",
+      "text": "The Squeezer is a machine that is tasked with squeezing liquids from item. For example, you can squeeze Honey Drops into Liquid Honey.$(p)Find this item in JEI and press $(thing)R/$ to see the $(thing)GregTech Assembler/$ recipe (480 EU/t)."
+    },
+    {
+      "type": "text",
+      "text": "for.gui.book.patchouli.entry.core.machine.squeezer2"
+    }
+  ]
+}

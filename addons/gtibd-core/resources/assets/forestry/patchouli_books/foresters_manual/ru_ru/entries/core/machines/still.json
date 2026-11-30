@@ -1,0 +1,16 @@
+{
+  "name": "for.gui.book.patchouli.entry.core.machine.still",
+  "icon": "forestry:still",
+  "category": "forestry:machines",
+  "pages": [
+    {
+      "type": "patchouli:spotlight",
+      "item": "forestry:still",
+      "text": "Дистиллятор — это машина, способная перерабатывать биомассу в этанол с соотношением 10:3 (за каждые 10 вёдер биомассы вы получаете 3 ведра этанола).$(br2)Если у вас установлен мод «Buildcraft», вы можете выполнить тот же$(p)Найдите предмет в JEI и нажмите $(thing)R/$. Выберите рецепт в категории «$(thing)Сборщик GregTech/$» (480 EU/т)."
+    },
+    {
+      "type": "text",
+      "text": "for.gui.book.patchouli.entry.core.machine.still2"
+    }
+  ]
+}

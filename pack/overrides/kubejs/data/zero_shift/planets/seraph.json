@@ -1,0 +1,10 @@
+{
+  "dimension": "zero_shift:seraph",
+  "gravity": 6.5,
+  "oxygen": false,
+  "solar_power": 9,
+  "solar_system": "zero_shift:epsilon_eridani",
+  "temperature": 128,
+  "tier": 5,
+  "orbit": "zero_shift:seraph_orbit"
+}

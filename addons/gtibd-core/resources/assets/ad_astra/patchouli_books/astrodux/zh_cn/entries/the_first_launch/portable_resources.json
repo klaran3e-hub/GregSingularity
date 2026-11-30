@@ -1,0 +1,12 @@
+{
+  "name": "可移动资源",
+  "icon": "gtceu:steel_fluid_cell",
+  "sortnum": 6,
+  "category": "ad_astra:the_first_launch",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Carry fluids in GregTech cells and drums. Equip oxygen cylinders in the Space tab to breathe in vacuum."
+    }
+  ]
+}

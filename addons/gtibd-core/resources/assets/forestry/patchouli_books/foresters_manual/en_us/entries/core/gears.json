@@ -1,0 +1,17 @@
+{
+  "icon": "gtceu:bronze_gear",
+  "name": "for.gui.book.patchouli.entry.core.gears",
+  "category": "forestry:core",
+  "pages": [
+    {
+      "type": "crafting",
+      "text": "Use GregTech bronze, copper, and tin gears. These recipes convert legacy Forestry gears. For new gears, look up the corresponding GregTech gear in JEI.",
+      "recipe": "zero_shift:recover_resource/forestry/gear_bronze"
+    },
+    {
+      "type": "crafting",
+      "recipe": "zero_shift:recover_resource/forestry/gear_copper",
+      "recipe2": "zero_shift:recover_resource/forestry/gear_tin"
+    }
+  ]
+}

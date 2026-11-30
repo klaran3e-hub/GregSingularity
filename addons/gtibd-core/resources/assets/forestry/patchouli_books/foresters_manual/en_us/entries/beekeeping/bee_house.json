@@ -1,0 +1,16 @@
+{
+  "name": "for.gui.book.patchouli.entry.beekeeping.house",
+  "category": "forestry:beekeeping",
+  "icon": "forestry:bee_house",
+  "pages": [
+    {
+      "type": "patchouli:crafting",
+      "text": "for.gui.book.patchouli.entry.beekeeping.house1",
+      "recipe": "zero_shift:forestry/early/bee_house"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "for.gui.book.patchouli.entry.beekeeping.house2"
+    }
+  ]
+}

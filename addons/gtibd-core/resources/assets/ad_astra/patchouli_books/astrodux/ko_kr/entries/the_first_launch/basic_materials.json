@@ -1,0 +1,20 @@
+{
+  "name": "기초 재료",
+  "icon": "gtceu:steel_plate",
+  "sortnum": 0,
+  "category": "ad_astra:the_first_launch",
+  "pages": [
+    {
+      "type": "patchouli:spotlight",
+      "item": "gtceu:iron_plate",
+      "text": "Bend iron ingots into plates in the GregTech Bender. Find the iron plate in JEI and press $(thing)R/$ to see all routes.",
+      "title": "철판"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "gtceu:steel_plate",
+      "text": "Make steel plates in a GregTech machine. For the steam-age recipe, feed steel to a Steam Forge Hammer. The steel plate in JEI shows the inputs.",
+      "title": "압축 강철"
+    }
+  ]
+}

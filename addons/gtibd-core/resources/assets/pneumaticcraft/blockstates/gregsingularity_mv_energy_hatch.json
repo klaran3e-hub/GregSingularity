@@ -1,0 +1,50 @@
+{
+  "variants": {
+    "formed=false,facing=up": {
+      "model": "pneumaticcraft:block/gregsingularity_mv_energy_hatch",
+      "x": 90
+    },
+    "formed=true,facing=up": {
+      "model": "pneumaticcraft:block/gregsingularity_mv_energy_hatch_formed",
+      "x": 90
+    },
+    "formed=false,facing=down": {
+      "model": "pneumaticcraft:block/gregsingularity_mv_energy_hatch",
+      "x": 270
+    },
+    "formed=true,facing=down": {
+      "model": "pneumaticcraft:block/gregsingularity_mv_energy_hatch_formed",
+      "x": 270
+    },
+    "formed=false,facing=east": {
+      "model": "pneumaticcraft:block/gregsingularity_mv_energy_hatch",
+      "y": 90
+    },
+    "formed=true,facing=east": {
+      "model": "pneumaticcraft:block/gregsingularity_mv_energy_hatch_formed",
+      "y": 90
+    },
+    "formed=false,facing=north": {
+      "model": "pneumaticcraft:block/gregsingularity_mv_energy_hatch"
+    },
+    "formed=true,facing=north": {
+      "model": "pneumaticcraft:block/gregsingularity_mv_energy_hatch_formed"
+    },
+    "formed=false,facing=west": {
+      "model": "pneumaticcraft:block/gregsingularity_mv_energy_hatch",
+      "y": 270
+    },
+    "formed=true,facing=west": {
+      "model": "pneumaticcraft:block/gregsingularity_mv_energy_hatch_formed",
+      "y": 270
+    },
+    "formed=false,facing=south": {
+      "model": "pneumaticcraft:block/gregsingularity_mv_energy_hatch",
+      "y": 180
+    },
+    "formed=true,facing=south": {
+      "model": "pneumaticcraft:block/gregsingularity_mv_energy_hatch_formed",
+      "y": 180
+    }
+  }
+}

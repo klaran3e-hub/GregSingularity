@@ -1,0 +1,30 @@
+{
+  "name": "Dystrybutor tlenu",
+  "icon": "ad_astra:oxygen_distributor",
+  "sortnum": 2,
+  "category": "ad_astra:the_moon",
+  "pages": [
+    {
+      "type": "patchouli:spotlight",
+      "item": "ad_astra:oxygen_distributor",
+      "text": "Find this item in JEI and press $(thing)R/$ to see the $(thing)GregTech Assembler/$ recipe (480 EU/t)."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Seal the room with walls and an airlock. Supply GregTech oxygen through a fluid pipe and power through a GregTech cable. The distributor accepts up to 512 EU per packet at 1 A."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Check your cylinders in the Space tab before leaving the airlock. The cylinders are conserved in breathable areas."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Jeśli w twojej konstrukcji jest dziura, przez którą tlen ucieka, w interfejsie dystrybutora zostanie wyświetlone ostrzeżenie. Załataj dziurę, aby uniknąć niepotrzebnego zużycia energii i tlenu. Po tym powinieneś móc zdjąć swój kombinezon i przeżyć. Każdy dystrybutor tlenu może obsługiwać do 6000 bloków, co pozwala na zbudowanie umiarkowanie dużego stanowiska kosmicznego lub bazy. Jeśli potrzebujesz więcej, możesz umieścić więcej dystrybutorów tlenu."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Wentylacja",
+      "text": "Wewnątrz twojej przestrzeni z tlenem powinieneś zapewnić odpowiednią wentylację, aby zapewnić swobodny przepływ tlenu, gdy drzwi są zamknięte. Możesz to zrobić, tworząc jednoblokową szczelinę między ścianami lub używając bloków wentylacyjnych, aby umożliwić przepływ tlenu."
+    }
+  ]
+}

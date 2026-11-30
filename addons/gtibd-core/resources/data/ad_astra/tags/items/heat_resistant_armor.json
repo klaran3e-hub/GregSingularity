@@ -1,0 +1,13 @@
+{
+  "replace": false,
+  "values": [
+    "ad_astra:gregsingularity_heat_helmet",
+    "ad_astra:gregsingularity_heat_chestplate",
+    "ad_astra:gregsingularity_heat_leggings",
+    "ad_astra:gregsingularity_heat_boots",
+    "ad_astra:gregsingularity_refractory_helmet",
+    "ad_astra:gregsingularity_refractory_chestplate",
+    "ad_astra:gregsingularity_refractory_leggings",
+    "ad_astra:gregsingularity_refractory_boots"
+  ]
+}

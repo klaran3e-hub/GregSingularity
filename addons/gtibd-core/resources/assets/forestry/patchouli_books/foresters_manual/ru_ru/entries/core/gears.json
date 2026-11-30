@@ -1,0 +1,17 @@
+{
+  "icon": "gtceu:bronze_gear",
+  "name": "for.gui.book.patchouli.entry.core.gears",
+  "category": "forestry:core",
+  "pages": [
+    {
+      "type": "crafting",
+      "text": "Используйте бронзовые, медные и оловянные шестерни GregTech. На этих страницах показан обмен старых шестерён Forestry. Рецепты изготовления новых шестерён есть в JEI.",
+      "recipe": "zero_shift:recover_resource/forestry/gear_bronze"
+    },
+    {
+      "type": "crafting",
+      "recipe": "zero_shift:recover_resource/forestry/gear_copper",
+      "recipe2": "zero_shift:recover_resource/forestry/gear_tin"
+    }
+  ]
+}

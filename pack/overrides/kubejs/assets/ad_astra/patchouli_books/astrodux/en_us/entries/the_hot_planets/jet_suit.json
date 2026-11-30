@@ -1,0 +1,17 @@
+{
+  "name": "Sealed expedition suit",
+  "icon": "ad_astra:gregsingularity_pressure_chestplate",
+  "category": "ad_astra:the_hot_planets",
+  "sortnum": 0,
+  "pages": [
+    {
+      "type": "patchouli:spotlight",
+      "item": "ad_astra:gregsingularity_pressure_chestplate",
+      "text": "Assemble the sealed pieces from the refractory suit, Martian liners and a Venusian heat shield. The recipes are in JEI."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Check both oxygen cylinders before takeoff. For longer surface operations, build larger cylinders in a GregTech assembler."
+    }
+  ]
+}

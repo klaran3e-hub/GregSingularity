@@ -1,0 +1,17 @@
+{
+  "name": "Жаростойкий скафандр",
+  "icon": "ad_astra:gregsingularity_refractory_helmet",
+  "category": "ad_astra:surviving_mars",
+  "sortnum": 7,
+  "pages": [
+    {
+      "type": "patchouli:spotlight",
+      "item": "ad_astra:gregsingularity_refractory_helmet",
+      "text": "В сборщике EV усиль детали ЭВА остриумом, титаном и незеритом. Открой JEI для каждой детали комплекта и подготовь промывочную жидкость."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Проверь запас кислорода и надень все четыре детали через космическую вкладку. На жарких планетах подбирай комплект по условиям поверхности."
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "name": "for.gui.book.patchouli.entry.beekeeping.apiary",
+  "category": "forestry:beekeeping",
+  "icon": "forestry:apiary",
+  "pages": [
+    {
+      "type": "patchouli:crafting",
+      "text": "for.gui.book.patchouli.entry.beekeeping.apiary1",
+      "recipe": "zero_shift:forestry/early/apiary"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "The first apiary can be crafted on a crafting table. Place it in a suitable biome, add a princess and a drone, and use the bee's preferred flowers. Advanced breeding machines have separate recipes."
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "name": "for.gui.book.patchouli.entry.beekeeping.alveary.stabiliser",
+  "category": "forestry:alveary",
+  "icon": "forestry:alveary_stabiliser",
+  "pages": [
+    {
+      "type": "patchouli:spotlight",
+      "item": "forestry:alveary_stabiliser",
+      "text": "Стабилизатор улья предотвращает мутацию потомства королевы в новые виды.$(p)Найдите предмет в JEI и нажмите $(thing)R/$. Выберите рецепт в категории «$(thing)Сборщик GregTech/$» (480 EU/т)."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "for.gui.book.patchouli.entry.beekeeping.alveary.stabiliser2"
+    }
+  ]
+}

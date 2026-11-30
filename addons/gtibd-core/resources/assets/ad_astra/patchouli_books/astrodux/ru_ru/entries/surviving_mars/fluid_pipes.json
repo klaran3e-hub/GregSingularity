@@ -1,0 +1,12 @@
+{
+  "name": "Жидкостные трубы",
+  "icon": "gtceu:stainless_steel_normal_fluid_pipe",
+  "sortnum": 1,
+  "category": "ad_astra:surviving_mars",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Веди кислород и топливо по трубам GregTech. Для кислорода подойдёт нержавеющая труба. Для горячих жидкостей сверяй допустимую температуру трубы в JEI."
+    }
+  ]
+}

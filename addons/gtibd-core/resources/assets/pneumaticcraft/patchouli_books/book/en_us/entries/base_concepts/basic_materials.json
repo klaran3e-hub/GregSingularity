@@ -1,0 +1,19 @@
+{
+  "name": "Basic Materials",
+  "icon": "pneumaticcraft:ingot_iron_compressed",
+  "category": "pneumaticcraft:base_concepts",
+  "pages": [
+    {
+      "type": "patchouli:spotlight",
+      "item": "pneumaticcraft:ingot_iron_compressed",
+      "text": "Make the first Compressed Iron in a GregTech Forming Press. An Iron Pressure Slug and a reusable Plate Casting Mold make two ingots. JEI lists the recipe and the slug's ingredients.",
+      "anchor": "compressed_iron_ingot"
+    },
+    {
+      "type": "crafting",
+      "anchor": "compressed_iron_block",
+      "recipe": "pneumaticcraft:compressed_iron_block_from_ingot",
+      "text": "The $(item)Block of Compressed Iron/$ is an excellent $(l:base_concepts/heat)Heat Conductor/$ and can be used to provide more faces to attach $(l:machines/heat_sink)Heat Sinks/$ to heat-producing machines. However, see also $(l:machines/heat_pipe)Heat Pipes/$."
+    }
+  ]
+}

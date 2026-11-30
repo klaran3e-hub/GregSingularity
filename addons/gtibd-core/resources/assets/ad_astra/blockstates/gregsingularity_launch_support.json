@@ -1,0 +1,7 @@
+{
+  "variants": {
+    "": {
+      "model": "gtibd_core:flight/launch_support"
+    }
+  }
+}

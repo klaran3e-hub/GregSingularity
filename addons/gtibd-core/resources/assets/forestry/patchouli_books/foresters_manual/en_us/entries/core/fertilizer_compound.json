@@ -1,0 +1,16 @@
+{
+  "icon": "forestry:fertilizer_compound",
+  "name": "for.gui.book.patchouli.entry.core.fertilizer_compound",
+  "category": "forestry:core",
+  "pages": [
+    {
+      "type": "patchouli:spotlight",
+      "item": "forestry:fertilizer_compound",
+      "text": "Find this item in JEI and press $(thing)R/$ to see the $(thing)GregTech Assembler/$ recipe (28 EU/t)."
+    },
+    {
+      "type": "text",
+      "text": "for.gui.book.patchouli.entry.core.fertilizer_compound1"
+    }
+  ]
+}

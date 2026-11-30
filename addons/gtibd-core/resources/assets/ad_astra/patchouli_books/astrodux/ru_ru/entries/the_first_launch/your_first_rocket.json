@@ -1,0 +1,29 @@
+{
+  "name": "Ваша Первая Ракета",
+  "icon": "ad_astra:nasa_workbench",
+  "sortnum": 1,
+  "category": "ad_astra:the_first_launch",
+  "pages": [
+    {
+      "type": "patchouli:spotlight",
+      "item": "ad_astra:nasa_workbench",
+      "text": "Подготовьте обтекатель, пластины, стабилизаторы, баки и двигатель. Соберите ракету Tier I на верстаке NASA. Точный список деталей показывает JEI.",
+      "title": "Верстак NASA"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "ad_astra:nasa_workbench",
+      "text": "Найдите предмет в JEI и нажмите $(thing)R/$. Выберите рецепт в категории «$(thing)Сборщик GregTech/$» (480 EU/т)."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "ad_astra:gregsingularity_launch_pad_tier_1",
+      "text": "Найдите предмет в JEI и нажмите $(thing)R/$. Выберите рецепт в категории «$(thing)Сборщик GregTech/$» (480 EU/т).",
+      "title": "Стартовая площадка Tier I"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "На ровной площадке установите стартовую площадку Tier I одним блоком. Оставьте место для вышки. Поставьте ракету в центр площадки того же тира."
+    }
+  ]
+}

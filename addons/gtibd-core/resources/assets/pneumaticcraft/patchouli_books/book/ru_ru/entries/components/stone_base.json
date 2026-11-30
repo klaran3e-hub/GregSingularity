@@ -1,0 +1,17 @@
+{
+  "name": "Каменное основание",
+  "icon": "pneumaticcraft:stone_base",
+  "category": "pneumaticcraft:components",
+  "advancement": "pneumaticcraft:pressure_tube",
+  "pages": [
+    {
+      "type": "text",
+      "text": "This is a crafting component for other devices. It has no use on its own."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "pneumaticcraft:stone_base",
+      "text": "Найдите предмет в JEI и нажмите $(thing)R/$. Выберите рецепт в категории «$(thing)Сборщик GregTech/$» (24 EU/т)."
+    }
+  ]
+}

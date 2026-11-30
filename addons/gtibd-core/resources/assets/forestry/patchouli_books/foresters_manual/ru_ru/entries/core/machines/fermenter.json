@@ -1,0 +1,16 @@
+{
+  "icon": "forestry:fermenter",
+  "name": "for.gui.book.patchouli.entry.core.machine.fermenter",
+  "category": "forestry:machines",
+  "pages": [
+    {
+      "type": "patchouli:spotlight",
+      "item": "forestry:fermenter",
+      "text": "Бродильный аппарат — это машина, которая перерабатывает органические вещества, такие как саженцы и сахарный тростник, в биомассу, которая может использоваться в качестве топлива для биогазового двигателя или в дистилляторе.$(p)Найдите предмет в JEI и нажмите $(thing)R/$. Выберите рецепт в категории «$(thing)Сборщик GregTech/$» (480 EU/т)."
+    },
+    {
+      "type": "text",
+      "text": "for.gui.book.patchouli.entry.core.machine.fermenter2"
+    }
+  ]
+}

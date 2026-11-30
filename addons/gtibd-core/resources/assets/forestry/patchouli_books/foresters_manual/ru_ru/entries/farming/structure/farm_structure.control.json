@@ -1,0 +1,20 @@
+{
+  "icon": "forestry:farm_control_brick",
+  "name": "for.gui.book.patchouli.entry.farming.structure.farm_structure.control",
+  "category": "forestry:structure",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Вы можете контролировать, как будет работать ваша мультиферма, применяя сигналы редстоуна к блоку управления. Вы можете либо отключить всю мультиферму, подавая сигнал редстоуна сверху или снизу, либо отключить определённую сторону, подавая сигнал редстоуна"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "forestry:farm_control_brick",
+      "text": "Найдите предмет в JEI и нажмите $(thing)R/$. Выберите рецепт в категории «$(thing)Сборщик GregTech/$» (28 EU/т)."
+    },
+    {
+      "type": "text",
+      "text": "for.gui.book.patchouli.entry.farming.structure.farm_structure.control2"
+    }
+  ]
+}

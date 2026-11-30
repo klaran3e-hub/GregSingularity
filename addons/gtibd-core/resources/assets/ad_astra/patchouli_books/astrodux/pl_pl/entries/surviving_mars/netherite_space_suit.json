@@ -1,0 +1,17 @@
+{
+  "name": "Netherytowy kombinezon kosmiczny",
+  "icon": "ad_astra:gregsingularity_refractory_helmet",
+  "sortnum": 4,
+  "category": "ad_astra:surviving_mars",
+  "pages": [
+    {
+      "type": "patchouli:spotlight",
+      "item": "ad_astra:gregsingularity_refractory_helmet",
+      "text": "Upgrade the EVA pieces in an EV assembler with ostrum, titanium and netherite. Check each piece in JEI and prepare the rinse fluid."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Equip the four pieces in the space inventory and check your oxygen. Choose your suit for the surface conditions before departing for a hot planet."
+    }
+  ]
+}

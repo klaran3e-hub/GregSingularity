@@ -1,0 +1,9 @@
+{
+  "loader": "forge:obj",
+  "model": "gtibd_core:models/flight/launch_tower.obj",
+  "flip_v": true,
+  "automatic_culling": false,
+  "textures": {
+    "particle": "gtibd_core:block/flight/steel"
+  }
+}

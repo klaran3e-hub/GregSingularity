@@ -1,0 +1,21 @@
+{
+  "jei.config.client.bookmarkList.bookmarkPreviewMode": "Предпросмотр рецептов в закладках",
+  "jei.config.client.bookmarkList.bookmarkPreviewMode.description": "Выберите, когда показывать предпросмотр и сведения о рецепте. Режим с Shift использует назначенную клавишу просмотра закладки.",
+  "jei.config.client.bookmarkList.bookmarkPreviewMode.value.ALWAYS": "Всегда",
+  "jei.config.client.bookmarkList.bookmarkPreviewMode.value.ALWAYS.description": "Показывает предпросмотр и сведения без нажатия клавиши.",
+  "jei.config.client.bookmarkList.bookmarkPreviewMode.value.DISABLED": "Отключён",
+  "jei.config.client.bookmarkList.bookmarkPreviewMode.value.DISABLED.description": "Скрывает предпросмотр рецептов в закладках.",
+  "jei.config.client.bookmarkList.bookmarkPreviewMode.value.SHIFT": "При удержании Shift",
+  "jei.config.client.bookmarkList.bookmarkPreviewMode.value.SHIFT.description": "Показывает предпросмотр и сведения при удержании клавиши просмотра закладки (по умолчанию Shift).",
+  "jei.config.client.bookmarkList.buttonNavigationVisibility": "Показывать кнопки страниц",
+  "jei.config.client.bookmarkList.buttonNavigationVisibility.description": "Определяет видимость кнопок вверху списка. В автоматическом режиме кнопки появляются, когда страниц несколько.",
+  "jei.config.client.ingredientList.buttonNavigationVisibility": "Показывать кнопки страниц",
+  "jei.config.client.ingredientList.buttonNavigationVisibility.description": "Определяет видимость кнопок вверху списка. В автоматическом режиме кнопки появляются, когда страниц несколько.",
+  "jei.config.client.quickMenu": "Быстрое меню JEI",
+  "jei.config.debug.debug.crashingTestItemsEnabled": "Включить тестовые предметы для аварийного завершения",
+  "jei.config.debug.debug.crashingTestItemsEnabled.description": "Добавляет в JEI отладочные ингредиенты, при работе с которыми намеренно вызывается ошибка.",
+  "jei.message.missing.recipes.from.server": "В JEI не хватает рецептов. Для синхронизации установите JEI на сервер.",
+  "jei.tooltip.config.open.full": "Нажмите ещё раз, чтобы открыть полные настройки.",
+  "jei.tooltip.config.open.full.direct": "Открыть настройки JEI.",
+  "jei.tooltip.config.open.quick": "Открыть быстрое меню настроек JEI."
+}

@@ -1,0 +1,12 @@
+{
+  "name": "Making plates",
+  "icon": "gtceu:hv_bender",
+  "sortnum": 1,
+  "category": "ad_astra:the_first_launch",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Iron and steel plates come from a GregTech Bender. Roll Desh, Ostrum and Calorite ingots to make their plates."
+    }
+  ]
+}

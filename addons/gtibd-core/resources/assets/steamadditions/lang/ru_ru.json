@@ -1,0 +1,6 @@
+{
+  "block.steamadditions.steam_foundry": "Паровая литейная печь",
+  "block.steamadditions.steam_foundry.tooltip": "Плавит материалы с помощью пара.",
+  "block.steamadditions.steam_separator": "Паровой сепаратор",
+  "block.steamadditions.steam_separator.tooltip": "Выделяет полезные фракции из пыли."
+}

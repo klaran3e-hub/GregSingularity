@@ -1,0 +1,21 @@
+{
+  "name": "산소",
+  "icon": "ad_astra:gregsingularity_eva_helmet",
+  "sortnum": 3,
+  "category": "ad_astra:the_first_launch",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "이 시점에서, 당신은 로켓을 발사할 수 있습니다. 그러나 달에는 산소가 없기 때문에 아마도 매우 빨리 죽을 것입니다. 달에서 살아남으려면 산소를 넣은 우주복과 충분한 산소 공급이 필요합니다."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "ad_astra:gregsingularity_eva_helmet",
+      "text": "Make the four EVA pieces and two oxygen cylinders. Open the space equipment tab and equip the suit and cylinders."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Produce oxygen in GregTech and pipe it to a canner. Fill both cylinders and check the reserve before leaving the cabin. Keep a spare at the landing site for the return flight."
+    }
+  ]
+}

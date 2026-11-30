@@ -1,0 +1,68 @@
+{
+  "parent": "minecraft:block/block",
+  "render_type": "minecraft:cutout",
+  "textures": {
+    "particle": "pneumaticcraft:block/pressure_chamber/valve_side",
+    "side": "pneumaticcraft:block/pressure_chamber/valve_side",
+    "face": "pneumaticcraft:block/pressure_chamber/valve_formed",
+    "symbol": "gtceu:block/overlay/machine/overlay_energy_2a_in"
+  },
+  "elements": [
+    {
+      "from": [
+        0,
+        0,
+        0
+      ],
+      "to": [
+        16,
+        16,
+        16
+      ],
+      "faces": {
+        "up": {
+          "texture": "#side",
+          "cullface": "up"
+        },
+        "down": {
+          "texture": "#side",
+          "cullface": "down"
+        },
+        "north": {
+          "texture": "#face",
+          "cullface": "north"
+        },
+        "south": {
+          "texture": "#face",
+          "cullface": "south"
+        },
+        "east": {
+          "texture": "#side",
+          "cullface": "east"
+        },
+        "west": {
+          "texture": "#side",
+          "cullface": "west"
+        }
+      }
+    },
+    {
+      "from": [
+        0,
+        0,
+        -0.02
+      ],
+      "to": [
+        16,
+        16,
+        0
+      ],
+      "shade": false,
+      "faces": {
+        "north": {
+          "texture": "#symbol"
+        }
+      }
+    }
+  ]
+}

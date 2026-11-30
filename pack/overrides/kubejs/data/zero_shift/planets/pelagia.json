@@ -1,0 +1,10 @@
+{
+  "dimension": "zero_shift:pelagia",
+  "gravity": 7.2,
+  "oxygen": true,
+  "solar_power": 7,
+  "solar_system": "zero_shift:tau_ceti",
+  "temperature": 17,
+  "tier": 4,
+  "orbit": "zero_shift:pelagia_orbit"
+}

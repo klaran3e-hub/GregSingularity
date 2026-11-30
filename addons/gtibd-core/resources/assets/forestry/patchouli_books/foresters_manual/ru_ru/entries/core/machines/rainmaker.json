@@ -1,0 +1,16 @@
+{
+  "icon": "forestry:rainmaker",
+  "name": "for.gui.book.patchouli.entry.core.machine.rainmaker",
+  "category": "forestry:machines",
+  "pages": [
+    {
+      "type": "patchouli:spotlight",
+      "item": "forestry:rainmaker",
+      "text": "Генератор дождя — это машина, которая, будучи установленной, будет ждать, когда игрок поместит в неё заряд йода или рассеивающий заряд.$(p)Найдите предмет в JEI и нажмите $(thing)R/$. Выберите рецепт в категории «$(thing)Сборщик GregTech/$» (480 EU/т)."
+    },
+    {
+      "type": "text",
+      "text": "for.gui.book.patchouli.entry.core.machine.rainmaker2"
+    }
+  ]
+}

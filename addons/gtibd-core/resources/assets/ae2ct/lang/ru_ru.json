@@ -1,0 +1,21 @@
+{
+  "ae2ct.openscreen.plannull": "Ожидание завершения расчёта плана создания",
+  "ae2ct.screenshot.exception": "Не удалось сделать снимок: %s",
+  "ae2ct.screenshot.noready": "Снимок пока не готов. Повторите попытку позже.",
+  "gui.ae2ct.CraftingAmount": "Будет создано: %s",
+  "gui.ae2ct.CraftingTreeSettingTitle": "Настройки дерева создания",
+  "gui.ae2ct.CraftingTreeTitle": "Дерево создания",
+  "gui.ae2ct.Info": "Сведения",
+  "gui.ae2ct.InputAmount": "Требуется: %s",
+  "gui.ae2ct.MiddenAmount": "Будет использовано: %s",
+  "gui.ae2ct.MissingAmount": "Не хватает: %s",
+  "gui.ae2ct.OutputAmount": "Будет создано: %s",
+  "gui.ae2ct.Screenshot": "Снимок экрана",
+  "gui.ae2ct.ScreenShotShowCountCheckbox": "Показывать количество на снимках",
+  "gui.ae2ct.Setting": "Настройки",
+  "gui.ae2ct.ShowMissingOnly": "Показывать только недостающее",
+  "gui.ae2ct.ShowMissingOnlyByDefault": "Показывать только недостающее по умолчанию",
+  "gui.ae2ct.ShowTree": "Показать дерево создания",
+  "gui.ae2ct.StoredAmount": "В хранилище: %s",
+  "gui.ae2ct.UseCompactTreeCheckbox": "Компактное дерево создания (бета)"
+}

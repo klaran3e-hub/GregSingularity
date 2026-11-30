@@ -1,0 +1,10 @@
+{
+  "dimension": "zero_shift:therma",
+  "gravity": 8.1,
+  "oxygen": false,
+  "solar_power": 10,
+  "solar_system": "zero_shift:tau_ceti",
+  "temperature": 315,
+  "tier": 4,
+  "orbit": "zero_shift:therma_orbit"
+}

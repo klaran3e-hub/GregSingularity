@@ -1,0 +1,12 @@
+{
+  "icon": "forestry:analyzer",
+  "name": "for.gui.book.patchouli.entry.core.analyzer",
+  "category": "forestry:core",
+  "pages": [
+    {
+      "type": "patchouli:spotlight",
+      "item": "forestry:analyzer",
+      "text": "Стационарная версия различных портативных анализаторов. Любые пчёлы, деревья или бабочки, помещённые в слот левой руки, будут проанализированы и помещены в слоты в правом нижнем углу.$(p)Найдите предмет в JEI и нажмите $(thing)R/$. Выберите рецепт в категории «$(thing)Сборщик GregTech/$» (480 EU/т)."
+    }
+  ]
+}

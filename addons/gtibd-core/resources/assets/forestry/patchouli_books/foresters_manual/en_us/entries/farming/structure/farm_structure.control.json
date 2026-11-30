@@ -1,0 +1,20 @@
+{
+  "icon": "forestry:farm_control_brick",
+  "name": "for.gui.book.patchouli.entry.farming.structure.farm_structure.control",
+  "category": "forestry:structure",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "You can control which fields your farm works on by applying redstone signals to the control block. You can either shut down the whole farm by applying a redstone signal from top or below or you can disable a specific side by applying a redstone"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "forestry:farm_control_brick",
+      "text": "Find this item in JEI and press $(thing)R/$ to see the $(thing)GregTech Assembler/$ recipe (28 EU/t)."
+    },
+    {
+      "type": "text",
+      "text": "for.gui.book.patchouli.entry.farming.structure.farm_structure.control2"
+    }
+  ]
+}

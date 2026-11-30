@@ -1,0 +1,10 @@
+{
+  "dimension": "zero_shift:borea",
+  "gravity": 4.7,
+  "oxygen": false,
+  "solar_power": 3,
+  "solar_system": "zero_shift:epsilon_eridani",
+  "temperature": -165,
+  "tier": 5,
+  "orbit": "zero_shift:borea_orbit"
+}

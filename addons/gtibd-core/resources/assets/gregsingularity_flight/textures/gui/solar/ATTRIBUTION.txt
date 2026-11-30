@@ -1,0 +1,6 @@
+Planet, minor-planet, Sun and star maps by Solar System Scope (INOVE)
+https://www.solarsystemscope.com/textures/
+CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Adapted for GregSingularity as lit rotating views, a layered Earth, a ringed Saturn, and a combined star field.
+Includes the Solar System Scope fictional surface maps of Ceres, Haumea, Makemake, and Eris.
+The orbit diagram was authored for GregSingularity.

@@ -1,0 +1,16 @@
+{
+  "name": "for.gui.book.patchouli.entry.beekeeping.scoop",
+  "category": "forestry:beekeeping",
+  "icon": "forestry:scoop",
+  "pages": [
+    {
+      "type": "patchouli:crafting",
+      "text": "for.gui.book.patchouli.entry.beekeeping.scoop1",
+      "recipe": "zero_shift:forestry/early/scoop"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "for.gui.book.patchouli.entry.beekeeping.scoop2"
+    }
+  ]
+}

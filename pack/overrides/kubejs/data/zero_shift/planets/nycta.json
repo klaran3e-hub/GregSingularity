@@ -1,0 +1,10 @@
+{
+  "dimension": "zero_shift:nycta",
+  "gravity": 3.4,
+  "oxygen": false,
+  "solar_power": 2,
+  "solar_system": "zero_shift:tau_ceti",
+  "temperature": -136,
+  "tier": 4,
+  "orbit": "zero_shift:nycta_orbit"
+}

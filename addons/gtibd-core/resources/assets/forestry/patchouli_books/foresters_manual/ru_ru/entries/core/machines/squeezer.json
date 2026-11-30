@@ -1,0 +1,16 @@
+{
+  "icon": "forestry:squeezer",
+  "name": "for.gui.book.patchouli.entry.core.machine.squeezer",
+  "category": "forestry:machines",
+  "pages": [
+    {
+      "type": "patchouli:spotlight",
+      "item": "forestry:squeezer",
+      "text": "Соковыжималка — это машина, задача которой заключается в отжиме жидкостей из предметов. Например, вы можете отжать капли мёда в жидкий мёд.$(p)Найдите предмет в JEI и нажмите $(thing)R/$. Выберите рецепт в категории «$(thing)Сборщик GregTech/$» (480 EU/т)."
+    },
+    {
+      "type": "text",
+      "text": "for.gui.book.patchouli.entry.core.machine.squeezer2"
+    }
+  ]
+}

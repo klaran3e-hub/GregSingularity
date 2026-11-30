@@ -1,0 +1,16 @@
+{
+  "icon": "forestry:humus",
+  "name": "for.gui.book.patchouli.entry.core.humus",
+  "category": "forestry:core",
+  "pages": [
+    {
+      "type": "patchouli:spotlight",
+      "item": "forestry:humus",
+      "text": "Найдите предмет в JEI и нажмите $(thing)R/$. Выберите рецепт в категории «$(thing)Сборщик GregTech/$» (28 EU/т)."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "for.gui.book.patchouli.entry.core.humus1"
+    }
+  ]
+}

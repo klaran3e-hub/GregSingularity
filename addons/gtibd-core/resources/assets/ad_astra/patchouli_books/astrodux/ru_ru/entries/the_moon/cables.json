@@ -1,0 +1,12 @@
+{
+  "name": "Кабели GregTech",
+  "icon": "gtceu:gold_single_cable",
+  "sortnum": 4,
+  "category": "ad_astra:the_moon",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Используй кабели GregTech для подачи EU. Золотой кабель выдерживает HV. Сверяй допустимое напряжение и ток на линии перед подключением."
+    }
+  ]
+}

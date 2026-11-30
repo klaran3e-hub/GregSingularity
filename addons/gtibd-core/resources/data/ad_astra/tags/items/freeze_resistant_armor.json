@@ -1,0 +1,15 @@
+{
+  "replace": false,
+  "values": [
+    "ad_astra:gregsingularity_cryo_helmet",
+    "ad_astra:gregsingularity_cryo_chestplate",
+    "ad_astra:gregsingularity_cryo_leggings",
+    "ad_astra:gregsingularity_cryo_boots"
+  ],
+  "remove": [
+    "ad_astra:gregsingularity_heat_helmet",
+    "ad_astra:gregsingularity_heat_chestplate",
+    "ad_astra:gregsingularity_heat_leggings",
+    "ad_astra:gregsingularity_heat_boots"
+  ]
+}

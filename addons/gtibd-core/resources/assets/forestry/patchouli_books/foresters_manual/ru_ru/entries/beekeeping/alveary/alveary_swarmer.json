@@ -1,0 +1,16 @@
+{
+  "name": "for.gui.book.patchouli.entry.beekeeping.alveary.swarmer",
+  "category": "forestry:alveary",
+  "icon": "forestry:alveary_swarmer",
+  "pages": [
+    {
+      "type": "patchouli:spotlight",
+      "item": "forestry:alveary_swarmer",
+      "text": "Роевня улья — это специальный блок улья, который имеет 1% шанс появления роя рядом с ульем за каждое королевское желе внутри него.$(p)Найдите предмет в JEI и нажмите $(thing)R/$. Выберите рецепт в категории «$(thing)Сборщик GregTech/$» (480 EU/т)."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "for.gui.book.patchouli.entry.beekeeping.alveary.swarmer2"
+    }
+  ]
+}

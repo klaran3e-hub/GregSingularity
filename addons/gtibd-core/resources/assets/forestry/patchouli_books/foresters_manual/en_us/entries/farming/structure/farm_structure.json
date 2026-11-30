@@ -1,0 +1,16 @@
+{
+  "icon": "forestry:farm_plain_brick",
+  "name": "for.gui.book.patchouli.entry.farming.structure.farm_structure",
+  "category": "forestry:structure",
+  "pages": [
+    {
+      "type": "text",
+      "text": "for.gui.book.patchouli.entry.farming.structure.farm_structure1"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "forestry:farm_plain_brick",
+      "text": "The Bricks in the recipe can be repaced with Stone Bricks (Any variation), Smooth/Chiseled Sandstone or Quartz. The chosen material will dictate what the Farm looks like. Different materials can be combined for decorative purposes.$(p)Find this item in JEI and press $(thing)R/$ to see the $(thing)GregTech Assembler/$ recipe (28 EU/t)."
+    }
+  ]
+}

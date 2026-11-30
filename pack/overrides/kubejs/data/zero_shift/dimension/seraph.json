@@ -1,0 +1,11 @@
+{
+  "type": "zero_shift:seraph",
+  "generator": {
+    "type": "minecraft:noise",
+    "biome_source": {
+      "type": "minecraft:fixed",
+      "biome": "zero_shift:seraph"
+    },
+    "settings": "zero_shift:seraph"
+  }
+}

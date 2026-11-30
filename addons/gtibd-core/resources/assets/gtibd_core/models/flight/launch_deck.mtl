@@ -1,0 +1,31 @@
+newmtl steel
+Kd 1 1 1
+map_Kd gtibd_core:block/flight/steel
+
+newmtl iron
+Kd 1 1 1
+map_Kd gtibd_core:block/flight/iron
+
+newmtl rim
+Kd 1 1 1
+map_Kd gtibd_core:block/flight/rim
+
+newmtl safety
+Kd 1 1 1
+map_Kd gtibd_core:block/flight/safety
+
+newmtl gasket
+Kd 1 1 1
+map_Kd gtibd_core:block/flight/gasket
+
+newmtl lamp
+Kd 1 1 1
+map_Kd gtibd_core:block/flight/lamp
+
+newmtl flame
+Kd 1 1 1
+map_Kd gtibd_core:block/flight/flame
+
+newmtl flamehot
+Kd 1 1 1
+map_Kd gtibd_core:block/flight/flamehot

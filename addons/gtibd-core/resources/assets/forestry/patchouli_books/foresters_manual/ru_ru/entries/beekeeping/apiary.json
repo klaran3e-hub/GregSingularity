@@ -1,0 +1,16 @@
+{
+  "name": "for.gui.book.patchouli.entry.beekeeping.apiary",
+  "category": "forestry:beekeeping",
+  "icon": "forestry:apiary",
+  "pages": [
+    {
+      "type": "patchouli:crafting",
+      "text": "for.gui.book.patchouli.entry.beekeeping.apiary1",
+      "recipe": "zero_shift:forestry/early/apiary"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Первую пасеку можно сделать на верстаке. Поставьте её в подходящем биоме, поместите принцессу и трутня и посадите нужные пчеле цветы. У механизмов для продвинутой селекции отдельные рецепты."
+    }
+  ]
+}

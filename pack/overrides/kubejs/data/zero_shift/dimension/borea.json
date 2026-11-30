@@ -1,0 +1,11 @@
+{
+  "type": "zero_shift:borea",
+  "generator": {
+    "type": "minecraft:noise",
+    "biome_source": {
+      "type": "minecraft:fixed",
+      "biome": "zero_shift:borea"
+    },
+    "settings": "zero_shift:borea"
+  }
+}

@@ -1,0 +1,71 @@
+{
+  "type": "minecraft:min",
+  "argument1": {
+    "type": "minecraft:add",
+    "argument1": {
+      "type": "minecraft:min",
+      "argument1": {
+        "type": "minecraft:y_clamped_gradient",
+        "from_y": 50,
+        "to_y": 87,
+        "from_value": -1.4,
+        "to_value": 0.9
+      },
+      "argument2": {
+        "type": "minecraft:y_clamped_gradient",
+        "from_y": 87,
+        "to_y": 126,
+        "from_value": 0.9,
+        "to_value": -1.4
+      }
+    },
+    "argument2": {
+      "type": "minecraft:add",
+      "argument1": {
+        "type": "minecraft:noise",
+        "noise": "zero_shift:asteroid_belt_relief",
+        "xz_scale": 0.68,
+        "y_scale": 0.82
+      },
+      "argument2": {
+        "type": "minecraft:mul",
+        "argument1": 0.29,
+        "argument2": {
+          "type": "minecraft:noise",
+          "noise": "zero_shift:asteroid_belt_crust",
+          "xz_scale": 0.85,
+          "y_scale": 0.7
+        }
+      }
+    }
+  },
+  "argument2": {
+    "type": "minecraft:add",
+    "argument1": {
+      "type": "minecraft:end_islands"
+    },
+    "argument2": {
+      "type": "minecraft:mul",
+      "argument1": 0.85,
+      "argument2": {
+        "type": "minecraft:add",
+        "argument1": {
+          "type": "minecraft:noise",
+          "noise": "zero_shift:asteroid_belt_relief",
+          "xz_scale": 0.68,
+          "y_scale": 0.82
+        },
+        "argument2": {
+          "type": "minecraft:mul",
+          "argument1": 0.29,
+          "argument2": {
+            "type": "minecraft:noise",
+            "noise": "zero_shift:asteroid_belt_crust",
+            "xz_scale": 0.85,
+            "y_scale": 0.7
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "loader": "forge:obj",
+  "model": "gtibd_core:models/vehicle/courier.obj",
+  "automatic_culling": false,
+  "shade_quads": true,
+  "flip_v": true,
+  "emissive_ambient": false,
+  "visibility": {
+    "access_hatch": false,
+    "engine_core": false,
+    "gear_0": false,
+    "gear_1": false,
+    "gear_2": false,
+    "gear_3": false,
+    "shoe_0": false,
+    "shoe_1": false,
+    "shoe_2": false,
+    "shoe_3": false
+  },
+  "textures": {
+    "particle": "gtibd_core:entity/courier"
+  }
+}

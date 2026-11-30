@@ -1,0 +1,16 @@
+{
+  "icon": "forestry:fabricator",
+  "name": "for.gui.book.patchouli.entry.core.machine.fabricator",
+  "category": "forestry:machines",
+  "pages": [
+    {
+      "type": "patchouli:spotlight",
+      "item": "forestry:fabricator",
+      "text": "Электроламповый завод используется для создания электронных ламп и жидкого стекла. Для работы ему требуется энергия Redstone Flux (RF). После разогрева ему необходимо поддерживать определённый уровень тепла для работы.$(p)Найдите предмет в JEI и нажмите $(thing)R/$. Выберите рецепт в категории «$(thing)Сборщик GregTech/$» (480 EU/т)."
+    },
+    {
+      "type": "text",
+      "text": "for.gui.book.patchouli.entry.core.machine.fabricator2"
+    }
+  ]
+}

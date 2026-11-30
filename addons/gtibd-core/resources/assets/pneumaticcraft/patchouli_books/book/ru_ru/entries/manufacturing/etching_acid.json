@@ -1,0 +1,13 @@
+{
+  "name": "Ведро травильной кислоты",
+  "icon": "pneumaticcraft:etching_acid_bucket",
+  "category": "pneumaticcraft:manufacturing",
+  "advancement": "pneumaticcraft:pressure_chamber",
+  "pages": [
+    {
+      "type": "patchouli:spotlight",
+      "item": "pneumaticcraft:etching_acid_bucket",
+      "text": "Травильную кислоту получают в химическом реакторе GregTech из серной кислоты, дистиллированной воды, соляной пыли и полиэтиленовых пластин. Подайте её в $(l:manufacturing/etching_tank)травильную ванну/$ для изготовления $(l:components/pcb)печатных плат/$."
+    }
+  ]
+}

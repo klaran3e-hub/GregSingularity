@@ -1,0 +1,16 @@
+{
+  "name": "for.gui.book.patchouli.entry.beekeeping.alveary.fan",
+  "category": "forestry:alveary",
+  "icon": "forestry:alveary_fan",
+  "pages": [
+    {
+      "type": "patchouli:spotlight",
+      "item": "forestry:alveary_fan",
+      "text": "The Alveary Fan does the exact opposite of the Alveary Heater: It cools down the temperature of the Alveary.$(p)Find this item in JEI and press $(thing)R/$ to see the $(thing)GregTech Assembler/$ recipe (480 EU/t)."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "for.gui.book.patchouli.entry.beekeeping.alveary.fan2"
+    }
+  ]
+}

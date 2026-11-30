@@ -1,0 +1,16 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "gtibd_core:spaceport/tier_1/particle"
+    },
+    "facing=south": {
+      "model": "gtibd_core:spaceport/tier_1/particle"
+    },
+    "facing=west": {
+      "model": "gtibd_core:spaceport/tier_1/particle"
+    },
+    "facing=east": {
+      "model": "gtibd_core:spaceport/tier_1/particle"
+    }
+  }
+}

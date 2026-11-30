@@ -1,0 +1,16 @@
+{
+  "icon": "forestry:bottler",
+  "name": "for.gui.book.patchouli.entry.core.machine.bottler",
+  "category": "forestry:machines",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Разливочная машина — это машина, которая может использоваться для заполнения или опустошения контейнеров для жидкостей, таких как капсулы, банки или вёдра. Машина нуждается в энергии для работы, но она автоматически сбрасывает жидкости на соседний блок без необходимости в энергии."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "forestry:bottler",
+      "text": "Найдите предмет в JEI и нажмите $(thing)R/$. Выберите рецепт в категории «$(thing)Сборщик GregTech/$» (480 EU/т)."
+    }
+  ]
+}

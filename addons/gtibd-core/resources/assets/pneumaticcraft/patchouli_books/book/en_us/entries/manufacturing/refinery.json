@@ -1,0 +1,19 @@
+{
+  "name": "Oil refining in GregSingularity",
+  "icon": "gtceu:mv_distillery",
+  "category": "pneumaticcraft:manufacturing",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Route washed crude to a GregTech MV Distillery. For each batch, feed 1,000 mB and use an integrated circuit. Mode 1 produces 250 mB heavy fuel, mode 2 produces 250 mB light fuel, mode 3 produces 300 mB naphtha, and mode 4 produces 200 mB refinery gas."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Use a separate tank for each fraction. A GregTech Distillation Tower produces all four fractions from the same 1,000 mB batch. Build four output stages and keep their fluid lines separate."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Dry the feed in an MV Centrifuge. Run naphtha cracking in a GregTech Chemical Reactor and cast polyethylene with a Fluid Solidifier. PneumaticCraft still supplies the pressure chamber and specialised heat and air processes."
+    }
+  ]
+}

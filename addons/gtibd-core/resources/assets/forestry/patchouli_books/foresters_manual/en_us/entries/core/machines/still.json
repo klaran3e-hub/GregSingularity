@@ -1,0 +1,16 @@
+{
+  "name": "for.gui.book.patchouli.entry.core.machine.still",
+  "icon": "forestry:still",
+  "category": "forestry:machines",
+  "pages": [
+    {
+      "type": "patchouli:spotlight",
+      "item": "forestry:still",
+      "text": "The Still is a machine capable of refining Biomass into Ethanol, at a 10:3 ratio (for every 10 Biomass buckets processed you get 3 Ethanol buckets).$(br2)If you have Buildcraft installed, you can do the same$(p)Find this item in JEI and press $(thing)R/$ to see the $(thing)GregTech Assembler/$ recipe (480 EU/t)."
+    },
+    {
+      "type": "text",
+      "text": "for.gui.book.patchouli.entry.core.machine.still2"
+    }
+  ]
+}

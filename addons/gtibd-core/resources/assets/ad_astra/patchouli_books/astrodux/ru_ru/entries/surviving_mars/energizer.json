@@ -1,0 +1,12 @@
+{
+  "name": "Зарядка ранца",
+  "icon": "gtceu:hv_charger_4x",
+  "sortnum": 2,
+  "category": "ad_astra:surviving_mars",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Положи кирасу с ранцем в зарядник GregTech. Для экспедиционной кирасы подходит зарядник HV. Штатный реактивный скафандр Ad Astra заряжается на LuV."
+    }
+  ]
+}

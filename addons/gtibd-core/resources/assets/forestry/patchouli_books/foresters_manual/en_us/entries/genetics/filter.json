@@ -1,0 +1,24 @@
+{
+  "icon": "forestry:genetic_filter",
+  "name": "for.gui.book.patchouli.entry.genetics.filter",
+  "category": "forestry:genetics",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "The genetic filter is a pipe block that can be used to sort item. It allows helpful sorting options for item passing passing through the pipe. The gui of the filter has six rows with seven item slots each and one filter slot, one row for each side of the filter."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "forestry:genetic_filter",
+      "text": "Find this item in JEI and press $(thing)R/$ to see the $(thing)GregTech Assembler/$ recipe (480 EU/t)."
+    },
+    {
+      "type": "text",
+      "text": "for.gui.book.patchouli.entry.genetics.filter2"
+    },
+    {
+      "type": "text",
+      "text": "for.gui.book.patchouli.entry.genetics.filter3"
+    }
+  ]
+}

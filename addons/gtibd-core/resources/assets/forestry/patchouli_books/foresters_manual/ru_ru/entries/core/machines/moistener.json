@@ -1,0 +1,16 @@
+{
+  "icon": "forestry:moistener",
+  "name": "for.gui.book.patchouli.entry.core.machine.moistener",
+  "category": "forestry:machines",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Увлажнители используются для производства мицелия из пшеницы, семян и воды для использования на грибных мультифермах. Они также могут использоваться для создания мшистого булыжника и мшистых каменных кирпичей.$(br)Увлажнители лучше всего работают в тёмных местах."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "forestry:moistener",
+      "text": "Найдите предмет в JEI и нажмите $(thing)R/$. Выберите рецепт в категории «$(thing)Сборщик GregTech/$» (480 EU/т)."
+    }
+  ]
+}

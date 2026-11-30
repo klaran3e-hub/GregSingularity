@@ -1,0 +1,35 @@
+{
+  "name": "Plastic",
+  "icon": "gtceu:polyethylene_plate",
+  "category": "pneumaticcraft:components",
+  "advancement": "pneumaticcraft:tp_plant",
+  "pages": [
+    {
+      "type": "patchouli:spotlight",
+      "item": "gtceu:polyethylene_plate",
+      "text": "GregTech Polyethylene Plates are used in PneumaticCraft recipes. The Thermopneumatic Processing Plant forms them from 288 mB of polyethylene at 2.5 bar and no more than 10 °C. See the plate in JEI for the other routes."
+    },
+    {
+      "type": "spotlight",
+      "title": "Plastic Construction Brick™",
+      "item": "pneumaticcraft:plastic_brick_red",
+      "text": "These bricks are formed with $(item)Plastic Sheets/$ and any dye, and are suitable for building with.$(p)Don't walk on these with bare feet, because it hurts an unreasonable amount!$(p)$(italic)Compatible with other leading brands of construction brick./$"
+    },
+    {
+      "type": "spotlight",
+      "title": "Smooth Plastic Construction Brick™",
+      "item": "pneumaticcraft:smooth_plastic_brick_red",
+      "text": "The smooth version of the $(item)Plastic Construction Brick/$ is also suitable for building with.$(p)These bricks also have the advantage of making excellent flooring, since they will increase your walk speed!"
+    },
+    {
+      "type": "crafting",
+      "recipe": "pneumaticcraft:plastic_brick_red",
+      "recipe2": "pneumaticcraft:smooth_plastic_brick_red",
+      "text": "You can guess the recipes for the other colours"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Plastic bricks remain decorative blocks. The old furnace recipes for recovering plastic from the bricks are unavailable in GregSingularity."
+    }
+  ]
+}

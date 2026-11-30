@@ -1,0 +1,5 @@
+{
+  "gui.pccard.pattern_buffer.blocking_mode.off": "Блокировка отключена",
+  "gui.pccard.pattern_buffer.blocking_mode.off.description": "Разрешает отправлять шаблоны, даже когда входной буфер занят.",
+  "item.pccard.card_programmed_circuit": "Карта программируемой схемы"
+}

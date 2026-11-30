@@ -1,0 +1,25 @@
+{
+  "replace": false,
+  "values": [
+    "ad_astra:gregsingularity_eva_chest",
+    "ad_astra:gregsingularity_heat_helmet",
+    "ad_astra:gregsingularity_heat_chestplate",
+    "ad_astra:gregsingularity_heat_leggings",
+    "ad_astra:gregsingularity_heat_boots",
+    "ad_astra:gregsingularity_cryo_helmet",
+    "ad_astra:gregsingularity_cryo_chestplate",
+    "ad_astra:gregsingularity_cryo_leggings",
+    "ad_astra:gregsingularity_cryo_boots",
+    "ad_astra:gregsingularity_pressure_helmet",
+    "ad_astra:gregsingularity_pressure_chestplate",
+    "ad_astra:gregsingularity_pressure_leggings",
+    "ad_astra:gregsingularity_pressure_boots",
+    "ad_astra:gregsingularity_eva_helmet",
+    "ad_astra:gregsingularity_eva_leggings",
+    "ad_astra:gregsingularity_eva_boots",
+    "ad_astra:gregsingularity_refractory_helmet",
+    "ad_astra:gregsingularity_refractory_chestplate",
+    "ad_astra:gregsingularity_refractory_leggings",
+    "ad_astra:gregsingularity_refractory_boots"
+  ]
+}

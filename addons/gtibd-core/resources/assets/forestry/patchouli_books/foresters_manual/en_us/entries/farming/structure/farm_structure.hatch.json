@@ -1,0 +1,12 @@
+{
+  "icon": "forestry:farm_hatch_brick",
+  "name": "for.gui.book.patchouli.entry.farming.structure.farm_structure.hatch",
+  "category": "forestry:structure",
+  "pages": [
+    {
+      "type": "patchouli:spotlight",
+      "item": "forestry:farm_hatch_brick",
+      "text": "You can supply and extract item from the Farm by using Farm Hatches that are connected to Pipe systems.$(p)Find this item in JEI and press $(thing)R/$ to see the $(thing)GregTech Assembler/$ recipe (28 EU/t)."
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "name": "Oxygen",
+  "icon": "ad_astra:gregsingularity_oxygen_cylinder",
+  "sortnum": 5,
+  "category": "ad_astra:the_first_launch",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Make a steel cylinder in an HV Assembler and fill it with GregTech oxygen in an HV Canner. An EV titanium cylinder holds 6,000 mB. A steel cylinder holds 3,000 mB."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Open the Space tab using the helmet icon in your inventory. Equip a full suit and put cylinders in the two slots on the right. The primary cylinder supplies air first. You can top up a partially filled cylinder from a GregTech tank."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Look for ice shard ore on the Moon, Mars and Glacio. An MV Extractor yields 1,000 mB of water from four shards. Purify the water in a Distillery, electrolyze it at MV and collect oxygen and hydrogen in separate tanks. Bring an oxygen reserve from Earth on your first flight."
+    }
+  ]
+}

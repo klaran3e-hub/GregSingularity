@@ -1,0 +1,42 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "gtibd.addon.compat.mixin",
+  "compatibilityLevel": "JAVA_17",
+  "mixins": [
+    "BloomeryOcclusionMixin",
+    "compat.FallingTreeSneakMixin",
+    "compat.PipioItemSettingsMixin",
+    "compat.PipioItemTickerMixin",
+    "compat.PipioSteamFilterMixin",
+    "compat.ForestryMutationParentsMixin",
+    "compat.PneumaticEnergyCapabilityMixin",
+    "compat.PneumaticDynamoEuMixin",
+    "compat.PneumaticPressureHatchMixin",
+    "compat.PneumaticHatchBlockEntityMixin"
+  ],
+  "client": [
+    "WorldEntryMixin",
+    "PauseMenuMixin",
+    "compat.GregTechDatapackLoadingMixin",
+    "compat.GregTechRecipeLoadingMixin",
+    "compat.GregTechMultiblockLoadingMixin",
+    "compat.GeneratedPackLoadingMixin",
+    "compat.GregTechRecipeWidgetLoadingMixin",
+    "compat.JeiIngredientLoadingMixin",
+    "compat.JeiRecipeLoadingMixin",
+    "compat.PipioItemScreenMixin",
+    "compat.JeiModularIngredientMixin",
+    "compat.JeiModularTooltipMixin",
+    "compat.GregTechJeiTitleMixin",
+    "compat.QuestMapPanningMixin",
+    "compat.PlanetShaderPackMixin",
+    "compat.ShaderShadowOptionsMixin",
+    "compat.ShaderShadowIntervalMixin",
+    "compat.PlanetSkyAlphaMixin",
+    "lighting.BloomeryModelLightingMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}

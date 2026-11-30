@@ -1,0 +1,30 @@
+{
+  "name": "Twoja pierwsza Rakieta",
+  "icon": "ad_astra:nasa_workbench",
+  "sortnum": 1,
+  "category": "ad_astra:the_first_launch",
+  "pages": [
+    {
+      "type": "patchouli:spotlight",
+      "title": "Warsztat NASA",
+      "item": "ad_astra:nasa_workbench",
+      "text": "Aby zbudować rakietę, najpierw musisz zebrać wszystkie jej części: stożek, płyty, skrzydła, zbiorniki i silnik. Następnie możesz złożyć rakietę w warsztacie NASA, specjalnie zaprojektowanym warsztacie do budowy rakiet."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "ad_astra:nasa_workbench",
+      "text": "Find this item in JEI and press $(thing)R/$ to see the $(thing)GregTech Assembler/$ recipe (480 EU/t).",
+      "title": "Warsztat NASA"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "ad_astra:gregsingularity_launch_pad_tier_1",
+      "text": "Find this item in JEI and press $(thing)R/$ to see the $(thing)GregTech Assembler/$ recipe (480 EU/t).",
+      "title": "Platforma startowa"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Place the Tier I Launch Pad as one block on level ground with room for its tower. Place the Tier I rocket in the center. Each rocket needs the pad of the same tier."
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "icon": "forestry:resource_storage_bronze",
+  "name": "for.gui.book.patchouli.entry.core.resources",
+  "category": "forestry:core",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Для новых рецептов используйте апатит, олово и бронзу GregTech. Старые блоки Forestry разбираются на верстаке на девять кристаллов или слитков GregTech."
+    },
+    {
+      "type": "crafting",
+      "title": "for.gui.book.patchouli.entry.core.resources2",
+      "recipe": "forestry:resource_storage_apatite",
+      "recipe2": "zero_shift:forestry/recover/block_apatite"
+    },
+    {
+      "type": "crafting",
+      "title": "for.gui.book.patchouli.entry.core.resources4",
+      "recipe": "forestry:resource_storage_tin",
+      "recipe2": "zero_shift:forestry/recover/block_tin"
+    },
+    {
+      "type": "crafting",
+      "title": "for.gui.book.patchouli.entry.core.resources5",
+      "recipe": "forestry:resource_storage_bronze",
+      "recipe2": "zero_shift:forestry/recover/block_bronze"
+    }
+  ]
+}

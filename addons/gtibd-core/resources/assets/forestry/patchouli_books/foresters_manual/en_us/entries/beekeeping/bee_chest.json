@@ -1,0 +1,20 @@
+{
+  "name": "for.gui.book.patchouli.entry.beekeeping.chest",
+  "category": "forestry:beekeeping",
+  "icon": "forestry:bee_chest",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "During the course of your beekeeping career, it will quickly become apparent that many more bees are produced than you will know what to do with. Since only identical drones will stack with each other, and this occurs rarely, you will soon find your"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "forestry:bee_chest",
+      "text": "Find this item in JEI and press $(thing)R/$ to see the $(thing)GregTech Assembler/$ recipe (480 EU/t)."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "for.gui.book.patchouli.entry.beekeeping.chest2"
+    }
+  ]
+}

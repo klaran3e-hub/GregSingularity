@@ -1,0 +1,20 @@
+{
+  "icon": "forestry:engine_clockwork",
+  "name": "for.gui.book.patchouli.entry.core.engine.clockwork",
+  "category": "forestry:engines",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Часовой механизм — отличная альтернатива другим источникам энергии на ранних стадиях игры. Он будет выдавать от 5 до 15 RF/т в зависимости от того, насколько он намотан. Щелчок [ПКМ] на блоке двигателя наматывает его.$(br)Пока двигатель работает, он постепенно теряет силу такта."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "forestry:engine_clockwork",
+      "text": "Найдите предмет в JEI и нажмите $(thing)R/$. Выберите рецепт в категории «$(thing)Сборщик GregTech/$» (480 EU/т)."
+    },
+    {
+      "type": "text",
+      "text": "for.gui.book.patchouli.entry.core.engine.clockwork2"
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+newmtl hull
+Kd 1 1 1
+map_Kd gtibd_core:entity/tier_1_rocket
+
+newmtl gs_iron
+Kd 1 1 1
+map_Kd gtibd_core:block/flight/iron
+
+newmtl gs_steel
+Kd 1 1 1
+map_Kd gtibd_core:block/flight/steel
+
+newmtl gs_rim
+Kd 1 1 1
+map_Kd gtibd_core:block/flight/rim
+
+newmtl gs_gasket
+Kd 1 1 1
+map_Kd gtibd_core:block/flight/gasket
+
+newmtl gs_lamp
+Kd 1 1 1
+map_Kd gtibd_core:block/flight/lamp

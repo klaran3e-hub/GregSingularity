@@ -1,0 +1,11 @@
+{
+  "block.pneumaticcraft.gregsingularity_mv_energy_hatch": "MV Pressure Chamber Energy Hatch",
+  "gregsingularity.pneumatic.status.unformed": "Chamber not formed",
+  "gregsingularity.pneumatic.status.unpowered": "Waiting for EU",
+  "gregsingularity.pneumatic.status.compressing": "Compressing air",
+  "gregsingularity.pneumatic.status.at_pressure": "Working pressure reached",
+  "gregsingularity.pneumatic.buffer": "Buffer: %s / %s EU",
+  "gregsingularity.pneumatic.input": "Input up to %s V, %s A · drawing %s EU/t",
+  "gregsingularity.pneumatic.summary": "%s · %s · %s",
+  "config.jade.plugin_gtibd_core.pressure_chamber_power": "Pressure chamber power"
+}

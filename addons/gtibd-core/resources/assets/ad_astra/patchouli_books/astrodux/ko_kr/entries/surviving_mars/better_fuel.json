@@ -1,0 +1,16 @@
+{
+  "name": "더 나은 연료",
+  "icon": "ad_astra:cryo_fuel_bucket",
+  "sortnum": 3,
+  "category": "ad_astra:surviving_mars",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Combine rocket fuel, an ice shard and chilled vacuum coolant in an EV Chemical Reactor. Collect cryo fuel and warm coolant in separate outputs."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Cryo fuel powers the Tier III rocket. Check JEI for each tier’s fuel recipe."
+    }
+  ]
+}

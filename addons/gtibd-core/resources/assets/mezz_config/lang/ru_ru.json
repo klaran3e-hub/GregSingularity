@@ -1,0 +1,20 @@
+{
+  "mezz_config.config.defaultValue": "По умолчанию: %s",
+  "mezz_config.config.description": "Описание: %s",
+  "mezz_config.config.fileWatcher": "Отслеживание файлов",
+  "mezz_config.config.fileWatcher.changeSettlingDelayMilliseconds": "Задержка после изменения",
+  "mezz_config.config.fileWatcher.changeSettlingDelayMilliseconds.description": "Сколько миллисекунд ждать после последнего изменения файла перед перезагрузкой конфигурации.",
+  "mezz_config.config.fileWatcher.description": "Настройка обнаружения изменений и автоматической перезагрузки конфигурации.",
+  "mezz_config.config.fileWatcher.enabled": "Автоматически отслеживать файлы",
+  "mezz_config.config.fileWatcher.enabled.description": "Перечитывать конфигурационные файлы после изменения вне игры.",
+  "mezz_config.config.fileWatcher.missingDirectoryRetryIntervalMilliseconds": "Интервал повторного поиска каталогов",
+  "mezz_config.config.fileWatcher.missingDirectoryRetryIntervalMilliseconds.description": "Интервал в миллисекундах между попытками отследить каталоги, которые пока не существуют.",
+  "mezz_config.config.logging": "Журналирование",
+  "mezz_config.config.logging.description": "Дополнительные диагностические сообщения MezzConfig.",
+  "mezz_config.config.logging.logUntranslatedKeys": "Записывать непереведённые ключи",
+  "mezz_config.config.logging.logUntranslatedKeys.description": "Записывает ключи категорий и значений без перевода на выбранный язык. Изначально включено в среде разработки.",
+  "mezz_config.config.name": "Название: %s",
+  "mezz_config.config.requiresGameRestart": "Чтобы применить изменение, перезапустите игру.",
+  "mezz_config.config.requiresWorldRestart": "Чтобы применить изменение, перезайдите в мир.",
+  "mezz_config.config.valueValues": "Допустимые значения: %s"
+}

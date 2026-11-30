@@ -1,0 +1,25 @@
+{
+  "replace": false,
+  "values": [
+    "ad_astra:gregsingularity_launch_frame",
+    "ad_astra:gregsingularity_launch_console",
+    "ad_astra:gregsingularity_launch_support",
+    "ad_astra:gregsingularity_launch_tower",
+    "ad_astra:gregsingularity_launch_service",
+    "ad_astra:gregsingularity_launch_pad_tier_1",
+    "ad_astra:gregsingularity_launch_pad_tier_2",
+    "ad_astra:gregsingularity_launch_pad_tier_3",
+    "ad_astra:gregsingularity_launch_pad_tier_4",
+    "ad_astra:gregsingularity_launch_pad_tier_5",
+    "ad_astra:gregsingularity_launch_pad_tier_6",
+    "ad_astra:gregsingularity_launch_pad_tier_7",
+    "ad_astra:gregsingularity_spaceport_apron",
+    "ad_astra:gregsingularity_spaceport_table",
+    "ad_astra:gregsingularity_spaceport_mast",
+    "ad_astra:gregsingularity_spaceport_terminal",
+    {
+      "id": "pneumaticcraft:gregsingularity_mv_energy_hatch",
+      "required": false
+    }
+  ]
+}

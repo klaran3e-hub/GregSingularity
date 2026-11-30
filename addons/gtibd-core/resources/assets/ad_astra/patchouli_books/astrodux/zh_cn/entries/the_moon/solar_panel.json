@@ -1,0 +1,12 @@
+{
+  "name": "太阳能板",
+  "icon": "gtceu:hv_solar_panel",
+  "sortnum": 1,
+  "category": "ad_astra:the_moon",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Use a GregTech solar cover for solar generation. Install it on an exposed side of a GregTech block and connect the cable. Use a battery buffer for operation in darkness."
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "name": "Making steel",
+  "icon": "gtceu:electric_blast_furnace",
+  "sortnum": 2,
+  "category": "ad_astra:the_first_launch",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Make steel in GregTech. Bend ingots into plates with a GregTech Bender."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Some space equipment requires stainless steel. Check its part recipes in JEI."
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "name": "Tlen",
+  "icon": "ad_astra:gregsingularity_eva_helmet",
+  "sortnum": 3,
+  "category": "ad_astra:the_first_launch",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "W tym momencie możesz wystartować rakietę; jednakże, najprawdopodobniej bardzo szybko umrzesz, ponieważ na Księżycu nie ma tlenu. Aby przetrwać na Księżycu, będziesz potrzebować skafandra kosmicznego z dostarczonym tlenem oraz odpowiedniego zapasu tlenu."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "ad_astra:gregsingularity_eva_helmet",
+      "text": "Make the four EVA pieces and two oxygen cylinders. Open the space equipment tab and equip the suit and cylinders."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Produce oxygen in GregTech and pipe it to a canner. Fill both cylinders and check the reserve before leaving the cabin. Keep a spare at the landing site for the return flight."
+    }
+  ]
+}

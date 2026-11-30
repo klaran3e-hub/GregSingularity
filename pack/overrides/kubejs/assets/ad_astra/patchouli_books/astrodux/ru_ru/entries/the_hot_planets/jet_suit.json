@@ -1,0 +1,17 @@
+{
+  "name": "Гермокомплект для экспедиций",
+  "icon": "ad_astra:gregsingularity_pressure_chestplate",
+  "category": "ad_astra:the_hot_planets",
+  "sortnum": 0,
+  "pages": [
+    {
+      "type": "patchouli:spotlight",
+      "item": "ad_astra:gregsingularity_pressure_chestplate",
+      "text": "Собери герметичные детали из жаростойкого скафандра, марсианских вкладышей и венерианского теплового экрана. Рецепты доступны в JEI."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Перед вылетом проверь оба кислородных баллона. Для длительных выходов собери баллоны повышенной ёмкости в сборщике GregTech."
+    }
+  ]
+}

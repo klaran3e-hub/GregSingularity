@@ -1,0 +1,16 @@
+{
+  "icon": "forestry:fertilizer_compound",
+  "name": "for.gui.book.patchouli.entry.core.fertilizer_compound",
+  "category": "forestry:core",
+  "pages": [
+    {
+      "type": "patchouli:spotlight",
+      "item": "forestry:fertilizer_compound",
+      "text": "Найдите предмет в JEI и нажмите $(thing)R/$. Выберите рецепт в категории «$(thing)Сборщик GregTech/$» (28 EU/т)."
+    },
+    {
+      "type": "text",
+      "text": "for.gui.book.patchouli.entry.core.fertilizer_compound1"
+    }
+  ]
+}

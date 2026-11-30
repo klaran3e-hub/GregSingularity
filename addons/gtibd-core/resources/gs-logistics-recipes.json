@@ -1,0 +1,318 @@
+{
+  "add": {
+    "pipio:item_conduit": {
+      "type": "minecraft:crafting_shaped",
+      "category": "misc",
+      "pattern": [
+        "PGP",
+        "RBR",
+        "PGP"
+      ],
+      "key": {
+        "P": {
+          "item": "gtceu:bronze_plate"
+        },
+        "G": {
+          "item": "minecraft:glass"
+        },
+        "R": {
+          "item": "gtceu:iron_rod"
+        },
+        "B": {
+          "item": "gtceu:small_bronze_gear"
+        }
+      },
+      "result": {
+        "item": "pipio:item_conduit",
+        "count": 8
+      }
+    },
+    "pipio:fluid_conduit": {
+      "type": "minecraft:crafting_shaped",
+      "category": "misc",
+      "pattern": [
+        "PGP",
+        "RBR",
+        "PGP"
+      ],
+      "key": {
+        "P": {
+          "item": "gtceu:bronze_plate"
+        },
+        "G": {
+          "item": "minecraft:glass"
+        },
+        "R": {
+          "item": "minecraft:leather"
+        },
+        "B": {
+          "item": "gtceu:bronze_small_fluid_pipe"
+        }
+      },
+      "result": {
+        "item": "pipio:fluid_conduit",
+        "count": 8
+      }
+    },
+    "pipio:pipio_wrench": {
+      "type": "minecraft:crafting_shaped",
+      "category": "misc",
+      "pattern": [
+        "P P",
+        " R ",
+        " R "
+      ],
+      "key": {
+        "P": {
+          "item": "gtceu:bronze_plate"
+        },
+        "R": {
+          "item": "gtceu:iron_rod"
+        }
+      },
+      "result": {
+        "item": "pipio:pipio_wrench",
+        "count": 1
+      }
+    },
+    "pipio:upgrade_base": {
+      "type": "minecraft:crafting_shaped",
+      "category": "misc",
+      "pattern": [
+        " S ",
+        "PRP",
+        " S "
+      ],
+      "key": {
+        "P": {
+          "item": "gtceu:bronze_plate"
+        },
+        "R": {
+          "item": "minecraft:redstone"
+        },
+        "S": {
+          "item": "gtceu:tin_nugget"
+        }
+      },
+      "result": {
+        "item": "pipio:upgrade_base",
+        "count": 2
+      }
+    },
+    "pipio:basic_item_filter": {
+      "type": "minecraft:crafting_shaped",
+      "category": "misc",
+      "pattern": [
+        "PGP",
+        "RBR",
+        "PGP"
+      ],
+      "key": {
+        "P": {
+          "item": "minecraft:paper"
+        },
+        "G": {
+          "item": "minecraft:glass_pane"
+        },
+        "R": {
+          "item": "gtceu:tin_nugget"
+        },
+        "B": {
+          "item": "pipio:upgrade_base"
+        }
+      },
+      "result": {
+        "item": "pipio:basic_item_filter",
+        "count": 1
+      }
+    },
+    "pipio:basic_fluid_filter": {
+      "type": "minecraft:crafting_shaped",
+      "category": "misc",
+      "pattern": [
+        "PGP",
+        "RBR",
+        "PGP"
+      ],
+      "key": {
+        "P": {
+          "item": "minecraft:paper"
+        },
+        "G": {
+          "item": "minecraft:glass_pane"
+        },
+        "R": {
+          "item": "minecraft:leather"
+        },
+        "B": {
+          "item": "pipio:upgrade_base"
+        }
+      },
+      "result": {
+        "item": "pipio:basic_fluid_filter",
+        "count": 1
+      }
+    },
+    "pipio:advanced_item_filter": {
+      "type": "minecraft:crafting_shaped",
+      "category": "misc",
+      "pattern": [
+        "PGP",
+        "RBR",
+        "PGP"
+      ],
+      "key": {
+        "P": {
+          "item": "gtceu:steel_plate"
+        },
+        "G": {
+          "tag": "gtceu:circuits/lv"
+        },
+        "R": {
+          "item": "gtceu:tin_nugget"
+        },
+        "B": {
+          "item": "pipio:basic_item_filter"
+        }
+      },
+      "result": {
+        "item": "pipio:advanced_item_filter",
+        "count": 1
+      }
+    },
+    "pipio:extraction_speed_upgrade_1": {
+      "type": "minecraft:crafting_shaped",
+      "category": "misc",
+      "pattern": [
+        "PRP",
+        "GBG",
+        "PRP"
+      ],
+      "key": {
+        "P": {
+          "item": "gtceu:bronze_plate"
+        },
+        "R": {
+          "item": "minecraft:redstone"
+        },
+        "G": {
+          "item": "gtceu:small_bronze_gear"
+        },
+        "B": {
+          "item": "pipio:upgrade_base"
+        }
+      },
+      "result": {
+        "item": "pipio:extraction_speed_upgrade_1",
+        "count": 1
+      }
+    },
+    "pipio:extraction_speed_upgrade_2": {
+      "type": "minecraft:crafting_shaped",
+      "category": "misc",
+      "pattern": [
+        "PCP",
+        "MBM",
+        "PSP"
+      ],
+      "key": {
+        "P": {
+          "item": "gtceu:steel_plate"
+        },
+        "C": {
+          "tag": "gtceu:circuits/lv"
+        },
+        "M": {
+          "item": "gtceu:lv_conveyor_module"
+        },
+        "B": {
+          "item": "pipio:extraction_speed_upgrade_1"
+        },
+        "S": {
+          "item": "gtceu:steel_screw"
+        }
+      },
+      "result": {
+        "item": "pipio:extraction_speed_upgrade_2",
+        "count": 1
+      }
+    },
+    "pipio:extraction_speed_upgrade_3": {
+      "type": "minecraft:crafting_shaped",
+      "category": "misc",
+      "pattern": [
+        "PCP",
+        "MBM",
+        "PSP"
+      ],
+      "key": {
+        "P": {
+          "item": "gtceu:aluminium_plate"
+        },
+        "C": {
+          "tag": "gtceu:circuits/mv"
+        },
+        "M": {
+          "item": "gtceu:mv_conveyor_module"
+        },
+        "B": {
+          "item": "pipio:extraction_speed_upgrade_2"
+        },
+        "S": {
+          "item": "gtceu:aluminium_screw"
+        }
+      },
+      "result": {
+        "item": "pipio:extraction_speed_upgrade_3",
+        "count": 1
+      }
+    },
+    "pipio:extraction_speed_upgrade_4": {
+      "type": "minecraft:crafting_shaped",
+      "category": "misc",
+      "pattern": [
+        "PCP",
+        "MBM",
+        "PSP"
+      ],
+      "key": {
+        "P": {
+          "item": "gtceu:stainless_steel_plate"
+        },
+        "C": {
+          "tag": "gtceu:circuits/hv"
+        },
+        "M": {
+          "item": "gtceu:hv_conveyor_module"
+        },
+        "B": {
+          "item": "pipio:extraction_speed_upgrade_3"
+        },
+        "S": {
+          "item": "gtceu:stainless_steel_screw"
+        }
+      },
+      "result": {
+        "item": "pipio:extraction_speed_upgrade_4",
+        "count": 1
+      }
+    }
+  },
+  "remove": [
+    "pipio:conduit_probe",
+    "pipio:energy_conduit",
+    "pipio:redstone_and_filter",
+    "pipio:redstone_conduit",
+    "pipio:redstone_counting_filter",
+    "pipio:redstone_filter_base",
+    "pipio:redstone_nand_filter",
+    "pipio:redstone_nor_filter",
+    "pipio:redstone_not_filter",
+    "pipio:redstone_or_filter",
+    "pipio:redstone_sensor_filter",
+    "pipio:redstone_timer_filter",
+    "pipio:redstone_toggle_filter",
+    "pipio:redstone_xnor_filter",
+    "pipio:redstone_xor_filter"
+  ]
+}

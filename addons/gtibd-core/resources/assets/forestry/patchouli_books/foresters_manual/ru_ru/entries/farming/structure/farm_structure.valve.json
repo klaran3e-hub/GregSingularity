@@ -1,0 +1,16 @@
+{
+  "icon": "forestry:farm_valve_brick",
+  "name": "for.gui.book.patchouli.entry.farming.structure.farm_structure.valve",
+  "category": "forestry:structure",
+  "pages": [
+    {
+      "type": "text",
+      "text": "for.gui.book.patchouli.entry.farming.structure.farm_structure.valve1"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "forestry:farm_valve_brick",
+      "text": "Найдите предмет в JEI и нажмите $(thing)R/$. Выберите рецепт в категории «$(thing)Сборщик GregTech/$» (28 EU/т)."
+    }
+  ]
+}

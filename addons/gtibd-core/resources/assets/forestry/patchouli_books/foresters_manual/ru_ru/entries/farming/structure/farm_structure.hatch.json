@@ -1,0 +1,12 @@
+{
+  "icon": "forestry:farm_hatch_brick",
+  "name": "for.gui.book.patchouli.entry.farming.structure.farm_structure.hatch",
+  "category": "forestry:structure",
+  "pages": [
+    {
+      "type": "patchouli:spotlight",
+      "item": "forestry:farm_hatch_brick",
+      "text": "Вы можете подавать и извлекать предметы из мультифермы, используя фармо-люки, которые подключены к трубопроводным системам.$(p)Найдите предмет в JEI и нажмите $(thing)R/$. Выберите рецепт в категории «$(thing)Сборщик GregTech/$» (28 EU/т)."
+    }
+  ]
+}

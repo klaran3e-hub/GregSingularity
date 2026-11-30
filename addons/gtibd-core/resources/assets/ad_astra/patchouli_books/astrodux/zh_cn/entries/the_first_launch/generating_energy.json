@@ -1,0 +1,16 @@
+{
+  "name": "发电",
+  "icon": "gtceu:hv_steam_turbine",
+  "sortnum": 0,
+  "category": "ad_astra:the_first_launch",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Supply the spaceport with GregTech EU. An HV Steam Turbine and gold cable can power its devices. A battery buffer provides energy when generation stops."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Bring an HV Combustion Generator, diesel and a charged battery buffer to the first base. Connect them with gold cable. Supply the distillery and electrolyzer through an MV step-down line. Solar covers can supplement the reserve on sunlit surfaces."
+    }
+  ]
+}

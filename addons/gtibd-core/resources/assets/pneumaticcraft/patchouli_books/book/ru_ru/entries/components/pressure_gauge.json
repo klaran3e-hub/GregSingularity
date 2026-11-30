@@ -1,0 +1,17 @@
+{
+  "name": "Датчик давления",
+  "icon": "pneumaticcraft:pressure_gauge",
+  "category": "pneumaticcraft:components",
+  "advancement": "pneumaticcraft:root",
+  "pages": [
+    {
+      "type": "text",
+      "text": "This is a crafting component for other devices. It has no use on its own."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "pneumaticcraft:pressure_gauge",
+      "text": "Найдите предмет в JEI и нажмите $(thing)R/$. Выберите рецепт в категории «$(thing)Сборщик GregTech/$» (24 EU/т)."
+    }
+  ]
+}

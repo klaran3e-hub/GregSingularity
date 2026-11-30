@@ -1,0 +1,16 @@
+{
+  "icon": "forestry:rainmaker",
+  "name": "for.gui.book.patchouli.entry.core.machine.rainmaker",
+  "category": "forestry:machines",
+  "pages": [
+    {
+      "type": "patchouli:spotlight",
+      "item": "forestry:rainmaker",
+      "text": "The Rainmaker is a machine that, when placed, will wait for the player to give it an Iodine Charge or a Dissipation Charge.$(p)Find this item in JEI and press $(thing)R/$ to see the $(thing)GregTech Assembler/$ recipe (480 EU/t)."
+    },
+    {
+      "type": "text",
+      "text": "for.gui.book.patchouli.entry.core.machine.rainmaker2"
+    }
+  ]
+}

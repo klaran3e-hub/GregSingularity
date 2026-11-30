@@ -1,0 +1,5 @@
+{
+  "item.ae2_toggleable_view_cell.toggleable_view_cell": "Переключаемая ячейка фильтрации",
+  "item.ae2_toggleable_view_cell.toggleable_view_cell.tooltip.enabled": "Включена: %s",
+  "item.ae2_toggleable_view_cell.toggleable_view_cell.tooltip.howto": "ПКМ для переключения"
+}

@@ -1,0 +1,12 @@
+{
+  "name": "액체 파이프",
+  "icon": "gtceu:stainless_steel_normal_fluid_pipe",
+  "sortnum": 1,
+  "category": "ad_astra:surviving_mars",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Move oxygen and fuel through GregTech pipes. Stainless steel pipes can carry oxygen. Check the pipe temperature rating in JEI before transporting hot fluids."
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "icon": "forestry:humus",
+  "name": "for.gui.book.patchouli.entry.core.humus",
+  "category": "forestry:core",
+  "pages": [
+    {
+      "type": "patchouli:spotlight",
+      "item": "forestry:humus",
+      "text": "Find this item in JEI and press $(thing)R/$ to see the $(thing)GregTech Assembler/$ recipe (28 EU/t)."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "for.gui.book.patchouli.entry.core.humus1"
+    }
+  ]
+}
