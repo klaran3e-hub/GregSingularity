@@ -64,7 +64,7 @@
   "gtse.machine.macro_blast_furnace.tooltip.0": "До нихромовых катушек включительно выполняет 64 параллельных цикла.",
   "gtse.machine.macro_blast_furnace.tooltip.1": "Каждый уровень катушек выше нихрома увеличивает число параллельных циклов в 4 раза.",
   "gtse.machine.personal_beacon.tooltip.0": "Подайте зелье, чтобы его эффект применился к владельцу.",
-  "gtse.machine.personal_beacon.tooltip.1": "Базовое потребление — 30 EU/t. Каждый уровень напряжения повышает силу эффекта на 1.",
+  "gtse.machine.personal_beacon.tooltip.1": "Базовое потребление: 30 EU/t. Каждый уровень напряжения повышает силу эффекта на 1.",
   "gtse.multiblock.pattern.error.hulls": "Все корпуса должны быть одного типа.",
   "gtse.tooltip.laser_hatch": "Поддерживает лазерные люки.",
   "gtse.tooltip.leveled_hull_machine.0": "Все корпуса должны быть одного типа.",
