@@ -17,7 +17,8 @@
     "compat.PipioFilterSizeMixin",
     "compat.PipioFilterMenuMixin",
     "compat.DrawerLockToggleMixin",
-    "compat.DrawerLockExtractionMixin"
+    "compat.DrawerLockExtractionMixin",
+    "compat.DrawerSlotLockMixin"
   ],
   "client": [
     "WorldEntryMixin",
@@ -39,7 +40,8 @@
     "compat.ShaderShadowIntervalMixin",
     "compat.PlanetSkyAlphaMixin",
     "lighting.BloomeryModelLightingMixin",
-    "compat.PipioFilterScreenMixin"
+    "compat.PipioFilterScreenMixin",
+    "compat.DrawerLockIconMixin"
   ],
   "injectors": {
     "defaultRequire": 1

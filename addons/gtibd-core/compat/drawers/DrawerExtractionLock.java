@@ -13,14 +13,16 @@ import net.minecraft.world.InteractionHand;
 import net.minecraft.world.InteractionResult;
 
 /**
- * Sneak + right click with an empty hand on a filled drawer toggles Storage Drawers' item lock (the padlock icon).
- * A locked drawer keeps its item, accepts deliveries and gives items to players, but pipes, conduits and ME
- * storage buses cannot pull from it.
+ * Sneak + right click with an empty hand on a filled drawer slot locks that slot. A locked slot keeps its
+ * item, accepts deliveries and gives items to players, but pipes, conduits and ME storage buses cannot pull
+ * from it. Compacting drawers share one storage between their slots, so they lock as a whole through Storage
+ * Drawers' own item lock.
  */
 public final class DrawerExtractionLock {
     private DrawerExtractionLock() {}
 
     public static boolean blocksExtraction(IDrawer drawer) {
+        if (drawer instanceof DrawerLockState slot) return slot.gsLocked();
         return drawer.getAttributes().isItemLocked(LockAttribute.LOCK_POPULATED);
     }
 
@@ -29,11 +31,21 @@ public final class DrawerExtractionLock {
         var player = context.player;
         if (context.slot < 0 || !player.m_6144_() || !player.m_21120_(InteractionHand.MAIN_HAND).m_41619_()) return null;
         if (!(context.level.m_7702_(context.pos) instanceof BlockEntityDrawers drawers)) return null;
-        if (drawers.getGroup().getDrawer(context.slot).isEmpty()) return null;
+        IDrawer drawer = drawers.getGroup().getDrawer(context.slot);
+        if (drawer.isEmpty()) return null;
         if (context.level.f_46443_) return InteractionResult.SUCCESS;
-        if (!(drawers.getDrawerAttributes() instanceof IDrawerAttributesModifiable attributes)) return null;
-        boolean locked = !attributes.isItemLocked(LockAttribute.LOCK_POPULATED);
-        attributes.setItemLocked(LockAttribute.LOCK_POPULATED, locked);
+        boolean locked;
+        if (drawer instanceof DrawerLockState slot) {
+            locked = !slot.gsLocked();
+            slot.gsSetLocked(locked);
+            drawers.m_6596_();
+            context.level.m_7260_(context.pos, context.state, context.state, 3);
+        } else if (drawers.getDrawerAttributes() instanceof IDrawerAttributesModifiable attributes) {
+            locked = !attributes.isItemLocked(LockAttribute.LOCK_POPULATED);
+            attributes.setItemLocked(LockAttribute.LOCK_POPULATED, locked);
+        } else {
+            return null;
+        }
         player.m_5661_(Component.m_237115_(locked
             ? "message.gregsingularity.drawer_locked" : "message.gregsingularity.drawer_unlocked"), true);
         context.level.m_5594_(null, context.pos, SoundEvent.m_262824_(new ResourceLocation("minecraft",
