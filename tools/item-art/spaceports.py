@@ -272,6 +272,46 @@ def atlas(tier):
                 else:
                     tile.putpixel((x, y), tuple(max(0, min(255, ch + grain)) for ch in base))
         d = ImageDraw.Draw(tile)
+        lighter = tuple(min(255, n + 30) for n in base)
+        darker = tuple(max(0, n - 34) for n in base)
+        if key == 'beam':
+            # Lattice girder: chords along both edges with X bracing between them.
+            d.line((0, 0, 15, 0), fill=lighter); d.line((0, 15, 15, 15), fill=darker)
+            d.line((0, 1, 15, 14), fill=darker); d.line((0, 14, 15, 1), fill=darker)
+            d.line((1, 1, 14, 14), fill=lighter); d.line((1, 13, 14, 0), fill=lighter)
+            for x, y in ((2, 7), (13, 7)):
+                d.point((x, y), fill=(41, 48, 54)); d.point((x, y - 1), fill=(162, 171, 166))
+        if key == 'grate':
+            # Open walkway grating: slots with a lit upper lip.
+            for y in range(1, 16, 4):
+                for x in range(1, 16, 5):
+                    d.rectangle((x, y, x + 3, y + 1), fill=(22, 26, 29))
+                    d.line((x, y - 1, x + 3, y - 1), fill=lighter)
+        if key == 'deck':
+            # Diamond tread plate with scorch marks from launches.
+            for y in range(1, 16, 4):
+                for x in range(1 + (y // 4) % 2 * 2, 16, 4):
+                    d.point((x, y), fill=lighter); d.point((x + 1, y + 1), fill=darker)
+            for _ in range(9):
+                x, y = rng.randrange(16), rng.randrange(16)
+                d.point((x, y), fill=(36, 34, 33))
+                if x < 15: d.point((x + 1, y), fill=(52, 50, 48))
+        if key == 'caution':
+            # Worn leading edge on the hazard stripes.
+            d.line((0, 0, 15, 0), fill=(236, 196, 104))
+        if key in {'foot', 'panel', 'bracket'}:
+            d.line((0, 0, 15, 0), fill=lighter); d.line((0, 0, 0, 15), fill=lighter)
+            d.line((0, 15, 15, 15), fill=darker); d.line((15, 0, 15, 15), fill=darker)
+        if key == 'foot':
+            # Soot settles on the footing nearest the exhaust.
+            for _ in range(14):
+                x, y = rng.randrange(16), rng.randrange(8, 16)
+                d.point((x, y), fill=tuple(max(0, n - 22) for n in base))
+        if key == 'zinc':
+            # Galvanised spangle.
+            for _ in range(10):
+                x, y = rng.randrange(1, 15), rng.randrange(1, 15)
+                d.point((x, y), fill=lighter)
         if key in {'panel', 'foot', 'deck', 'caution', 'ceramic', 'bracket'}:
             for x, y in [(2, 2), (13, 2), (2, 13), (13, 13)]:
                 d.point((x, y), fill=(41, 48, 54))
