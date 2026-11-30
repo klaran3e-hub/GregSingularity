@@ -6,7 +6,7 @@
   icon: "gtceu:gregsingularity_zpm_commissioning_report",
   title: "ZPM",
   id: "40982894BEC49CD0",
-  order_index: 10,
+  order_index: 11,
   quest_links: [],
   images: [
     {
@@ -4715,6 +4715,99 @@
           item: "gtceu:gregsingularity_factory_token",
           count: 24,
           id: "4DF4DDAABF31B829",
+          team_reward: true
+        }
+      ]
+    },
+    {
+      id: "4BD55F7BCF0EABE0",
+      title: "Заказ снабжения: европиевые листы",
+      description: ["{gs.q.4bd55f7bcf0eabe0}"],
+      x: -12.583,
+      y: 7.398,
+      shape: "circle",
+      size: 1,
+      optional: true,
+      dependencies: ["4EAE2F8FCD194ECC", "4D615F0A712CEC5D"],
+      can_repeat: true,
+      repeat_cooldown: 300,
+      tasks: [
+        {
+          id: "4F2039DFB3A817F8",
+          type: "item",
+          item: "gtceu:europium_plate",
+          count: 8,
+          consume_items: true
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 24,
+          id: "4B46741D82C2BFA1",
+          team_reward: true
+        }
+      ]
+    },
+    {
+      id: "4B445C36350EE16B",
+      title: "Заказ снабжения: ванадий-галлиевый провод",
+      description: ["{gs.q.4b445c36350ee16b}"],
+      x: -14.436,
+      y: 7.029,
+      shape: "circle",
+      size: 1,
+      optional: true,
+      dependencies: ["4EAE2F8FCD194ECC", "4D615F0A712CEC5D"],
+      can_repeat: true,
+      repeat_cooldown: 300,
+      tasks: [
+        {
+          id: "404E5C8E1F86E88A",
+          type: "item",
+          item: "gtceu:vanadium_gallium_single_wire",
+          count: 32,
+          consume_items: true
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 24,
+          id: "4369295B3739EDCB",
+          team_reward: true
+        }
+      ]
+    },
+    {
+      id: "40AB7AE66D31F68B",
+      title: "Заказ снабжения: америций",
+      description: ["{gs.q.40ab7ae66d31f68b}"],
+      x: -15.534,
+      y: 5.827,
+      shape: "circle",
+      size: 1,
+      optional: true,
+      dependencies: ["4EAE2F8FCD194ECC", "4D615F0A712CEC5D"],
+      can_repeat: true,
+      repeat_cooldown: 300,
+      tasks: [
+        {
+          id: "4D0B552B7EE9EE7E",
+          type: "item",
+          item: "gtceu:americium_ingot",
+          count: 8,
+          consume_items: true
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 25,
+          id: "4B4616F97A2B384E",
           team_reward: true
         }
       ]

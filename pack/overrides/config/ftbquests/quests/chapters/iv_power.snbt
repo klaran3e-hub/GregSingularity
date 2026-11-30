@@ -6,7 +6,7 @@
   icon: "gtceu:gregsingularity_iv_commissioning_report",
   title: "IV",
   id: "497ECACFBAD16047",
-  order_index: 8,
+  order_index: 9,
   quest_links: [],
   images: [
     {
@@ -5217,6 +5217,99 @@
           item: "gtceu:gregsingularity_factory_token",
           count: 18,
           id: "4D33B9D1D56AB2BC",
+          team_reward: true
+        }
+      ]
+    },
+    {
+      id: "4CA452CDF3D71856",
+      title: "Заказ снабжения: вольфрамовые листы",
+      description: ["{gs.q.4ca452cdf3d71856}"],
+      x: 7.137,
+      y: 3.017,
+      shape: "circle",
+      size: 1,
+      optional: true,
+      dependencies: ["4B2F01C443C485F4", "4D615F0A712CEC5D"],
+      can_repeat: true,
+      repeat_cooldown: 300,
+      tasks: [
+        {
+          id: "4170750CCE378C64",
+          type: "item",
+          item: "gtceu:tungsten_plate",
+          count: 16,
+          consume_items: true
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 18,
+          id: "4E9D6C5FB54A6696",
+          team_reward: true
+        }
+      ]
+    },
+    {
+      id: "460AC340649F2296",
+      title: "Заказ снабжения: платиновые листы",
+      description: ["{gs.q.460ac340649f2296}"],
+      x: 3.769,
+      y: -5.114,
+      shape: "circle",
+      size: 1,
+      optional: true,
+      dependencies: ["4B2F01C443C485F4", "4D615F0A712CEC5D"],
+      can_repeat: true,
+      repeat_cooldown: 300,
+      tasks: [
+        {
+          id: "43DDEDD7159E82DE",
+          type: "item",
+          item: "gtceu:platinum_plate",
+          count: 16,
+          consume_items: true
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 18,
+          id: "4241D9774669FA5C",
+          team_reward: true
+        }
+      ]
+    },
+    {
+      id: "4AAE274A3424CA64",
+      title: "Заказ снабжения: вольфрамовый кабель",
+      description: ["{gs.q.4aae274a3424ca64}"],
+      x: 9.662,
+      y: 9.114,
+      shape: "circle",
+      size: 1,
+      optional: true,
+      dependencies: ["4B2F01C443C485F4", "4D615F0A712CEC5D"],
+      can_repeat: true,
+      repeat_cooldown: 300,
+      tasks: [
+        {
+          id: "4678DB5326C42ABA",
+          type: "item",
+          item: "gtceu:tungsten_single_cable",
+          count: 32,
+          consume_items: true
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 18,
+          id: "4CBFAADB9C30D191",
           team_reward: true
         }
       ]

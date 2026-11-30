@@ -6,7 +6,7 @@
   icon: "gtceu:gregsingularity_luv_commissioning_report",
   title: "LuV",
   id: "4333D286358919B5",
-  order_index: 9,
+  order_index: 10,
   quest_links: [],
   images: [
     {
@@ -6243,6 +6243,99 @@
           item: "gtceu:gregsingularity_factory_token",
           count: 21,
           id: "473B99400E0B4F21",
+          team_reward: true
+        }
+      ]
+    },
+    {
+      id: "49DCD867B61580FD",
+      title: "Заказ снабжения: листы HSS-G",
+      description: ["{gs.q.49dcd867b61580fd}"],
+      x: -9.618,
+      y: 10.017,
+      shape: "circle",
+      size: 1,
+      optional: true,
+      dependencies: ["4D8B18D88F28756F", "4D615F0A712CEC5D"],
+      can_repeat: true,
+      repeat_cooldown: 300,
+      tasks: [
+        {
+          id: "4ED1E6FCAE869148",
+          type: "item",
+          item: "gtceu:hssg_plate",
+          count: 16,
+          consume_items: true
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 21,
+          id: "41B38B9287A489C4",
+          team_reward: true
+        }
+      ]
+    },
+    {
+      id: "46F8F68EC66F37F3",
+      title: "Заказ снабжения: ниобий-титановый кабель",
+      description: ["{gs.q.46f8f68ec66f37f3}"],
+      x: -9.847,
+      y: 6.321,
+      shape: "circle",
+      size: 1,
+      optional: true,
+      dependencies: ["4D8B18D88F28756F", "4D615F0A712CEC5D"],
+      can_repeat: true,
+      repeat_cooldown: 300,
+      tasks: [
+        {
+          id: "4EBCCC839EC2EABD",
+          type: "item",
+          item: "gtceu:niobium_titanium_single_cable",
+          count: 32,
+          consume_items: true
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 21,
+          id: "41BC9E834669B367",
+          team_reward: true
+        }
+      ]
+    },
+    {
+      id: "42830EC785F3BD9B",
+      title: "Заказ снабжения: молибденовая пыль",
+      description: ["{gs.q.42830ec785f3bd9b}"],
+      x: -6.067,
+      y: 8.446,
+      shape: "circle",
+      size: 1,
+      optional: true,
+      dependencies: ["4D8B18D88F28756F", "4D615F0A712CEC5D"],
+      can_repeat: true,
+      repeat_cooldown: 300,
+      tasks: [
+        {
+          id: "4B5F8CA72E5D3D23",
+          type: "item",
+          item: "gtceu:molybdenum_dust",
+          count: 32,
+          consume_items: true
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 21,
+          id: "401E1FED63390043",
           team_reward: true
         }
       ]

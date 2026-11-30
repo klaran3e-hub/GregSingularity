@@ -6,7 +6,7 @@
   icon: "gtceu:gregsingularity_reclaim_reclamation_certificate",
   title: "Регенерация",
   id: "43A88D4425C41E02",
-  order_index: 14,
+  order_index: 15,
   quest_links: [],
   images: [
     {
@@ -461,6 +461,274 @@
           item: "gtceu:gregsingularity_factory_token",
           count: 18,
           id: "466BCA42A8B85BA3"
+        }
+      ]
+    },
+    {
+      id: "49AE3E097AFA92C9",
+      title: "Свежий электролит",
+      description: ["{gs.q.49ae3e097afa92c9}"],
+      x: -12.98,
+      y: 6.654,
+      shape: "circle",
+      size: 1,
+      optional: true,
+      dependencies: ["42CCC23524F26DC8"],
+      tasks: [
+        {
+          id: "43E2D2DED1673887",
+          type: "fluid",
+          fluid: "kubejs:reclaim_electrolyte",
+          amount: 8000
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 18,
+          id: "4C3084208B3CA88F"
+        }
+      ]
+    },
+    {
+      id: "4A6DDD8D69D6BEAA",
+      title: "Отработанный электролит",
+      description: ["{gs.q.4a6ddd8d69d6beaa}"],
+      x: -12.98,
+      y: 8.454,
+      shape: "circle",
+      size: 1,
+      optional: true,
+      dependencies: ["4ADD91010E456696"],
+      tasks: [
+        {
+          id: "426573E09C8772C3",
+          type: "fluid",
+          fluid: "kubejs:reclaim_spent_electrolyte",
+          amount: 8000
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 18,
+          id: "41A7111CAEAB5EC1"
+        }
+      ]
+    },
+    {
+      id: "465105930D3DA20B",
+      title: "Фильтрат",
+      description: ["{gs.q.465105930d3da20b}"],
+      x: -12.98,
+      y: 10.254,
+      shape: "circle",
+      size: 1,
+      optional: true,
+      dependencies: ["4800A8E899A22526"],
+      tasks: [
+        {
+          id: "4EB6190426F71415",
+          type: "fluid",
+          fluid: "kubejs:reclaim_permeate",
+          amount: 6000
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 18,
+          id: "4DE19E34EED6ACCF"
+        }
+      ]
+    },
+    {
+      id: "4D7D1F104355C609",
+      title: "Рассол",
+      description: ["{gs.q.4d7d1f104355c609}"],
+      x: -12.98,
+      y: 12.054,
+      shape: "circle",
+      size: 1,
+      optional: true,
+      dependencies: ["4800A8E899A22526"],
+      tasks: [
+        {
+          id: "4CA1F1BC0D61A6A3",
+          type: "fluid",
+          fluid: "kubejs:reclaim_brine",
+          amount: 2000
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 18,
+          id: "499E4862F0C2B6B7"
+        }
+      ]
+    },
+    {
+      id: "4D0BE360F0A20FF3",
+      title: "Выработанный рассол",
+      description: ["{gs.q.4d0be360f0a20ff3}"],
+      x: -12.98,
+      y: 13.854,
+      shape: "circle",
+      size: 1,
+      optional: true,
+      dependencies: ["42052B6DC519BC94"],
+      tasks: [
+        {
+          id: "47FAFD11D6EDE7B6",
+          type: "fluid",
+          fluid: "kubejs:reclaim_depleted_brine",
+          amount: 1600
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 18,
+          id: "4FDDBEEE3978A1F7"
+        }
+      ]
+    },
+    {
+      id: "49E83E4666B67E05",
+      title: "Регенерированная кислота",
+      description: ["{gs.q.49e83e4666b67e05}"],
+      x: -12.98,
+      y: 15.654,
+      shape: "circle",
+      size: 1,
+      optional: true,
+      dependencies: ["44466CAC806A9642"],
+      tasks: [
+        {
+          id: "4568FA382C664328",
+          type: "fluid",
+          fluid: "kubejs:reclaim_recovered_acid",
+          amount: 1200
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 18,
+          id: "42975853D225796D"
+        }
+      ]
+    },
+    {
+      id: "498CE7CE3C957706",
+      title: "Восстановленный электролит",
+      description: ["{gs.q.498ce7ce3c957706}"],
+      x: -12.98,
+      y: 17.454,
+      shape: "circle",
+      size: 1,
+      optional: true,
+      dependencies: ["43C508CD113D01B5"],
+      tasks: [
+        {
+          id: "42910D238C483976",
+          type: "fluid",
+          fluid: "kubejs:reclaim_recovered_electrolyte",
+          amount: 7000
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 18,
+          id: "440BAB232572DC7A"
+        }
+      ]
+    },
+    {
+      id: "441FD85555933B4F",
+      title: "Расширенные поставщики для коллектора",
+      description: ["{gs.q.441fd85555933b4f}"],
+      x: -12.98,
+      y: 19.254,
+      shape: "circle",
+      size: 1,
+      optional: true,
+      dependencies: ["4970F09FD7718C60", "42CD00781A6927BF"],
+      tasks: [
+        {
+          id: "434B07F9E331A976",
+          type: "item",
+          item: "expatternprovider:ex_pattern_provider",
+          count: 4
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 18,
+          id: "48C40CA0486FA6C6"
+        }
+      ]
+    },
+    {
+      id: "494A22530CC3DDC9",
+      title: "Регуляторы жидкости UV",
+      description: ["{gs.q.494a22530cc3ddc9}"],
+      x: -12.98,
+      y: 21.054,
+      shape: "circle",
+      size: 1,
+      optional: true,
+      dependencies: ["4590A38032E4412F"],
+      tasks: [
+        {
+          id: "4808D9B410E68966",
+          type: "item",
+          item: "gtceu:uv_fluid_regulator",
+          count: 8
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 18,
+          id: "433440AB9F06F5F1"
+        }
+      ]
+    },
+    {
+      id: "494F608026C7C33A",
+      title: "Замкнутый контур",
+      description: ["{gs.q.494f608026c7c33a}"],
+      x: -12.98,
+      y: 22.854,
+      shape: "circle",
+      size: 1,
+      optional: true,
+      dependencies: ["456BA49EB7055C25"],
+      tasks: [
+        {
+          id: "40DD3B8290FE7E0F",
+          type: "checkmark"
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 18,
+          id: "4A45AC4357E1A774"
         }
       ]
     }

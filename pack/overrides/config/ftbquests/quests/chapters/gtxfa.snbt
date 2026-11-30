@@ -6,7 +6,7 @@
   icon: "gtceu:tiny_copper_dust",
   title: "Ресурсные пчёлы",
   id: "437BD02074DC74B0",
-  order_index: 21,
+  order_index: 23,
   quest_links: [],
   images: [
     {
@@ -713,6 +713,457 @@
           item: "gtceu:gregsingularity_factory_token",
           count: 5,
           id: "4C3CECC126084031"
+        }
+      ]
+    },
+    {
+      id: "4ECB098CD34D7604",
+      title: "Электрический анализатор пчёл",
+      description: ["{gs.q.4ecb098cd34d7604}"],
+      x: -10.8,
+      y: 8.505,
+      shape: "circle",
+      size: 1,
+      optional: true,
+      dependencies: ["4EBD51C539ECCCBC"],
+      tasks: [
+        {
+          id: "469110DB22A4C198",
+          type: "item",
+          item: "gtxfa:electric_bee_analyzer"
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 5,
+          id: "422A6BAD8ECCF8BC"
+        }
+      ]
+    },
+    {
+      id: "4AA42FF1611C0F0A",
+      title: "Электрический сачок",
+      description: ["{gs.q.4aa42ff1611c0f0a}"],
+      x: -10.8,
+      y: 10.305,
+      shape: "circle",
+      size: 1,
+      optional: true,
+      dependencies: ["4EBD51C539ECCCBC"],
+      tasks: [
+        {
+          id: "4EEBB475D0703D41",
+          type: "item",
+          item: "gtxfa:electric_scoop"
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 5,
+          id: "47C2C9C1D3287916"
+        }
+      ]
+    },
+    {
+      id: "48945DB0F90A741A",
+      title: "Электрический секатор",
+      description: ["{gs.q.48945db0f90a741a}"],
+      x: -10.8,
+      y: 12.105,
+      shape: "circle",
+      size: 1,
+      optional: true,
+      dependencies: ["4EBD51C539ECCCBC"],
+      tasks: [
+        {
+          id: "495E1ADBCEE138A6",
+          type: "item",
+          item: "gtxfa:electric_pruner"
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 5,
+          id: "492FDC9F597A21E4"
+        }
+      ]
+    },
+    {
+      id: "4960DC1208E5FB0A",
+      title: "Пустые модули",
+      description: ["{gs.q.4960dc1208e5fb0a}"],
+      x: -10.8,
+      y: 13.905,
+      shape: "circle",
+      size: 1,
+      optional: true,
+      dependencies: ["4EBD51C539ECCCBC"],
+      tasks: [
+        {
+          id: "4A12C25F341DCD7E",
+          type: "item",
+          item: "gtxfa:blank_module",
+          count: 2
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 5,
+          id: "4F6CE4DE6B59C15D"
+        }
+      ]
+    },
+    {
+      id: "42897ECA46994F06",
+      title: "Электрическая пасека EV",
+      description: ["{gs.q.42897eca46994f06}"],
+      x: -10.8,
+      y: 15.705,
+      shape: "circle",
+      size: 1,
+      optional: true,
+      dependencies: ["4EBD51C539ECCCBC", "463599FF8883FD0D"],
+      tasks: [
+        {
+          id: "42FB8A1C2EBA6B4E",
+          type: "item",
+          item: "gtxfa:ev_electric_apiary"
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 5,
+          id: "48C3301E18BAE32D"
+        }
+      ]
+    },
+    {
+      id: "4FAA5A57393B99C5",
+      title: "Электрическая пасека IV",
+      description: ["{gs.q.4faa5a57393b99c5}"],
+      x: -8.4,
+      y: 8.505,
+      shape: "circle",
+      size: 1,
+      optional: true,
+      dependencies: ["42897ECA46994F06", "4C4F332D5A35474D"],
+      tasks: [
+        {
+          id: "4B930FF235B92867",
+          type: "item",
+          item: "gtxfa:iv_electric_apiary"
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 5,
+          id: "40B003AB44EA3374"
+        }
+      ]
+    },
+    {
+      id: "4B0468FF8840E577",
+      title: "Электрическая пасека LuV",
+      description: ["{gs.q.4b0468ff8840e577}"],
+      x: -6,
+      y: 8.505,
+      shape: "circle",
+      size: 1,
+      optional: true,
+      dependencies: ["4FAA5A57393B99C5", "46246E20CC8ECB99"],
+      tasks: [
+        {
+          id: "46A075205503095A",
+          type: "item",
+          item: "gtxfa:luv_electric_apiary"
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 5,
+          id: "4EC5F9A8A7253E62"
+        }
+      ]
+    },
+    {
+      id: "4E1A4A6BB02D5B9B",
+      title: "Электрическая пасека ZPM",
+      description: ["{gs.q.4e1a4a6bb02d5b9b}"],
+      x: -3.6,
+      y: 8.505,
+      shape: "circle",
+      size: 1,
+      optional: true,
+      dependencies: ["4B0468FF8840E577", "453BEE93E4E1DC53"],
+      tasks: [
+        {
+          id: "417CDBC750285866",
+          type: "item",
+          item: "gtxfa:zpm_electric_apiary"
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 5,
+          id: "461118876BF9A9C3"
+        }
+      ]
+    },
+    {
+      id: "49B18001EA68F1DF",
+      title: "Электрическая пасека UV",
+      description: ["{gs.q.49b18001ea68f1df}"],
+      x: -1.2,
+      y: 8.505,
+      shape: "circle",
+      size: 1,
+      optional: true,
+      dependencies: ["4E1A4A6BB02D5B9B", "4901380DFC8E746C"],
+      tasks: [
+        {
+          id: "463BC8699833CE5B",
+          type: "item",
+          item: "gtxfa:uv_electric_apiary"
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 5,
+          id: "4E94670A3AAAE66B"
+        }
+      ]
+    },
+    {
+      id: "49F7D70C7CD6B276",
+      title: "Оловянные соты",
+      description: ["{gs.q.49f7d70c7cd6b276}"],
+      x: -10.8,
+      y: 17.505,
+      shape: "circle",
+      size: 1,
+      optional: true,
+      dependencies: ["412D7A6751BA858E"],
+      tasks: [
+        {
+          id: "4D34DB62A8474EBF",
+          type: "item",
+          item: "gtxfa:tin_comb",
+          count: 4
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 5,
+          id: "4823D31CF1B73730"
+        }
+      ]
+    },
+    {
+      id: "4A3D59801DBB160F",
+      title: "Золотые соты",
+      description: ["{gs.q.4a3d59801dbb160f}"],
+      x: -10.8,
+      y: 19.305,
+      shape: "circle",
+      size: 1,
+      optional: true,
+      dependencies: ["4BC24368B296BF40"],
+      tasks: [
+        {
+          id: "43F9E0CA582E6FCC",
+          type: "item",
+          item: "gtxfa:gold_comb",
+          count: 4
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 5,
+          id: "4710F3DED03E0526"
+        }
+      ]
+    },
+    {
+      id: "4FAC322F8793AD2A",
+      title: "Резиновые соты",
+      description: ["{gs.q.4fac322f8793ad2a}"],
+      x: -10.8,
+      y: 21.105,
+      shape: "circle",
+      size: 1,
+      optional: true,
+      dependencies: ["492CE7EF4E60ADA6"],
+      tasks: [
+        {
+          id: "4DAFFC0E61813D4C",
+          type: "item",
+          item: "gtxfa:rubber_comb",
+          count: 4
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 5,
+          id: "472E841DB6B5F3EC"
+        }
+      ]
+    },
+    {
+      id: "44B7DDD3D7E4BEAA",
+      title: "Соты со смазкой",
+      description: ["{gs.q.44b7ddd3d7e4beaa}"],
+      x: -10.8,
+      y: 22.905,
+      shape: "circle",
+      size: 1,
+      optional: true,
+      dependencies: ["4C913228F19FE7CD"],
+      tasks: [
+        {
+          id: "4E5B97AA0EB980B8",
+          type: "item",
+          item: "gtxfa:lubricant_comb",
+          count: 4
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 5,
+          id: "4DDED86CB2533D23"
+        }
+      ]
+    },
+    {
+      id: "45D1039691205437",
+      title: "Соты нержавеющей стали",
+      description: ["{gs.q.45d1039691205437}"],
+      x: -10.8,
+      y: 24.705,
+      shape: "circle",
+      size: 1,
+      optional: true,
+      dependencies: ["4BC24368B296BF40", "4D12F46313F9CA9B"],
+      tasks: [
+        {
+          id: "4158EF72C2B5133D",
+          type: "item",
+          item: "gtxfa:stainless_steel_comb",
+          count: 4
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 5,
+          id: "4D8FDFBCE593B1CB"
+        }
+      ]
+    },
+    {
+      id: "4DC44EF02F225FF7",
+      title: "Платиновые соты",
+      description: ["{gs.q.4dc44ef02f225ff7}"],
+      x: -10.8,
+      y: 26.505,
+      shape: "circle",
+      size: 1,
+      optional: true,
+      dependencies: ["4814C0A694BEBE99"],
+      tasks: [
+        {
+          id: "4789E8D467435F7F",
+          type: "item",
+          item: "gtxfa:platinum_comb",
+          count: 4
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 5,
+          id: "4A13D1CAFCA77C84"
+        }
+      ]
+    },
+    {
+      id: "4395DA1352CA2C66",
+      title: "Фторопластовые соты",
+      description: ["{gs.q.4395da1352ca2c66}"],
+      x: -10.8,
+      y: 28.305,
+      shape: "circle",
+      size: 1,
+      optional: true,
+      dependencies: ["4D5DF6F670D902DC"],
+      tasks: [
+        {
+          id: "44C32F0258B9AF3D",
+          type: "item",
+          item: "gtxfa:polytetrafluoroethylene_comb",
+          count: 4
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 5,
+          id: "42CD6B8710BCC575"
+        }
+      ]
+    },
+    {
+      id: "4C39369F2FDB29C5",
+      title: "Силиконовые соты",
+      description: ["{gs.q.4c39369f2fdb29c5}"],
+      x: -8.4,
+      y: 10.305,
+      shape: "circle",
+      size: 1,
+      optional: true,
+      dependencies: ["4FAC322F8793AD2A", "463599FF8883FD0D"],
+      tasks: [
+        {
+          id: "453A41F3F6FA7C02",
+          type: "item",
+          item: "gtxfa:silicone_rubber_comb",
+          count: 4
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 5,
+          id: "4E5FE1E2B6CE453C"
         }
       ]
     }

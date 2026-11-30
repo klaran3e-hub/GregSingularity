@@ -3,7 +3,7 @@
   title: "Заводской магазин",
   icon: "gtceu:gregsingularity_factory_token",
   id: "46E29B0CC207335F",
-  order_index: 22,
+  order_index: 25,
   group: "4B3A7DE788D29CA5",
   default_hide_dependency_lines: true,
   quests: [

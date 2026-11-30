@@ -6,7 +6,7 @@
   icon: "minecraft:oak_planks",
   title: "Деревообработка",
   id: "4B82FFDB51111657",
-  order_index: 19,
+  order_index: 18,
   quest_links: [],
   images: [
     {

@@ -6,7 +6,7 @@
   icon: "gtceu:gregsingularity_post_uv_operations_certificate",
   title: "Эксплуатация после UV",
   id: "4FA9B89ED1A1E937",
-  order_index: 13,
+  order_index: 14,
   quest_links: [],
   images: [
     {
@@ -796,6 +796,348 @@
           item: "gtceu:gregsingularity_factory_token",
           count: 30,
           id: "43D6171A01697E88",
+          team_reward: true
+        }
+      ]
+    },
+    {
+      id: "44F68FC9710765C2",
+      title: "Фазовые блоки для допуска",
+      description: ["{gs.q.44f68fc9710765c2}"],
+      x: -9.54,
+      y: 6.534,
+      shape: "circle",
+      size: 1,
+      optional: true,
+      dependencies: ["499605CD3A20FE48", "4DEBFA437B5D0A72"],
+      tasks: [
+        {
+          id: "4C7D091277AB7E92",
+          type: "item",
+          item: "gtceu:gregsingularity_uv_phase_interlock",
+          count: 4
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 18,
+          id: "40488E5428CDFF4E"
+        }
+      ]
+    },
+    {
+      id: "4344D64BD434DDCE",
+      title: "Компьютеры Wetware для протоколов",
+      description: ["{gs.q.4344d64bd434ddce}"],
+      x: -9.54,
+      y: 8.334,
+      shape: "circle",
+      size: 1,
+      optional: true,
+      dependencies: ["499605CD3A20FE48", "4F2B4853CEB587CE"],
+      tasks: [
+        {
+          id: "47744106387A2CD1",
+          type: "item",
+          item: "gtceu:wetware_processor_computer",
+          count: 8
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 18,
+          id: "467E052A10EF9872"
+        }
+      ]
+    },
+    {
+      id: "4782DF93323FF270",
+      title: "Датчики UV",
+      description: ["{gs.q.4782df93323ff270}"],
+      x: -9.54,
+      y: 10.134,
+      shape: "circle",
+      size: 1,
+      optional: true,
+      dependencies: ["44AD99FA528522FA"],
+      tasks: [
+        {
+          id: "49F59DC860DD2CBC",
+          type: "item",
+          item: "gtceu:uv_sensor",
+          count: 8
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 18,
+          id: "4B95CF719E652447"
+        }
+      ]
+    },
+    {
+      id: "48BD6C7135E01E0C",
+      title: "Туннели P2P для диагностики",
+      description: ["{gs.q.48bd6c7135e01e0c}"],
+      x: -7.14,
+      y: 6.534,
+      shape: "circle",
+      size: 1,
+      optional: true,
+      dependencies: ["4782DF93323FF270", "46203DFC1C374FF2"],
+      tasks: [
+        {
+          id: "46B0CB5DF6AE2677",
+          type: "item",
+          item: "ae2:me_p2p_tunnel",
+          count: 4
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 18,
+          id: "462C3EB38707B34D"
+        }
+      ]
+    },
+    {
+      id: "42C16C97114CFA6D",
+      title: "Шины UV на 16 А",
+      description: ["{gs.q.42c16c97114cfa6d}"],
+      x: -9.54,
+      y: 11.934,
+      shape: "circle",
+      size: 1,
+      optional: true,
+      dependencies: ["42D25FCC04C94E52"],
+      tasks: [
+        {
+          id: "4FFD14AA1CEC0FE4",
+          type: "item",
+          item: "gtceu:uv_energy_input_hatch_16a",
+          count: 4
+        },
+        {
+          id: "47AF737E9DBB44D8",
+          type: "item",
+          item: "gtceu:uv_energy_output_hatch_16a",
+          count: 4
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 19,
+          id: "4AA09F9512DD8A06"
+        }
+      ]
+    },
+    {
+      id: "479E43049FF6BF5E",
+      title: "Силиконовая резина для изоляции",
+      description: ["{gs.q.479e43049ff6bf5e}"],
+      x: -9.54,
+      y: 13.734,
+      shape: "circle",
+      size: 1,
+      optional: true,
+      dependencies: ["4AF0FB58FB2E1FC9"],
+      tasks: [
+        {
+          id: "41B47EC72B918CED",
+          type: "fluid",
+          fluid: "gtceu:silicone_rubber",
+          amount: 2304
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 18,
+          id: "4F1AA5D5FAB82ED0"
+        }
+      ]
+    },
+    {
+      id: "445F40C1635D0100",
+      title: "Цетановый дизель для линии",
+      description: ["{gs.q.445f40c1635d0100}"],
+      x: -9.54,
+      y: 15.534,
+      shape: "circle",
+      size: 1,
+      optional: true,
+      dependencies: ["44AD99FA528522FA"],
+      tasks: [
+        {
+          id: "4E2DE6D1AB1D6723",
+          type: "fluid",
+          fluid: "gtceu:cetane_boosted_diesel",
+          amount: 14000
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 18,
+          id: "463C7F82BEDD5B8B"
+        }
+      ]
+    },
+    {
+      id: "426FE6E3527E7A6C",
+      title: "Нагретая обратка",
+      description: ["{gs.q.426fe6e3527e7a6c}"],
+      x: -9.54,
+      y: 17.334,
+      shape: "circle",
+      size: 1,
+      optional: true,
+      dependencies: ["4C5A07B2E0D3B508"],
+      tasks: [
+        {
+          id: "49879B754FC3FCC1",
+          type: "fluid",
+          fluid: "kubejs:warm_vacuum_coolant",
+          amount: 12000
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 18,
+          id: "4F155A188FDB39DD"
+        }
+      ]
+    },
+    {
+      id: "4D9AF3C6D5E5F875",
+      title: "Жидкий нейтроний для сертификата",
+      description: ["{gs.q.4d9af3c6d5e5f875}"],
+      x: -9.54,
+      y: 19.134,
+      shape: "circle",
+      size: 1,
+      optional: true,
+      dependencies: ["4C51B58FDE2B05CE"],
+      tasks: [
+        {
+          id: "4D4234CD7E46FC8D",
+          type: "fluid",
+          fluid: "gtceu:neutronium",
+          amount: 4320
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 18,
+          id: "4ACDE91E971C669F"
+        }
+      ]
+    },
+    {
+      id: "42E4CDC9D624AD0C",
+      title: "Заказ снабжения: нейтрониевые слитки",
+      description: ["{gs.q.42e4cdc9d624ad0c}"],
+      x: 3.45,
+      y: 0.667,
+      shape: "circle",
+      size: 1,
+      optional: true,
+      dependencies: ["406E1E495AE0CFC9", "4D615F0A712CEC5D"],
+      can_repeat: true,
+      repeat_cooldown: 300,
+      tasks: [
+        {
+          id: "4973E9107859C221",
+          type: "item",
+          item: "gtceu:neutronium_ingot",
+          count: 16,
+          consume_items: true
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 30,
+          id: "492E15F4ED15F2A6",
+          team_reward: true
+        }
+      ]
+    },
+    {
+      id: "488D33379A2A2C52",
+      title: "Заказ снабжения: обогащённый наквадах",
+      description: ["{gs.q.488d33379a2a2c52}"],
+      x: 0.771,
+      y: -2.143,
+      shape: "circle",
+      size: 1,
+      optional: true,
+      dependencies: ["406E1E495AE0CFC9", "4D615F0A712CEC5D"],
+      can_repeat: true,
+      repeat_cooldown: 300,
+      tasks: [
+        {
+          id: "4EEBA1464B56F5E9",
+          type: "item",
+          item: "gtceu:enriched_naquadah_dust",
+          count: 16,
+          consume_items: true
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 30,
+          id: "40493269F002F934",
+          team_reward: true
+        }
+      ]
+    },
+    {
+      id: "4670D8B8566BBB9D",
+      title: "Заказ снабжения: квантовые узлы",
+      description: ["{gs.q.4670d8b8566bbb9d}"],
+      x: 0.216,
+      y: 0.306,
+      shape: "circle",
+      size: 1,
+      optional: true,
+      dependencies: ["406E1E495AE0CFC9", "4D615F0A712CEC5D"],
+      can_repeat: true,
+      repeat_cooldown: 300,
+      tasks: [
+        {
+          id: "4FD25A913B114EEA",
+          type: "item",
+          item: "ae2:quantum_link",
+          count: 4,
+          consume_items: true
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 32,
+          id: "481A685679D52B6C",
           team_reward: true
         }
       ]

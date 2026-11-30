@@ -4165,6 +4165,99 @@
           team_reward: true
         }
       ]
+    },
+    {
+      id: "4260A154EC4B685B",
+      title: "Заказ снабжения: резисторы",
+      description: ["{gs.q.4260a154ec4b685b}"],
+      x: -13.993,
+      y: 5.954,
+      shape: "circle",
+      size: 1,
+      optional: true,
+      dependencies: ["426E0E49436D4534", "4D615F0A712CEC5D"],
+      can_repeat: true,
+      repeat_cooldown: 300,
+      tasks: [
+        {
+          id: "40D885868233F35E",
+          type: "item",
+          item: "gtceu:resistor",
+          count: 32,
+          consume_items: true
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 7,
+          id: "44C1798251B81F08",
+          team_reward: true
+        }
+      ]
+    },
+    {
+      id: "41FAD1D0D2C44151",
+      title: "Заказ снабжения: тонкий медный провод",
+      description: ["{gs.q.41fad1d0d2c44151}"],
+      x: -11.942,
+      y: 6.305,
+      shape: "circle",
+      size: 1,
+      optional: true,
+      dependencies: ["426E0E49436D4534", "4D615F0A712CEC5D"],
+      can_repeat: true,
+      repeat_cooldown: 300,
+      tasks: [
+        {
+          id: "499C90C3ED895AC8",
+          type: "item",
+          item: "gtceu:fine_copper_wire",
+          count: 64,
+          consume_items: true
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 7,
+          id: "40244B8995CD1493",
+          team_reward: true
+        }
+      ]
+    },
+    {
+      id: "49AC3DDC9BA0B94E",
+      title: "Заказ снабжения: пропитанные доски",
+      description: ["{gs.q.49ac3ddc9ba0b94e}"],
+      x: -16.044,
+      y: 6.305,
+      shape: "circle",
+      size: 1,
+      optional: true,
+      dependencies: ["426E0E49436D4534", "4D615F0A712CEC5D"],
+      can_repeat: true,
+      repeat_cooldown: 300,
+      tasks: [
+        {
+          id: "452F329B24D5F3E9",
+          type: "item",
+          item: "gtceu:treated_wood_planks",
+          count: 48,
+          consume_items: true
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 7,
+          id: "43EBBA86DD670065",
+          team_reward: true
+        }
+      ]
     }
   ]
 }

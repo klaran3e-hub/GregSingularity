@@ -6,7 +6,7 @@
   icon: "ad_astra:gregsingularity_lunar_vacuum_seal",
   title: "HV",
   id: "44D8D045D389FDDC",
-  order_index: 6,
+  order_index: 7,
   quest_links: [],
   images: [
     {
@@ -5589,6 +5589,99 @@
           item: "gtceu:gregsingularity_factory_token",
           count: 12,
           id: "40A28F26B99D8DD7",
+          team_reward: true
+        }
+      ]
+    },
+    {
+      id: "4B5BB1DD766A7421",
+      title: "Заказ снабжения: двойной золотой кабель",
+      description: ["{gs.q.4b5bb1dd766a7421}"],
+      x: -27.161,
+      y: -0.68,
+      shape: "circle",
+      size: 1,
+      optional: true,
+      dependencies: ["41FB2523B261274D", "4D615F0A712CEC5D"],
+      can_repeat: true,
+      repeat_cooldown: 300,
+      tasks: [
+        {
+          id: "478E1FB9AFCB4761",
+          type: "item",
+          item: "gtceu:gold_double_cable",
+          count: 16,
+          consume_items: true
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 12,
+          id: "4648D00E832230CD",
+          team_reward: true
+        }
+      ]
+    },
+    {
+      id: "45A7C0F27C6E282B",
+      title: "Заказ снабжения: сушёный хорус",
+      description: ["{gs.q.45a7c0f27c6e282b}"],
+      x: -28.21,
+      y: -2.251,
+      shape: "circle",
+      size: 1,
+      optional: true,
+      dependencies: ["41FB2523B261274D", "4D615F0A712CEC5D"],
+      can_repeat: true,
+      repeat_cooldown: 300,
+      tasks: [
+        {
+          id: "48A4DF66CD939A51",
+          type: "item",
+          item: "minecraft:popped_chorus_fruit",
+          count: 32,
+          consume_items: true
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 12,
+          id: "46C651B7BE892E5A",
+          team_reward: true
+        }
+      ]
+    },
+    {
+      id: "485EFF87C4E5B5B5",
+      title: "Заказ снабжения: узлы микропроцессоров",
+      description: ["{gs.q.485eff87c4e5b5b5}"],
+      x: -25.859,
+      y: -3.822,
+      shape: "circle",
+      size: 1,
+      optional: true,
+      dependencies: ["41FB2523B261274D", "4D615F0A712CEC5D"],
+      can_repeat: true,
+      repeat_cooldown: 300,
+      tasks: [
+        {
+          id: "47E3E5C2678750E2",
+          type: "item",
+          item: "gtceu:micro_processor_assembly",
+          count: 4,
+          consume_items: true
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 14,
+          id: "45A07328F305D496",
           team_reward: true
         }
       ]

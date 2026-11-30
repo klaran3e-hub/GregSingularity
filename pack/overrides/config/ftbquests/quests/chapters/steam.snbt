@@ -2097,6 +2097,1002 @@
       rewards: [
         { type: "item", item: "gtceu:gregsingularity_factory_token", count: 3, id: "4F35CFDCC1B80D18" }
       ]
+    },
+    {
+      id: "444977C6EDC95A46",
+      title: "Клапаны деревянного бака",
+      description: ["{gs.q.444977c6edc95a46}"],
+      x: -18.256,
+      y: 13.7,
+      shape: "circle",
+      size: 1,
+      optional: true,
+      dependencies: ["444055F8AB6BDA34", "4950A05DC49E2608"],
+      tasks: [
+        {
+          id: "4031E5EDF0B176BA",
+          type: "item",
+          item: "gtceu:wooden_tank_valve",
+          count: 2
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 4,
+          id: "40DCC866056F83DB"
+        }
+      ]
+    },
+    {
+      id: "4CD2127B3BA54B33",
+      title: "Многоблочный деревянный бак",
+      description: ["{gs.q.4cd2127b3ba54b33}"],
+      x: -15.856,
+      y: 13.7,
+      shape: "circle",
+      size: 1,
+      optional: true,
+      dependencies: ["444977C6EDC95A46"],
+      tasks: [
+        {
+          id: "4D87C8852CE12846",
+          type: "item",
+          item: "gtceu:wooden_multiblock_tank"
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 4,
+          id: "4AD02CC2DBBB63B7"
+        }
+      ]
+    },
+    {
+      id: "452F42DDDA87F0F9",
+      title: "Кирпичный паровой корпус",
+      description: ["{gs.q.452f42ddda87f0f9}"],
+      x: -18.256,
+      y: 15.5,
+      shape: "circle",
+      size: 1,
+      optional: true,
+      dependencies: ["489F63BB524E3929"],
+      tasks: [
+        {
+          id: "4432FF08E51121E7",
+          type: "item",
+          item: "gtceu:bronze_brick_casing",
+          count: 4
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 4,
+          id: "428869BC97B27585"
+        }
+      ]
+    },
+    {
+      id: "44FB7B63D469943B",
+      title: "Трубный корпус",
+      description: ["{gs.q.44fb7b63d469943b}"],
+      x: -18.256,
+      y: 17.3,
+      shape: "circle",
+      size: 1,
+      optional: true,
+      dependencies: ["489F63BB524E3929", "49CE3A195951A7A9"],
+      tasks: [
+        {
+          id: "4345BA3FF5BB2262",
+          type: "item",
+          item: "gtceu:bronze_pipe_casing",
+          count: 4
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 4,
+          id: "43234E24F4F37793"
+        }
+      ]
+    },
+    {
+      id: "40191CC5008C3D05",
+      title: "Бронзовые рамы",
+      description: ["{gs.q.40191cc5008c3d05}"],
+      x: -18.256,
+      y: 19.1,
+      shape: "circle",
+      size: 1,
+      optional: true,
+      dependencies: ["489F63BB524E3929"],
+      tasks: [
+        {
+          id: "430965C426BC784A",
+          type: "item",
+          item: "gtceu:bronze_frame",
+          count: 4
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 4,
+          id: "43C990D52E911E12"
+        }
+      ]
+    },
+    {
+      id: "4D6DC70D9BE9DFE1",
+      title: "Бронзовые шестерни",
+      description: ["{gs.q.4d6dc70d9be9dfe1}"],
+      x: -18.256,
+      y: 20.9,
+      shape: "circle",
+      size: 1,
+      optional: true,
+      dependencies: ["44E8E284B41365EF"],
+      tasks: [
+        {
+          id: "4DC9984AF55CB1F6",
+          type: "item",
+          item: "gtceu:bronze_gear",
+          count: 2
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 4,
+          id: "4893CA1335E32F1B"
+        }
+      ]
+    },
+    {
+      id: "4BAD940D71266039",
+      title: "Малые бронзовые шестерни",
+      description: ["{gs.q.4bad940d71266039}"],
+      x: -15.856,
+      y: 15.5,
+      shape: "circle",
+      size: 1,
+      optional: true,
+      dependencies: ["4D6DC70D9BE9DFE1"],
+      tasks: [
+        {
+          id: "4D5CC7F33B53FCC3",
+          type: "item",
+          item: "gtceu:small_bronze_gear",
+          count: 4
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 4,
+          id: "4828347273B4E7E5"
+        }
+      ]
+    },
+    {
+      id: "4C56DFB98ED862D8",
+      title: "Бронзовая коробка передач",
+      description: ["{gs.q.4c56dfb98ed862d8}"],
+      x: -15.856,
+      y: 17.3,
+      shape: "circle",
+      size: 1,
+      optional: true,
+      dependencies: ["40191CC5008C3D05", "4D6DC70D9BE9DFE1"],
+      tasks: [
+        {
+          id: "4D5C807D45D353C4",
+          type: "item",
+          item: "gtceu:bronze_gearbox",
+          count: 2
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 4,
+          id: "4740836CF19EB398"
+        }
+      ]
+    },
+    {
+      id: "467FFFE42C7F3500",
+      title: "Бронзовый ящик",
+      description: ["{gs.q.467fffe42c7f3500}"],
+      x: -18.256,
+      y: 22.7,
+      shape: "circle",
+      size: 1,
+      optional: true,
+      dependencies: ["489F63BB524E3929"],
+      tasks: [
+        {
+          id: "49B7DC2F6AA251F2",
+          type: "item",
+          item: "gtceu:bronze_crate"
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 4,
+          id: "4E02D6A10F3B27CC"
+        }
+      ]
+    },
+    {
+      id: "4F4EE159D4D07B71",
+      title: "Деревянный ящик",
+      description: ["{gs.q.4f4ee159d4d07b71}"],
+      x: -18.256,
+      y: 24.5,
+      shape: "circle",
+      size: 1,
+      optional: true,
+      dependencies: ["444055F8AB6BDA34"],
+      tasks: [
+        {
+          id: "48C250A691E693BD",
+          type: "item",
+          item: "gtceu:wood_crate"
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 4,
+          id: "4B19F6318E39EB59"
+        }
+      ]
+    },
+    {
+      id: "454EC81A0B766395",
+      title: "Блоки кокса",
+      description: ["{gs.q.454ec81a0b766395}"],
+      x: -18.256,
+      y: 26.3,
+      shape: "circle",
+      size: 1,
+      optional: true,
+      dependencies: ["4362DEF98D611195"],
+      tasks: [
+        {
+          id: "4710420A6F60BEA4",
+          type: "item",
+          item: "gtceu:coke_block",
+          count: 4
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 4,
+          id: "496AB658409D468B"
+        }
+      ]
+    },
+    {
+      id: "4CCD346861D2213A",
+      title: "Запас первой стали",
+      description: ["{gs.q.4ccd346861d2213a}"],
+      x: -18.256,
+      y: 28.1,
+      shape: "circle",
+      size: 1,
+      optional: true,
+      dependencies: ["42D1A0C15E16EC1D"],
+      tasks: [
+        {
+          id: "44AF6B03553A9497",
+          type: "item",
+          item: "gtceu:steel_ingot",
+          count: 16
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 4,
+          id: "41E7FC5BBF5802CD"
+        }
+      ]
+    },
+    {
+      id: "49C9BB47A094A2C7",
+      title: "Топливо без рук",
+      description: ["{gs.q.49c9bb47a094a2c7}"],
+      x: -18.256,
+      y: 29.9,
+      shape: "circle",
+      size: 1,
+      optional: true,
+      dependencies: ["466EAC305CCCFB8C"],
+      tasks: [
+        {
+          id: "471BF39A923E60CB",
+          type: "checkmark"
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 4,
+          id: "491CA091B8208F0D"
+        }
+      ]
+    },
+    {
+      id: "4EA6D1458D6D6F1C",
+      title: "Правило сухого котла",
+      description: ["{gs.q.4ea6d1458d6d6f1c}"],
+      x: -18.256,
+      y: 31.7,
+      shape: "circle",
+      size: 1,
+      optional: true,
+      dependencies: ["466EAC305CCCFB8C", "44111D64293C0FEA"],
+      tasks: [
+        {
+          id: "4B68D2F64D084EFF",
+          type: "checkmark"
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 4,
+          id: "4AA78691ED2CADFB"
+        }
+      ]
+    },
+    {
+      id: "49468E1EEA32FDC2",
+      title: "Стальная топка",
+      description: ["{gs.q.49468e1eea32fdc2}"],
+      x: -18.256,
+      y: 33.5,
+      shape: "circle",
+      size: 1,
+      optional: true,
+      dependencies: ["4FC4C7F5CC813B3A", "4FCC63C022147426", "4D7A8F4C50733F4A"],
+      tasks: [
+        {
+          id: "4F23CB9422B2F72C",
+          type: "item",
+          item: "gtceu:steel_firebox_casing",
+          count: 2
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 4,
+          id: "4635FB43894DF7EA"
+        }
+      ]
+    },
+    {
+      id: "4400BD24F5E9C90F",
+      title: "Котёл высокого давления",
+      description: ["{gs.q.4400bd24f5e9c90f}"],
+      x: -15.856,
+      y: 19.1,
+      shape: "circle",
+      size: 1,
+      optional: true,
+      dependencies: ["49468E1EEA32FDC2", "42FC2F9C0CA18C8C"],
+      tasks: [
+        {
+          id: "4F4D872196AE3770",
+          type: "item",
+          item: "gtceu:hp_steam_solid_boiler"
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 4,
+          id: "469FA8B427F7C962"
+        }
+      ]
+    },
+    {
+      id: "485F817DB0B70AE3",
+      title: "Дробилка высокого давления",
+      description: ["{gs.q.485f817db0b70ae3}"],
+      x: -13.456,
+      y: 13.7,
+      shape: "circle",
+      size: 1,
+      optional: true,
+      dependencies: ["4400BD24F5E9C90F", "4EF35DA6AEE11365"],
+      tasks: [
+        {
+          id: "4B2CCCFBBF9A2CD9",
+          type: "item",
+          item: "gtceu:hp_steam_macerator"
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 4,
+          id: "45191BB9B8985242"
+        }
+      ]
+    },
+    {
+      id: "4CDD22BD27A3F82C",
+      title: "Молот высокого давления",
+      description: ["{gs.q.4cdd22bd27a3f82c}"],
+      x: -13.456,
+      y: 15.5,
+      shape: "circle",
+      size: 1,
+      optional: true,
+      dependencies: ["4400BD24F5E9C90F", "44E8E284B41365EF"],
+      tasks: [
+        {
+          id: "496129BE2FA2FA1C",
+          type: "item",
+          item: "gtceu:hp_steam_forge_hammer"
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 4,
+          id: "4D9AA8F178BB6CC9"
+        }
+      ]
+    },
+    {
+      id: "43F6CE2A12F5A32E",
+      title: "Печь высокого давления",
+      description: ["{gs.q.43f6ce2a12f5a32e}"],
+      x: -13.456,
+      y: 17.3,
+      shape: "circle",
+      size: 1,
+      optional: true,
+      dependencies: ["4400BD24F5E9C90F", "4CCC011C50940C3E"],
+      tasks: [
+        {
+          id: "40AB85E580896E21",
+          type: "item",
+          item: "gtceu:hp_steam_furnace"
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 4,
+          id: "4D6DFB0AD9548443"
+        }
+      ]
+    },
+    {
+      id: "47A1BA4A279A06BC",
+      title: "Компрессор и экстрактор высокого давления",
+      description: ["{gs.q.47a1ba4a279a06bc}"],
+      x: -13.456,
+      y: 19.1,
+      shape: "circle",
+      size: 1,
+      optional: true,
+      dependencies: ["4400BD24F5E9C90F", "45BDF33A1B33E59F", "4D80CF78A8709C72"],
+      tasks: [
+        {
+          id: "4AEDE07D3A3A4A04",
+          type: "item",
+          item: "gtceu:hp_steam_compressor"
+        },
+        {
+          id: "41293469242892A9",
+          type: "item",
+          item: "gtceu:hp_steam_extractor"
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 5,
+          id: "4C94948F083FF14E"
+        }
+      ]
+    },
+    {
+      id: "46DAB55063840987",
+      title: "Сплавная печь высокого давления",
+      description: ["{gs.q.46dab55063840987}"],
+      x: -13.456,
+      y: 20.9,
+      shape: "circle",
+      size: 1,
+      optional: true,
+      dependencies: ["4400BD24F5E9C90F", "40B38C87F17348FB"],
+      tasks: [
+        {
+          id: "4028C17C162BFB8C",
+          type: "item",
+          item: "gtceu:hp_steam_alloy_smelter"
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 4,
+          id: "490B242E557C0108"
+        }
+      ]
+    },
+    {
+      id: "480F11E0954F0A6F",
+      title: "Паровой камнедробитель",
+      description: ["{gs.q.480f11e0954f0a6f}"],
+      x: -18.256,
+      y: 35.3,
+      shape: "circle",
+      size: 1,
+      optional: true,
+      dependencies: ["4EF35DA6AEE11365", "44E8E284B41365EF", "4FCC63C022147426", "457A8FB6C61306B0"],
+      tasks: [
+        {
+          id: "48413DE6A32CA7A6",
+          type: "item",
+          item: "gtceu:lp_steam_rock_crusher"
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 4,
+          id: "41D149228E667E07"
+        }
+      ]
+    },
+    {
+      id: "441979A2D72D8E71",
+      title: "Камнедробитель высокого давления",
+      description: ["{gs.q.441979a2d72d8e71}"],
+      x: -13.456,
+      y: 22.7,
+      shape: "circle",
+      size: 1,
+      optional: true,
+      dependencies: ["480F11E0954F0A6F", "4400BD24F5E9C90F"],
+      tasks: [
+        {
+          id: "4FCA3F4B5237EDAE",
+          type: "item",
+          item: "gtceu:hp_steam_rock_crusher"
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 4,
+          id: "49BB520B95B0061A"
+        }
+      ]
+    },
+    {
+      id: "40B9805D8A7CC0DC",
+      title: "Жидкотопливный котёл",
+      description: ["{gs.q.40b9805d8a7cc0dc}"],
+      x: -18.256,
+      y: 37.1,
+      shape: "circle",
+      size: 1,
+      optional: true,
+      dependencies: ["466EAC305CCCFB8C", "43EB83B93075B898", "4FCC63C022147426", "457A8FB6C61306B0", "46894CF1BA803E52"],
+      tasks: [
+        {
+          id: "418C5227581E8F74",
+          type: "item",
+          item: "gtceu:lp_steam_liquid_boiler"
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 4,
+          id: "425F7B20A926ED9B"
+        }
+      ]
+    },
+    {
+      id: "4B784F425CCCDE99",
+      title: "Жидкотопливный котёл высокого давления",
+      description: ["{gs.q.4b784f425cccde99}"],
+      x: -13.456,
+      y: 24.5,
+      shape: "circle",
+      size: 1,
+      optional: true,
+      dependencies: ["40B9805D8A7CC0DC", "4400BD24F5E9C90F", "44514C253BD1B916"],
+      tasks: [
+        {
+          id: "4BA201E7FB8D7FB2",
+          type: "item",
+          item: "gtceu:hp_steam_liquid_boiler"
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 4,
+          id: "445D1D82909A4B9F"
+        }
+      ]
+    },
+    {
+      id: "41880FA711DA19F3",
+      title: "Солнечный котёл",
+      description: ["{gs.q.41880fa711da19f3}"],
+      x: -18.256,
+      y: 38.9,
+      shape: "circle",
+      size: 1,
+      optional: true,
+      dependencies: ["466EAC305CCCFB8C", "42CA8D93FB0AC26C", "4FCC63C022147426"],
+      tasks: [
+        {
+          id: "4FE1FA581AC70680",
+          type: "item",
+          item: "gtceu:lp_steam_solar_boiler"
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 4,
+          id: "4330AAA923E07E79"
+        }
+      ]
+    },
+    {
+      id: "4B671474D22F2C2C",
+      title: "Паровой бур",
+      description: ["{gs.q.4b671474d22f2c2c}"],
+      x: -18.256,
+      y: 40.7,
+      shape: "circle",
+      size: 1,
+      optional: true,
+      dependencies: ["4EF35DA6AEE11365", "443D03067A820986", "4FCC63C022147426"],
+      tasks: [
+        {
+          id: "4C40A339992EDAED",
+          type: "item",
+          item: "gtceu:lp_steam_miner"
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 4,
+          id: "46D50C07959C5255"
+        }
+      ]
+    },
+    {
+      id: "4528A80C81B07F42",
+      title: "Корпуса паровых многоблоков",
+      description: ["{gs.q.4528a80c81b07f42}"],
+      x: -15.856,
+      y: 20.9,
+      shape: "circle",
+      size: 1,
+      optional: true,
+      dependencies: ["452F42DDDA87F0F9", "4FCC63C022147426", "457A8FB6C61306B0"],
+      tasks: [
+        {
+          id: "4FD044AB7002F1C1",
+          type: "item",
+          item: "gtceu:steam_machine_casing",
+          count: 8
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 4,
+          id: "49E1C2D421E718C7"
+        }
+      ]
+    },
+    {
+      id: "4D8B3EEECF2F622B",
+      title: "Паровые шины",
+      description: ["{gs.q.4d8b3eeecf2f622b}"],
+      x: -13.456,
+      y: 26.3,
+      shape: "circle",
+      size: 1,
+      optional: true,
+      dependencies: ["4528A80C81B07F42", "44514C253BD1B916"],
+      tasks: [
+        {
+          id: "4C5C16A86D3B0E57",
+          type: "item",
+          item: "gtceu:steam_input_bus"
+        },
+        {
+          id: "4731A85F90FB8C50",
+          type: "item",
+          item: "gtceu:steam_output_bus"
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 5,
+          id: "45E24E8FC508AA75"
+        }
+      ]
+    },
+    {
+      id: "459F604ACB05FC3A",
+      title: "Паровой люк",
+      description: ["{gs.q.459f604acb05fc3a}"],
+      x: -13.456,
+      y: 28.1,
+      shape: "circle",
+      size: 1,
+      optional: true,
+      dependencies: ["4528A80C81B07F42", "43EB83B93075B898"],
+      tasks: [
+        {
+          id: "46D6D2FC085019DA",
+          type: "item",
+          item: "gtceu:steam_input_hatch"
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 4,
+          id: "400F624B62271991"
+        }
+      ]
+    },
+    {
+      id: "4316B939E7029BE9",
+      title: "Паровая дробильная установка",
+      description: ["{gs.q.4316b939e7029be9}"],
+      x: -11.056,
+      y: 13.7,
+      shape: "circle",
+      size: 1,
+      optional: true,
+      dependencies: ["485F817DB0B70AE3", "4528A80C81B07F42", "44FB7B63D469943B"],
+      tasks: [
+        {
+          id: "49BC497242EC525F",
+          type: "item",
+          item: "gtceu:steam_grinder"
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 4,
+          id: "4290E235C3405A18"
+        }
+      ]
+    },
+    {
+      id: "4B890DAAE8305534",
+      title: "Паровая печь-многоблок",
+      description: ["{gs.q.4b890daae8305534}"],
+      x: -11.056,
+      y: 15.5,
+      shape: "circle",
+      size: 1,
+      optional: true,
+      dependencies: ["43F6CE2A12F5A32E", "4528A80C81B07F42", "44FB7B63D469943B"],
+      tasks: [
+        {
+          id: "4F26DD6ABAA05C0A",
+          type: "item",
+          item: "gtceu:steam_oven"
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 4,
+          id: "4D67C4212F2CA5A0"
+        }
+      ]
+    },
+    {
+      id: "48FD41C05D0DFA3B",
+      title: "Бронзовый клапан бака",
+      description: ["{gs.q.48fd41c05d0dfa3b}"],
+      x: -15.856,
+      y: 22.7,
+      shape: "circle",
+      size: 1,
+      optional: true,
+      dependencies: ["444977C6EDC95A46", "4FCC63C022147426"],
+      tasks: [
+        {
+          id: "49637E01E50F20C3",
+          type: "item",
+          item: "gtceu:bronze_tank_valve"
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 4,
+          id: "4654D0142C7DCA2B"
+        }
+      ]
+    },
+    {
+      id: "44C010E62EDE95C6",
+      title: "Бронзовый многоблочный бак",
+      description: ["{gs.q.44c010e62ede95c6}"],
+      x: -13.456,
+      y: 29.9,
+      shape: "circle",
+      size: 1,
+      optional: true,
+      dependencies: ["4CD2127B3BA54B33", "48FD41C05D0DFA3B"],
+      tasks: [
+        {
+          id: "4960468389E12889",
+          type: "item",
+          item: "gtceu:bronze_multiblock_tank"
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 4,
+          id: "497F689C0E60D081"
+        }
+      ]
+    },
+    {
+      id: "4D76A3FF463D3835",
+      title: "Заказ снабжения: липкая смола",
+      description: ["{gs.q.4d76a3ff463d3835}"],
+      x: -12.421,
+      y: -0.511,
+      shape: "circle",
+      size: 1,
+      optional: true,
+      dependencies: ["466EAC305CCCFB8C", "4D615F0A712CEC5D"],
+      can_repeat: true,
+      repeat_cooldown: 300,
+      tasks: [
+        {
+          id: "47D05902BD975136",
+          type: "item",
+          item: "gtceu:sticky_resin",
+          count: 16,
+          consume_items: true
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 5,
+          id: "4667A2DC5FAE8EF5",
+          team_reward: true
+        }
+      ]
+    },
+    {
+      id: "412623654887BA5A",
+      title: "Заказ снабжения: кокс",
+      description: ["{gs.q.412623654887ba5a}"],
+      x: -15.563,
+      y: -0.511,
+      shape: "circle",
+      size: 1,
+      optional: true,
+      dependencies: ["466EAC305CCCFB8C", "4D615F0A712CEC5D"],
+      can_repeat: true,
+      repeat_cooldown: 300,
+      tasks: [
+        {
+          id: "481967E0F5BBCB9E",
+          type: "item",
+          item: "gtceu:coke_gem",
+          count: 32,
+          consume_items: true
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 5,
+          id: "468752D1F3F8F7BA",
+          team_reward: true
+        }
+      ]
+    },
+    {
+      id: "4CD0F3DE32352B2C",
+      title: "Заказ снабжения: сталь",
+      description: ["{gs.q.4cd0f3de32352b2c}"],
+      x: -13.992,
+      y: -2.862,
+      shape: "circle",
+      size: 1,
+      optional: true,
+      dependencies: ["466EAC305CCCFB8C", "4D615F0A712CEC5D"],
+      can_repeat: true,
+      repeat_cooldown: 300,
+      tasks: [
+        {
+          id: "41CEFBC0B311E4BD",
+          type: "item",
+          item: "gtceu:steel_ingot",
+          count: 16,
+          consume_items: true
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 6,
+          id: "45E5421BA7F35FA0",
+          team_reward: true
+        }
+      ]
     }
   ]
 }

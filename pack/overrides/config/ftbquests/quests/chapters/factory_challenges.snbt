@@ -1,0 +1,493 @@
+{
+  default_hide_dependency_lines: false,
+  default_quest_shape: "",
+  filename: "factory_challenges",
+  group: "468EF37A10F16FBE",
+  icon: "gtceu:steel_block",
+  title: "Испытания завода",
+  id: "450E5975CF9A6152",
+  order_index: 24,
+  quest_links: [],
+  quests: [
+    {
+      id: "41708FEDE4B6FF85",
+      title: "Бронзовый резерв",
+      description: ["{gs.q.41708fede4b6ff85}"],
+      x: 0,
+      y: -14.4,
+      shape: "circle",
+      size: 1,
+      optional: true,
+      dependencies: ["466EAC305CCCFB8C"],
+      tasks: [
+        {
+          id: "4189E01E51B2C182",
+          type: "item",
+          item: "gtceu:bronze_block",
+          count: 256
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 3,
+          id: "46C14AAD16EFAAE7"
+        }
+      ]
+    },
+    {
+      id: "49A7AA513DDC9780",
+      title: "Склад на 10 000 слитков стали",
+      description: ["{gs.q.49a7aa513ddc9780}"],
+      x: 0,
+      y: -12.6,
+      shape: "circle",
+      size: 1,
+      optional: true,
+      dependencies: ["447264D8CEBC96B0"],
+      tasks: [
+        {
+          id: "4953ACFCFAB9A708",
+          type: "item",
+          item: "gtceu:steel_block",
+          count: 1112
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 6,
+          id: "4C6A6F9FD2907C78"
+        }
+      ]
+    },
+    {
+      id: "46238C1E800282E5",
+      title: "Тираж схем LV",
+      description: ["{gs.q.46238c1e800282e5}"],
+      x: 0,
+      y: -10.8,
+      shape: "circle",
+      size: 1,
+      optional: true,
+      dependencies: ["44D80DFD13198B25"],
+      tasks: [
+        {
+          id: "4C679CC5DA1507C8",
+          type: "item",
+          item: "gtceu:basic_electronic_circuit",
+          count: 256
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 5,
+          id: "4B7784A76BE88617"
+        }
+      ]
+    },
+    {
+      id: "402AC0D6DCE8029D",
+      title: "Смена без оператора",
+      description: ["{gs.q.402ac0d6dce8029d}"],
+      x: 2.4,
+      y: 0,
+      shape: "circle",
+      size: 1,
+      optional: true,
+      dependencies: ["46238C1E800282E5"],
+      tasks: [
+        {
+          id: "4ECD53D1FA3879B3",
+          type: "checkmark"
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 5,
+          id: "4E97C3EC5622DE3F"
+        }
+      ]
+    },
+    {
+      id: "4185604E14F5D1AB",
+      title: "Алюминиевый склад",
+      description: ["{gs.q.4185604e14f5d1ab}"],
+      x: 0,
+      y: -9,
+      shape: "circle",
+      size: 1,
+      optional: true,
+      dependencies: ["4B622C2218B38406"],
+      tasks: [
+        {
+          id: "4C1F67ACF41EB7EA",
+          type: "item",
+          item: "gtceu:aluminium_block",
+          count: 256
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 6,
+          id: "4D82689A9945DE50"
+        }
+      ]
+    },
+    {
+      id: "4BAD1802524D8EE4",
+      title: "Тираж схем MV",
+      description: ["{gs.q.4bad1802524d8ee4}"],
+      x: 0,
+      y: -7.2,
+      shape: "circle",
+      size: 1,
+      optional: true,
+      dependencies: ["4303A0AC3F43FE45"],
+      tasks: [
+        {
+          id: "44D1C692B26FC33A",
+          type: "item",
+          item: "gtceu:good_electronic_circuit",
+          count: 256
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 6,
+          id: "459A341E35F36C39"
+        }
+      ]
+    },
+    {
+      id: "4B6D31C22EA824B6",
+      title: "Цистерна смазки",
+      description: ["{gs.q.4b6d31c22ea824b6}"],
+      x: 0,
+      y: -5.4,
+      shape: "circle",
+      size: 1,
+      optional: true,
+      dependencies: ["4833917F67B76DD6"],
+      tasks: [
+        {
+          id: "402D9911E000AAA4",
+          type: "fluid",
+          fluid: "gtceu:lubricant",
+          amount: 64000
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 6,
+          id: "4EEB6C48C33F84F1"
+        }
+      ]
+    },
+    {
+      id: "481310023207BF54",
+      title: "Автокрафт одной командой",
+      description: ["{gs.q.481310023207bf54}"],
+      x: 0,
+      y: -3.6,
+      shape: "circle",
+      size: 1,
+      optional: true,
+      dependencies: ["4738AF5459EBADE5", "48CCA83C2E554367"],
+      tasks: [
+        {
+          id: "4F90C55794B3D2E9",
+          type: "checkmark"
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 6,
+          id: "4F65C87F4CDBECB8"
+        }
+      ]
+    },
+    {
+      id: "48F03081DD632A29",
+      title: "Нержавеющий резерв",
+      description: ["{gs.q.48f03081dd632a29}"],
+      x: 0,
+      y: -1.8,
+      shape: "circle",
+      size: 1,
+      optional: true,
+      dependencies: ["44167261FEBDFC99"],
+      tasks: [
+        {
+          id: "4245678C4E41E3D6",
+          type: "item",
+          item: "gtceu:stainless_steel_block",
+          count: 256
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 8,
+          id: "46A20407C06A4C7C"
+        }
+      ]
+    },
+    {
+      id: "444D7793E47B9BB5",
+      title: "Тираж схем HV",
+      description: ["{gs.q.444d7793e47b9bb5}"],
+      x: 0,
+      y: 0,
+      shape: "circle",
+      size: 1,
+      optional: true,
+      dependencies: ["4DE113F0F32CD880"],
+      tasks: [
+        {
+          id: "44170B0366C9FB3D",
+          type: "item",
+          item: "gtceu:advanced_integrated_circuit",
+          count: 128
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 8,
+          id: "4D1D73B5CD3BE948"
+        }
+      ]
+    },
+    {
+      id: "4A29DF3215AD004F",
+      title: "Титановый склад",
+      description: ["{gs.q.4a29df3215ad004f}"],
+      x: 0,
+      y: 1.8,
+      shape: "circle",
+      size: 1,
+      optional: true,
+      dependencies: ["477F03487DCAB625"],
+      tasks: [
+        {
+          id: "4F5A93287B19414A",
+          type: "item",
+          item: "gtceu:titanium_block",
+          count: 128
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 10,
+          id: "4CCACFF529539C80"
+        }
+      ]
+    },
+    {
+      id: "467B545026A9ED07",
+      title: "Тираж нанопроцессоров",
+      description: ["{gs.q.467b545026a9ed07}"],
+      x: 0,
+      y: 3.6,
+      shape: "circle",
+      size: 1,
+      optional: true,
+      dependencies: ["479F6CE80CFFD460"],
+      tasks: [
+        {
+          id: "437DB534370067CE",
+          type: "item",
+          item: "gtceu:nano_processor",
+          count: 64
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 10,
+          id: "4C546BDE4059D912"
+        }
+      ]
+    },
+    {
+      id: "45155A1035873474",
+      title: "Склад вольфрамовой стали",
+      description: ["{gs.q.45155a1035873474}"],
+      x: 0,
+      y: 5.4,
+      shape: "circle",
+      size: 1,
+      optional: true,
+      dependencies: ["4C4F332D5A35474D"],
+      tasks: [
+        {
+          id: "4F57E485EFBF4CAC",
+          type: "item",
+          item: "gtceu:tungsten_steel_block",
+          count: 64
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 12,
+          id: "444619CC380B5686"
+        }
+      ]
+    },
+    {
+      id: "49E42A786AD959A8",
+      title: "Тираж квантовых процессоров",
+      description: ["{gs.q.49e42a786ad959a8}"],
+      x: 0,
+      y: 7.2,
+      shape: "circle",
+      size: 1,
+      optional: true,
+      dependencies: ["4224978F74A8FEF9"],
+      tasks: [
+        {
+          id: "4A86D96D2537370C",
+          type: "item",
+          item: "gtceu:quantum_processor",
+          count: 64
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 12,
+          id: "41C0995AD9BA6BAE"
+        }
+      ]
+    },
+    {
+      id: "4036EA7260848401",
+      title: "Тираж кристаллических процессоров",
+      description: ["{gs.q.4036ea7260848401}"],
+      x: 0,
+      y: 9,
+      shape: "circle",
+      size: 1,
+      optional: true,
+      dependencies: ["46246E20CC8ECB99"],
+      tasks: [
+        {
+          id: "44064A8535B2D88B",
+          type: "item",
+          item: "gtceu:crystal_processor",
+          count: 32
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 14,
+          id: "493041B2BDCB3FD0"
+        }
+      ]
+    },
+    {
+      id: "48CA13BD06F190A2",
+      title: "Тираж процессоров Wetware",
+      description: ["{gs.q.48ca13bd06f190a2}"],
+      x: 0,
+      y: 10.8,
+      shape: "circle",
+      size: 1,
+      optional: true,
+      dependencies: ["4073F21350281B05"],
+      tasks: [
+        {
+          id: "4906552A3ED38780",
+          type: "item",
+          item: "gtceu:wetware_processor",
+          count: 32
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 16,
+          id: "41A27E39F1F05F91"
+        }
+      ]
+    },
+    {
+      id: "4E87E0921DAC2CD0",
+      title: "Нейтрониевый склад",
+      description: ["{gs.q.4e87e0921dac2cd0}"],
+      x: 0,
+      y: 12.6,
+      shape: "circle",
+      size: 1,
+      optional: true,
+      dependencies: ["4D7636099EBCEBE8"],
+      tasks: [
+        {
+          id: "4B7932A1FBF231E9",
+          type: "item",
+          item: "gtceu:neutronium_block",
+          count: 64
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 18,
+          id: "431C6DD56DCF947D"
+        }
+      ]
+    },
+    {
+      id: "4613DE7595C66C5B",
+      title: "Сутки без отключений",
+      description: ["{gs.q.4613de7595c66c5b}"],
+      x: 0,
+      y: 14.4,
+      shape: "circle",
+      size: 1,
+      optional: true,
+      dependencies: ["4901380DFC8E746C"],
+      tasks: [
+        {
+          id: "4D3744F088088E3E",
+          type: "checkmark"
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 12,
+          id: "4773D1BD40876FD4"
+        }
+      ]
+    }
+  ]
+}

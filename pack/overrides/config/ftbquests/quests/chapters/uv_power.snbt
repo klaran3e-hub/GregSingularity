@@ -6,7 +6,7 @@
   icon: "gtceu:gregsingularity_uv_commissioning_report",
   title: "UV",
   id: "4EB8138E5258158E",
-  order_index: 11,
+  order_index: 12,
   quest_links: [],
   images: [
     {
@@ -4639,6 +4639,99 @@
           item: "gtceu:gregsingularity_factory_token",
           count: 27,
           id: "4FAD42A22C402BF9",
+          team_reward: true
+        }
+      ]
+    },
+    {
+      id: "416F3DDF5922030F",
+      title: "Заказ снабжения: тритановые листы",
+      description: ["{gs.q.416f3ddf5922030f}"],
+      x: -13.129,
+      y: 7.966,
+      shape: "circle",
+      size: 1,
+      optional: true,
+      dependencies: ["44A47F5247143D12", "4D615F0A712CEC5D"],
+      can_repeat: true,
+      repeat_cooldown: 300,
+      tasks: [
+        {
+          id: "4067BABAD2EACC8E",
+          type: "item",
+          item: "gtceu:tritanium_plate",
+          count: 16,
+          consume_items: true
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 27,
+          id: "415C859B35F4A0B2",
+          team_reward: true
+        }
+      ]
+    },
+    {
+      id: "4A69245E243AD81F",
+      title: "Заказ снабжения: купратный провод",
+      description: ["{gs.q.4a69245e243ad81f}"],
+      x: -15.533,
+      y: 5.562,
+      shape: "circle",
+      size: 1,
+      optional: true,
+      dependencies: ["44A47F5247143D12", "4D615F0A712CEC5D"],
+      can_repeat: true,
+      repeat_cooldown: 300,
+      tasks: [
+        {
+          id: "436C23F063DDEA46",
+          type: "item",
+          item: "gtceu:yttrium_barium_cuprate_single_wire",
+          count: 32,
+          consume_items: true
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 27,
+          id: "46B722DC549162D5",
+          team_reward: true
+        }
+      ]
+    },
+    {
+      id: "4AD3C0C4D20F60D5",
+      title: "Заказ снабжения: америциевые листы",
+      description: ["{gs.q.4ad3c0c4d20f60d5}"],
+      x: -12.762,
+      y: 10.552,
+      shape: "circle",
+      size: 1,
+      optional: true,
+      dependencies: ["44A47F5247143D12", "4D615F0A712CEC5D"],
+      can_repeat: true,
+      repeat_cooldown: 300,
+      tasks: [
+        {
+          id: "4809FCD06C6CC1AB",
+          type: "item",
+          item: "gtceu:americium_plate",
+          count: 8,
+          consume_items: true
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 27,
+          id: "452CAC405882AA19",
           team_reward: true
         }
       ]

@@ -6617,6 +6617,99 @@
           team_reward: true
         }
       ]
+    },
+    {
+      id: "40ED93070ABDC61F",
+      title: "Заказ снабжения: прессованное железо",
+      description: ["{gs.q.40ed93070abdc61f}"],
+      x: -20.284,
+      y: 6.055,
+      shape: "circle",
+      size: 1,
+      optional: true,
+      dependencies: ["48DEA8258F3F763B", "4D615F0A712CEC5D"],
+      can_repeat: true,
+      repeat_cooldown: 300,
+      tasks: [
+        {
+          id: "44CB114DF8CDC249",
+          type: "item",
+          item: "pneumaticcraft:ingot_iron_compressed",
+          count: 32,
+          consume_items: true
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 9,
+          id: "45E3668E2EB4C517",
+          team_reward: true
+        }
+      ]
+    },
+    {
+      id: "4E2DE3E196288705",
+      title: "Заказ снабжения: двойной медный кабель",
+      description: ["{gs.q.4e2de3e196288705}"],
+      x: -23.057,
+      y: 5.504,
+      shape: "circle",
+      size: 1,
+      optional: true,
+      dependencies: ["48DEA8258F3F763B", "4D615F0A712CEC5D"],
+      can_repeat: true,
+      repeat_cooldown: 300,
+      tasks: [
+        {
+          id: "43FF1162733EB878",
+          type: "item",
+          item: "gtceu:copper_double_cable",
+          count: 16,
+          consume_items: true
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 9,
+          id: "45DD7C257BC962CE",
+          team_reward: true
+        }
+      ]
+    },
+    {
+      id: "4F5198D5B5781766",
+      title: "Заказ снабжения: нержавеющая сталь",
+      description: ["{gs.q.4f5198d5b5781766}"],
+      x: -18.252,
+      y: 6.192,
+      shape: "circle",
+      size: 1,
+      optional: true,
+      dependencies: ["48DEA8258F3F763B", "4D615F0A712CEC5D"],
+      can_repeat: true,
+      repeat_cooldown: 300,
+      tasks: [
+        {
+          id: "4F731CAC38090900",
+          type: "item",
+          item: "gtceu:stainless_steel_ingot",
+          count: 16,
+          consume_items: true
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 10,
+          id: "4D39E386722E47A8",
+          team_reward: true
+        }
+      ]
     }
   ]
 }

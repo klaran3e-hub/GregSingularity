@@ -6,7 +6,7 @@
   icon: "gtceu:gregsingularity_ev_commissioning_report",
   title: "EV",
   id: "4DAF76623397E938",
-  order_index: 7,
+  order_index: 8,
   quest_links: [],
   images: [
     {
@@ -5213,6 +5213,99 @@
           item: "gtceu:gregsingularity_factory_token",
           count: 10,
           id: "41C745AE1552851A"
+        }
+      ]
+    },
+    {
+      id: "4EE2CBFFCB03FE17",
+      title: "Заказ снабжения: титан",
+      description: ["{gs.q.4ee2cbffcb03fe17}"],
+      x: -15.309,
+      y: 4.558,
+      shape: "circle",
+      size: 1,
+      optional: true,
+      dependencies: ["44FDAF8E36B87398", "4D615F0A712CEC5D"],
+      can_repeat: true,
+      repeat_cooldown: 300,
+      tasks: [
+        {
+          id: "4477557FD49BC336",
+          type: "item",
+          item: "gtceu:titanium_ingot",
+          count: 32,
+          consume_items: true
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 15,
+          id: "44C745520088B203",
+          team_reward: true
+        }
+      ]
+    },
+    {
+      id: "4DA5606B2A0977A1",
+      title: "Заказ снабжения: двойной алюминиевый провод",
+      description: ["{gs.q.4da5606b2a0977a1}"],
+      x: -13.74,
+      y: -5.73,
+      shape: "circle",
+      size: 1,
+      optional: true,
+      dependencies: ["44FDAF8E36B87398", "4D615F0A712CEC5D"],
+      can_repeat: true,
+      repeat_cooldown: 300,
+      tasks: [
+        {
+          id: "438B37EA86A0205B",
+          type: "item",
+          item: "gtceu:aluminium_double_wire",
+          count: 32,
+          consume_items: true
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 15,
+          id: "4A37A9B24B5876BF",
+          team_reward: true
+        }
+      ]
+    },
+    {
+      id: "4A7B6A8C49C54E21",
+      title: "Заказ снабжения: пластикрит",
+      description: ["{gs.q.4a7b6a8c49c54e21}"],
+      x: -13.74,
+      y: 8.47,
+      shape: "circle",
+      size: 1,
+      optional: true,
+      dependencies: ["44FDAF8E36B87398", "4D615F0A712CEC5D"],
+      can_repeat: true,
+      repeat_cooldown: 300,
+      tasks: [
+        {
+          id: "443F0F0D9AED3159",
+          type: "item",
+          item: "gtceu:plascrete",
+          count: 32,
+          consume_items: true
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 15,
+          id: "46370DE505E8A7D7",
+          team_reward: true
         }
       ]
     }

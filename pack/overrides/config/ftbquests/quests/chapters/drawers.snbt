@@ -6,7 +6,7 @@
   icon: "storagedrawers:controller",
   title: "Складские ящики",
   id: "4A6C700642AA8D7B",
-  order_index: 16,
+  order_index: 19,
   quest_links: [],
   images: [
     {

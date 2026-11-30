@@ -1,0 +1,1099 @@
+{
+  default_hide_dependency_lines: false,
+  default_quest_shape: "",
+  filename: "nether_end",
+  group: "49C57C767912BC15",
+  icon: "gtceu:gregsingularity_nether_transit_seal",
+  title: "Нижний мир и Энд",
+  id: "489B3FC9C5C17976",
+  order_index: 6,
+  quest_links: [],
+  quests: [
+    {
+      id: "40479AB1F93865A8",
+      title: "Рама портала",
+      description: ["{gs.q.40479ab1f93865a8}"],
+      x: 0,
+      y: -6.3,
+      shape: "circle",
+      size: 1,
+      dependencies: ["43AFB808F798CD31"],
+      tasks: [
+        {
+          id: "4208B1D6040B059A",
+          type: "item",
+          item: "minecraft:obsidian",
+          count: 10
+        },
+        {
+          id: "4498D05A5DDC1C2F",
+          type: "item",
+          item: "minecraft:flint_and_steel"
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 9,
+          id: "46D107DA7FB693E6"
+        }
+      ]
+    },
+    {
+      id: "496E4B5B3028F537",
+      title: "Первый шаг в Нижний мир",
+      description: ["{gs.q.496e4b5b3028f537}"],
+      x: 2.4,
+      y: -2.7,
+      shape: "circle",
+      size: 1,
+      dependencies: ["40479AB1F93865A8", "43AFB808F798CD31"],
+      tasks: [
+        {
+          id: "441C0E3E37FDA1E8",
+          type: "dimension",
+          dimension: "minecraft:the_nether"
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 10,
+          id: "472EC22CA3832344"
+        }
+      ]
+    },
+    {
+      id: "447B5BC11306ED2A",
+      title: "Адский камень про запас",
+      description: ["{gs.q.447b5bc11306ed2a}"],
+      x: 4.8,
+      y: -9.9,
+      shape: "circle",
+      size: 1,
+      optional: true,
+      dependencies: ["496E4B5B3028F537"],
+      tasks: [
+        {
+          id: "4025D4862835F772",
+          type: "item",
+          item: "minecraft:netherrack",
+          count: 64
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 8,
+          id: "440E8730EBF6DEE5"
+        }
+      ]
+    },
+    {
+      id: "46DD7254C8FA2224",
+      title: "Кварц Нижнего мира",
+      description: ["{gs.q.46dd7254c8fa2224}"],
+      x: 4.8,
+      y: -8.1,
+      shape: "circle",
+      size: 1,
+      optional: true,
+      dependencies: ["496E4B5B3028F537"],
+      tasks: [
+        {
+          id: "4D83D448702A0C05",
+          type: "item",
+          item: "minecraft:quartz",
+          count: 16
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 8,
+          id: "4B5AC5F65FCF666B"
+        }
+      ]
+    },
+    {
+      id: "48DFF4E451561DFC",
+      title: "Светокаменная пыль",
+      description: ["{gs.q.48dff4e451561dfc}"],
+      x: 4.8,
+      y: -6.3,
+      shape: "circle",
+      size: 1,
+      optional: true,
+      dependencies: ["496E4B5B3028F537"],
+      tasks: [
+        {
+          id: "4ECC1C65827275B2",
+          type: "item",
+          item: "minecraft:glowstone_dust",
+          count: 16
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 8,
+          id: "4ACDC7E6DDE73A64"
+        }
+      ]
+    },
+    {
+      id: "4759F1C2DE092598",
+      title: "Песок душ",
+      description: ["{gs.q.4759f1c2de092598}"],
+      x: 4.8,
+      y: -4.5,
+      shape: "circle",
+      size: 1,
+      optional: true,
+      dependencies: ["496E4B5B3028F537"],
+      tasks: [
+        {
+          id: "439E1CAB00038E78",
+          type: "item",
+          item: "minecraft:soul_sand",
+          count: 16
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 8,
+          id: "4E89FF38BD8F5D89"
+        }
+      ]
+    },
+    {
+      id: "411CA0D10A7709CD",
+      title: "Крепость Нижнего мира",
+      description: ["{gs.q.411ca0d10a7709cd}"],
+      x: 4.8,
+      y: -2.7,
+      shape: "circle",
+      size: 1,
+      dependencies: ["496E4B5B3028F537"],
+      tasks: [
+        {
+          id: "4E79FD1536EAE23F",
+          type: "structure",
+          structure: "minecraft:fortress"
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 10,
+          id: "41FDC99007D89E51"
+        }
+      ]
+    },
+    {
+      id: "4E808FFDF5F25EE0",
+      title: "Стержни ифрита",
+      description: ["{gs.q.4e808ffdf5f25ee0}"],
+      x: 7.2,
+      y: -7.2,
+      shape: "circle",
+      size: 1,
+      dependencies: ["411CA0D10A7709CD"],
+      tasks: [
+        {
+          id: "46F3F0485FCBFD58",
+          type: "item",
+          item: "minecraft:blaze_rod",
+          count: 6
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 8,
+          id: "461DCAC9564307B8"
+        }
+      ]
+    },
+    {
+      id: "428EF2B028432A05",
+      title: "Адский нарост",
+      description: ["{gs.q.428ef2b028432a05}"],
+      x: 7.2,
+      y: -5.4,
+      shape: "circle",
+      size: 1,
+      optional: true,
+      dependencies: ["411CA0D10A7709CD"],
+      tasks: [
+        {
+          id: "4FD4645C604F89F1",
+          type: "item",
+          item: "minecraft:nether_wart",
+          count: 8
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 8,
+          id: "413A80B3D471A3F6"
+        }
+      ]
+    },
+    {
+      id: "4E4410FE2B9F663A",
+      title: "Череп скелета-иссушителя",
+      description: ["{gs.q.4e4410fe2b9f663a}"],
+      x: 7.2,
+      y: -3.6,
+      shape: "circle",
+      size: 1,
+      optional: true,
+      dependencies: ["411CA0D10A7709CD"],
+      tasks: [
+        {
+          id: "4935E829579D2531",
+          type: "item",
+          item: "minecraft:wither_skeleton_skull"
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 8,
+          id: "4158C0120CEF7F87"
+        }
+      ]
+    },
+    {
+      id: "49DA114EF40A0D5D",
+      title: "Руины бастиона",
+      description: ["{gs.q.49da114ef40a0d5d}"],
+      x: 4.8,
+      y: -0.9,
+      shape: "circle",
+      size: 1,
+      optional: true,
+      dependencies: ["496E4B5B3028F537"],
+      tasks: [
+        {
+          id: "402822528E600156",
+          type: "structure",
+          structure: "minecraft:bastion_remnant"
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 10,
+          id: "4185F7C8647EEAFF"
+        }
+      ]
+    },
+    {
+      id: "469D915B3361136A",
+      title: "Древние обломки",
+      description: ["{gs.q.469d915b3361136a}"],
+      x: 4.8,
+      y: 0.9,
+      shape: "circle",
+      size: 1,
+      optional: true,
+      dependencies: ["496E4B5B3028F537"],
+      tasks: [
+        {
+          id: "40CFD2367D3DD535",
+          type: "item",
+          item: "minecraft:ancient_debris",
+          count: 4
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 8,
+          id: "481789D92D4BBC97"
+        }
+      ]
+    },
+    {
+      id: "4B8156076CFCAAC4",
+      title: "Слёзы гаста",
+      description: ["{gs.q.4b8156076cfcaac4}"],
+      x: 4.8,
+      y: 2.7,
+      shape: "circle",
+      size: 1,
+      optional: true,
+      dependencies: ["496E4B5B3028F537"],
+      tasks: [
+        {
+          id: "463022D82B53C2DE",
+          type: "item",
+          item: "minecraft:ghast_tear",
+          count: 2
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 8,
+          id: "420D808ECA02C516"
+        }
+      ]
+    },
+    {
+      id: "42F12A8A181279FD",
+      title: "Порошок ифрита",
+      description: ["{gs.q.42f12a8a181279fd}"],
+      x: 9.6,
+      y: -4.5,
+      shape: "circle",
+      size: 1,
+      dependencies: ["4E808FFDF5F25EE0", "481EFC0EEFC2DEF6"],
+      tasks: [
+        {
+          id: "4FE080DE5A12CC06",
+          type: "item",
+          item: "minecraft:blaze_powder",
+          count: 8
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 8,
+          id: "42E710CE0491ACA9"
+        }
+      ]
+    },
+    {
+      id: "413A6ED489510843",
+      title: "Магмовый крем",
+      description: ["{gs.q.413a6ed489510843}"],
+      x: 12,
+      y: 0,
+      shape: "circle",
+      size: 1,
+      optional: true,
+      dependencies: ["42F12A8A181279FD", "4D5546CBC26CE3AD"],
+      tasks: [
+        {
+          id: "45DC1F3F5F30DA97",
+          type: "item",
+          item: "minecraft:magma_cream",
+          count: 4
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 8,
+          id: "4475C17696599F26"
+        }
+      ]
+    },
+    {
+      id: "4E4F3A66B7A66BE0",
+      title: "Блоки магмы",
+      description: ["{gs.q.4e4f3a66b7a66be0}"],
+      x: 14.4,
+      y: 0,
+      shape: "circle",
+      size: 1,
+      optional: true,
+      dependencies: ["413A6ED489510843"],
+      tasks: [
+        {
+          id: "4295716316C571CC",
+          type: "item",
+          item: "minecraft:magma_block",
+          count: 4
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 8,
+          id: "4D283821AC04A56A"
+        }
+      ]
+    },
+    {
+      id: "47ACA4E079A62103",
+      title: "Кладка из незерского кирпича",
+      description: ["{gs.q.47aca4e079a62103}"],
+      x: 0,
+      y: -4.5,
+      shape: "circle",
+      size: 1,
+      optional: true,
+      dependencies: ["4663CFAD31238D28"],
+      tasks: [
+        {
+          id: "4C0C761963290584",
+          type: "item",
+          item: "minecraft:nether_bricks",
+          count: 8
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 8,
+          id: "45FDEDD558F44C0B"
+        }
+      ]
+    },
+    {
+      id: "4EE192B948A2EF15",
+      title: "Красный незерский кирпич",
+      description: ["{gs.q.4ee192b948a2ef15}"],
+      x: 9.6,
+      y: -2.7,
+      shape: "circle",
+      size: 1,
+      optional: true,
+      dependencies: ["47ACA4E079A62103", "428EF2B028432A05"],
+      tasks: [
+        {
+          id: "4C5C29BE0AB35229",
+          type: "item",
+          item: "minecraft:red_nether_bricks",
+          count: 4
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 8,
+          id: "47A5FAB2B5FAFE9D"
+        }
+      ]
+    },
+    {
+      id: "43E81E0584E4BA23",
+      title: "Полированный базальт",
+      description: ["{gs.q.43e81e0584e4ba23}"],
+      x: 0,
+      y: -2.7,
+      shape: "circle",
+      size: 1,
+      optional: true,
+      dependencies: ["4A31155422E4216D"],
+      tasks: [
+        {
+          id: "49C3BE5A56095947",
+          type: "item",
+          item: "minecraft:polished_basalt",
+          count: 8
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 8,
+          id: "41231CE645D11B06"
+        }
+      ]
+    },
+    {
+      id: "4727C16A6F374198",
+      title: "Гладкий базальт",
+      description: ["{gs.q.4727c16a6f374198}"],
+      x: 2.4,
+      y: -0.9,
+      shape: "circle",
+      size: 1,
+      optional: true,
+      dependencies: ["43E81E0584E4BA23"],
+      tasks: [
+        {
+          id: "40560EB75D38B3FB",
+          type: "item",
+          item: "minecraft:smooth_basalt",
+          count: 8
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 8,
+          id: "4B091BECC2F8B674"
+        }
+      ]
+    },
+    {
+      id: "40B0C8B1AD1E2C90",
+      title: "Светокамень в блоках",
+      description: ["{gs.q.40b0c8b1ad1e2c90}"],
+      x: 7.2,
+      y: -1.8,
+      shape: "circle",
+      size: 1,
+      optional: true,
+      dependencies: ["48DFF4E451561DFC", "481EFC0EEFC2DEF6"],
+      tasks: [
+        {
+          id: "474C122BC428E044",
+          type: "item",
+          item: "minecraft:glowstone",
+          count: 4
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 8,
+          id: "4D60996B5252259C"
+        }
+      ]
+    },
+    {
+      id: "43B3DCFAD3535D4F",
+      title: "Кварцевые блоки",
+      description: ["{gs.q.43b3dcfad3535d4f}"],
+      x: 7.2,
+      y: 0,
+      shape: "circle",
+      size: 1,
+      optional: true,
+      dependencies: ["46DD7254C8FA2224", "481EFC0EEFC2DEF6"],
+      tasks: [
+        {
+          id: "4E090D86AD01A005",
+          type: "item",
+          item: "minecraft:quartz_block",
+          count: 4
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 8,
+          id: "41B74922C493853A"
+        }
+      ]
+    },
+    {
+      id: "474D3FB89569B4AD",
+      title: "Факелы душ",
+      description: ["{gs.q.474d3fb89569b4ad}"],
+      x: 4.8,
+      y: 4.5,
+      shape: "circle",
+      size: 1,
+      optional: true,
+      dependencies: ["496E4B5B3028F537", "481EFC0EEFC2DEF6"],
+      tasks: [
+        {
+          id: "49D499FDC832D82D",
+          type: "item",
+          item: "minecraft:soul_torch",
+          count: 8
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 8,
+          id: "45CACFEC133EE548"
+        }
+      ]
+    },
+    {
+      id: "44CA20E84B74401D",
+      title: "Фонари душ",
+      description: ["{gs.q.44ca20e84b74401d}"],
+      x: 7.2,
+      y: 1.8,
+      shape: "circle",
+      size: 1,
+      optional: true,
+      dependencies: ["474D3FB89569B4AD"],
+      tasks: [
+        {
+          id: "497C9E19C1301B89",
+          type: "item",
+          item: "minecraft:soul_lantern",
+          count: 2
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 8,
+          id: "42FBC7F12232CCE9"
+        }
+      ]
+    },
+    {
+      id: "420BAD9E2FAB67CD",
+      title: "Варочная стойка",
+      description: ["{gs.q.420bad9e2fab67cd}"],
+      x: 9.6,
+      y: -0.9,
+      shape: "circle",
+      size: 1,
+      optional: true,
+      dependencies: ["4E808FFDF5F25EE0", "481EFC0EEFC2DEF6"],
+      tasks: [
+        {
+          id: "42787345AD558366",
+          type: "item",
+          item: "minecraft:brewing_stand"
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 8,
+          id: "4BD1572446CC635D"
+        }
+      ]
+    },
+    {
+      id: "4EFCFD971F2C67F3",
+      title: "Незеритовый нагрудник",
+      description: ["{gs.q.4efcfd971f2c67f3}"],
+      x: 0,
+      y: -0.9,
+      shape: "circle",
+      size: 1,
+      optional: true,
+      dependencies: ["48799B9670405915"],
+      tasks: [
+        {
+          id: "4ABEFEA996A58E03",
+          type: "item",
+          item: "minecraft:netherite_chestplate"
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 10,
+          id: "418A83C97FDA2B84"
+        }
+      ]
+    },
+    {
+      id: "41789F1244EE5AC7",
+      title: "Якорь возрождения",
+      description: ["{gs.q.41789f1244ee5ac7}"],
+      x: 9.6,
+      y: 0.9,
+      shape: "circle",
+      size: 1,
+      optional: true,
+      dependencies: ["4E5A6C2B09825088", "40B0C8B1AD1E2C90", "42E99CE4711A8261"],
+      tasks: [
+        {
+          id: "49852D68BFFDFDB3",
+          type: "item",
+          item: "minecraft:respawn_anchor"
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 10,
+          id: "44A84C021A3AED32"
+        }
+      ]
+    },
+    {
+      id: "41C6F04CD2F9DE67",
+      title: "Магнетит",
+      description: ["{gs.q.41c6f04cd2f9de67}"],
+      x: 0,
+      y: 0.9,
+      shape: "circle",
+      size: 1,
+      optional: true,
+      dependencies: ["473EB814EAC6AD53", "440E8E81A8CE044C", "42E99CE4711A8261"],
+      tasks: [
+        {
+          id: "499381F773B47E75",
+          type: "item",
+          item: "minecraft:lodestone"
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 10,
+          id: "46B75A8006146482"
+        }
+      ]
+    },
+    {
+      id: "44886709C60A39B3",
+      title: "Коллектор Нижнего мира LuV",
+      description: ["{gs.q.44886709c60a39b3}"],
+      x: 0,
+      y: 2.7,
+      shape: "circle",
+      size: 1,
+      optional: true,
+      dependencies: ["42D30129F8AAF7DC", "46246E20CC8ECB99"],
+      tasks: [
+        {
+          id: "456E354866C4B451",
+          type: "item",
+          item: "gtse:luv_nether_collector"
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 16,
+          id: "41D03D28D98E7BAA"
+        }
+      ]
+    },
+    {
+      id: "401DC8A9315EFA72",
+      title: "Коллектор Нижнего мира ZPM",
+      description: ["{gs.q.401dc8a9315efa72}"],
+      x: 2.4,
+      y: 0.9,
+      shape: "circle",
+      size: 1,
+      optional: true,
+      dependencies: ["44886709C60A39B3", "453BEE93E4E1DC53"],
+      tasks: [
+        {
+          id: "4B8BAE633A942787",
+          type: "item",
+          item: "gtse:zpm_nether_collector"
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 18,
+          id: "4DD8006CE80D5EDB"
+        }
+      ]
+    },
+    {
+      id: "4ACE517C25B90BAC",
+      title: "Коллектор Нижнего мира UV",
+      description: ["{gs.q.4ace517c25b90bac}"],
+      x: 4.8,
+      y: 6.3,
+      shape: "circle",
+      size: 1,
+      optional: true,
+      dependencies: ["401DC8A9315EFA72", "4901380DFC8E746C"],
+      tasks: [
+        {
+          id: "44A83A2B5B84F657",
+          type: "item",
+          item: "gtse:uv_nether_collector"
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 18,
+          id: "4A540A6168D9035B"
+        }
+      ]
+    },
+    {
+      id: "43DBA8041210D8E7",
+      title: "Подземная крепость",
+      description: ["{gs.q.43dba8041210d8e7}"],
+      x: 0,
+      y: 4.5,
+      shape: "circle",
+      size: 1,
+      dependencies: ["4C160A6823FE5AF0"],
+      tasks: [
+        {
+          id: "4D69359D128AAC0D",
+          type: "structure",
+          structure: "minecraft:stronghold"
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 12,
+          id: "466804B4060C0F24"
+        }
+      ]
+    },
+    {
+      id: "44311F4700B1A33D",
+      title: "Переход в Энд",
+      description: ["{gs.q.44311f4700b1a33d}"],
+      x: 2.4,
+      y: 2.7,
+      shape: "circle",
+      size: 1,
+      dependencies: ["43DBA8041210D8E7", "4D7DA36B68C2978A"],
+      tasks: [
+        {
+          id: "46A057F029CC58EC",
+          type: "dimension",
+          dimension: "minecraft:the_end"
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 12,
+          id: "4EB3EC1AB02F2448"
+        }
+      ]
+    },
+    {
+      id: "4E18A0429C5CB84C",
+      title: "Победа над драконом",
+      description: ["{gs.q.4e18a0429c5cb84c}"],
+      x: 4.8,
+      y: 8.1,
+      shape: "circle",
+      size: 1,
+      dependencies: ["44311F4700B1A33D"],
+      tasks: [
+        {
+          id: "4756A9A57611FD0C",
+          type: "checkmark"
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 10,
+          id: "4696D4C81BF6409B"
+        }
+      ]
+    },
+    {
+      id: "4A7027034758D4E2",
+      title: "Город Края",
+      description: ["{gs.q.4a7027034758d4e2}"],
+      x: 7.2,
+      y: 3.6,
+      shape: "circle",
+      size: 1,
+      optional: true,
+      dependencies: ["4E18A0429C5CB84C"],
+      tasks: [
+        {
+          id: "44CAE4554F1CEB63",
+          type: "structure",
+          structure: "minecraft:end_city"
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 12,
+          id: "4FFA1EF1C35DD08C"
+        }
+      ]
+    },
+    {
+      id: "4A66E67B0C45C774",
+      title: "Панцири шалкеров",
+      description: ["{gs.q.4a66e67b0c45c774}"],
+      x: 9.6,
+      y: 2.7,
+      shape: "circle",
+      size: 1,
+      optional: true,
+      dependencies: ["4A7027034758D4E2"],
+      tasks: [
+        {
+          id: "4229CABEBE58E9BC",
+          type: "item",
+          item: "minecraft:shulker_shell",
+          count: 4
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 10,
+          id: "46D0D63E7812B6A5"
+        }
+      ]
+    },
+    {
+      id: "4DDB0176818CB4C5",
+      title: "Элитры",
+      description: ["{gs.q.4ddb0176818cb4c5}"],
+      x: 9.6,
+      y: 4.5,
+      shape: "circle",
+      size: 1,
+      optional: true,
+      dependencies: ["4A7027034758D4E2"],
+      tasks: [
+        {
+          id: "454608D64F4A6C85",
+          type: "item",
+          item: "minecraft:elytra"
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 10,
+          id: "44446EF21FB14D45"
+        }
+      ]
+    },
+    {
+      id: "444F7186351870A7",
+      title: "Дыхание дракона",
+      description: ["{gs.q.444f7186351870a7}"],
+      x: 7.2,
+      y: 5.4,
+      shape: "circle",
+      size: 1,
+      optional: true,
+      dependencies: ["4E18A0429C5CB84C"],
+      tasks: [
+        {
+          id: "47B353E0C1F90B91",
+          type: "item",
+          item: "minecraft:dragon_breath",
+          count: 4
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 10,
+          id: "46C878E48FAE8C83"
+        }
+      ]
+    },
+    {
+      id: "49773AC995B81F81",
+      title: "Проба атмосферы Энда",
+      description: ["{gs.q.49773ac995b81f81}"],
+      x: 4.8,
+      y: 9.9,
+      shape: "circle",
+      size: 1,
+      dependencies: ["45C7FFC31951E37F", "44311F4700B1A33D"],
+      tasks: [
+        {
+          id: "4F214345D63AE061",
+          type: "fluid",
+          fluid: "kubejs:end_atmosphere",
+          amount: 1200
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 10,
+          id: "4A69FF362929A68F"
+        }
+      ]
+    },
+    {
+      id: "44CF4B7C8EC71571",
+      title: "Запас защитного газа",
+      description: ["{gs.q.44cf4b7c8ec71571}"],
+      x: 7.2,
+      y: 7.2,
+      shape: "circle",
+      size: 1,
+      optional: true,
+      dependencies: ["49773AC995B81F81", "4CA60CD39F173263"],
+      tasks: [
+        {
+          id: "40993AF6AF99467B",
+          type: "fluid",
+          fluid: "kubejs:vacuum_shield_gas",
+          amount: 4000
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 10,
+          id: "49EBCFC4AD2F7FD7"
+        }
+      ]
+    },
+    {
+      id: "4CAC8DCB007693A4",
+      title: "Пурпурные колонны",
+      description: ["{gs.q.4cac8dcb007693a4}"],
+      x: 0,
+      y: 6.3,
+      shape: "circle",
+      size: 1,
+      optional: true,
+      dependencies: ["4AF95301B33E7AC3"],
+      tasks: [
+        {
+          id: "49481EF45C913AD3",
+          type: "item",
+          item: "minecraft:purpur_pillar",
+          count: 4
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 12,
+          id: "4B49537B843101B5"
+        }
+      ]
+    }
+  ]
+}

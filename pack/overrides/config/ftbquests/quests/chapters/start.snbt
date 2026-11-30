@@ -3622,6 +3622,99 @@
           team_reward: true
         }
       ]
+    },
+    {
+      id: "48C6FE61C6F95F7A",
+      title: "Заказ снабжения: кремень",
+      description: ["{gs.q.48c6fe61c6f95f7a}"],
+      x: -12.652,
+      y: 5.952,
+      shape: "circle",
+      size: 1,
+      optional: true,
+      dependencies: ["44E5E24E52DC8208", "4D615F0A712CEC5D"],
+      can_repeat: true,
+      repeat_cooldown: 300,
+      tasks: [
+        {
+          id: "455A0E644179D1C2",
+          type: "item",
+          item: "minecraft:flint",
+          count: 32,
+          consume_items: true
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 3,
+          id: "420CD5DFFE373F88",
+          team_reward: true
+        }
+      ]
+    },
+    {
+      id: "4ED6F9C286B2F8C2",
+      title: "Заказ снабжения: пшеница",
+      description: ["{gs.q.4ed6f9c286b2f8c2}"],
+      x: -14.505,
+      y: 5.583,
+      shape: "circle",
+      size: 1,
+      optional: true,
+      dependencies: ["44E5E24E52DC8208", "4D615F0A712CEC5D"],
+      can_repeat: true,
+      repeat_cooldown: 300,
+      tasks: [
+        {
+          id: "465DBE0C0C0FEDFA",
+          type: "item",
+          item: "minecraft:wheat",
+          count: 48,
+          consume_items: true
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 3,
+          id: "44C18B591FBCB1D1",
+          team_reward: true
+        }
+      ]
+    },
+    {
+      id: "41C87B9A6C124E68",
+      title: "Заказ снабжения: медные слитки",
+      description: ["{gs.q.41c87b9a6c124e68}"],
+      x: -10.828,
+      y: 6.856,
+      shape: "circle",
+      size: 1,
+      optional: true,
+      dependencies: ["44E5E24E52DC8208", "4D615F0A712CEC5D"],
+      can_repeat: true,
+      repeat_cooldown: 300,
+      tasks: [
+        {
+          id: "489A14EDDF3A9918",
+          type: "item",
+          item: "minecraft:copper_ingot",
+          count: 24,
+          consume_items: true
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 4,
+          id: "4B060D213E9FA13D",
+          team_reward: true
+        }
+      ]
     }
   ]
 }

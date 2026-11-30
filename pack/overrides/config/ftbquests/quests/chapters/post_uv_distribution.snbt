@@ -6,7 +6,7 @@
   icon: "gtceu:gregsingularity_distribution_network_certificate",
   title: "Распределённое производство",
   id: "4957C0A0869D733B",
-  order_index: 15,
+  order_index: 16,
   quest_links: [],
   images: [
     {
@@ -944,6 +944,220 @@
           item: "gtceu:gregsingularity_factory_token",
           count: 18,
           id: "4A61ED403A351FF0"
+        }
+      ]
+    },
+    {
+      id: "4C1FEAA31A0F24DB",
+      title: "Инженерные процессоры для площадок",
+      description: ["{gs.q.4c1feaa31a0f24db}"],
+      x: -12.441,
+      y: 9.5,
+      shape: "circle",
+      size: 1,
+      optional: true,
+      dependencies: ["4C05A8CAEE295D6D"],
+      tasks: [
+        {
+          id: "4E7511320956680A",
+          type: "item",
+          item: "ae2:engineering_processor",
+          count: 16
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 18,
+          id: "4A89FBBBA82EEDA5"
+        }
+      ]
+    },
+    {
+      id: "4C98B4506819633E",
+      title: "Кантал для тепловой трассы",
+      description: ["{gs.q.4c98b4506819633e}"],
+      x: -12.441,
+      y: 11.3,
+      shape: "circle",
+      size: 1,
+      optional: true,
+      dependencies: ["41A0B6C0D8ED81B3"],
+      tasks: [
+        {
+          id: "460094D488C5AF11",
+          type: "item",
+          item: "gtceu:kanthal_plate",
+          count: 16
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 18,
+          id: "410CE9BB8ACCEEAC"
+        }
+      ]
+    },
+    {
+      id: "479A50986633E38F",
+      title: "Тританий для лёгкой трассы",
+      description: ["{gs.q.479a50986633e38f}"],
+      x: -12.441,
+      y: 13.1,
+      shape: "circle",
+      size: 1,
+      optional: true,
+      dependencies: ["43FBC9D88B0AD9C9"],
+      tasks: [
+        {
+          id: "41289D51769EF974",
+          type: "item",
+          item: "gtceu:tritanium_plate",
+          count: 16
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 18,
+          id: "4E27A5456C19F3B7"
+        }
+      ]
+    },
+    {
+      id: "4994A2752D5A700E",
+      title: "Насосы для калибровки",
+      description: ["{gs.q.4994a2752d5a700e}"],
+      x: -12.441,
+      y: 14.9,
+      shape: "circle",
+      size: 1,
+      optional: true,
+      dependencies: ["4EACC7A74AA02254"],
+      tasks: [
+        {
+          id: "4FFFE8883944A510",
+          type: "item",
+          item: "gtceu:uv_electric_pump",
+          count: 8
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 18,
+          id: "4F2C23F857ABD162"
+        }
+      ]
+    },
+    {
+      id: "422FA49B1D4A0855",
+      title: "Сетевые коммутаторы для матрицы",
+      description: ["{gs.q.422fa49b1d4a0855}"],
+      x: -12.441,
+      y: 16.7,
+      shape: "circle",
+      size: 1,
+      optional: true,
+      dependencies: ["4D57FD697B514AE9", "465B14C2FEB0C522"],
+      tasks: [
+        {
+          id: "4F0C0FCD8EA6EBF9",
+          type: "item",
+          item: "gtceu:network_switch",
+          count: 8
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 18,
+          id: "4CD3E6EE8ADE5416"
+        }
+      ]
+    },
+    {
+      id: "40DA129D2063E280",
+      title: "Лапотронные аккумуляторы для приёмки",
+      description: ["{gs.q.40da129d2063e280}"],
+      x: -12.441,
+      y: 18.5,
+      shape: "circle",
+      size: 1,
+      optional: true,
+      dependencies: ["4CFD0DB3888CA424"],
+      tasks: [
+        {
+          id: "4CB3D75F28803B89",
+          type: "item",
+          item: "gtceu:uv_lapotronic_battery",
+          count: 4
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 18,
+          id: "44BC0569A0EC4B56"
+        }
+      ]
+    },
+    {
+      id: "43CAA631BECE64BC",
+      title: "Второй сертификат сети",
+      description: ["{gs.q.43caa631bece64bc}"],
+      x: -12.441,
+      y: 20.3,
+      shape: "circle",
+      size: 1,
+      optional: true,
+      dependencies: ["4510292E9BD7DD32"],
+      tasks: [
+        {
+          id: "468676EA36E8B87A",
+          type: "item",
+          item: "gtceu:gregsingularity_distribution_network_certificate",
+          count: 2
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 18,
+          id: "4C37F7C0F463B22D"
+        }
+      ]
+    },
+    {
+      id: "447D76314BC7CF3C",
+      title: "Три площадки в работе",
+      description: ["{gs.q.447d76314bc7cf3c}"],
+      x: -12.441,
+      y: 22.1,
+      shape: "circle",
+      size: 1,
+      optional: true,
+      dependencies: ["4510292E9BD7DD32"],
+      tasks: [
+        {
+          id: "48F588579102402D",
+          type: "checkmark"
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 18,
+          id: "43F53D39FF899E6C"
         }
       ]
     }
