@@ -8,7 +8,7 @@ layout-meta {
 }
 
 menu_background {
-    image_path = [source:local]/config/gtibd-interface/control-bay.png
+    image_path = [source:local]/config/gtibd-interface/transition-joining.jpg
     show_background = true
     slide = false
     repeat_texture = false

@@ -52,7 +52,7 @@ element {
 element {
     element_type = image
     instance_identifier = gs-pause-brand
-    source = [source:local]/config/gtibd-interface/wordmark.png
+    source = [source:local]/config/gtibd-interface/wordmark-menu.png
     repeat_texture = false
     nine_slice_texture = false
     anchor_point = mid-left
@@ -108,7 +108,9 @@ vanilla_button {
     backgroundnormal = [source:local]/config/gtibd-interface/menu-button-primary.png
     backgroundhovered = [source:local]/config/gtibd-interface/menu-button-primary-hover.apng
     background_texture_inactive = [source:local]/config/gtibd-interface/menu-button-inactive.png
-    nine_slice_custom_background = false
+    nine_slice_custom_background = true
+    nine_slice_border_x = 14
+    nine_slice_border_y = 8
     anchor_point = mid-left
     sticky_anchor = false
     x = 24
@@ -126,7 +128,9 @@ vanilla_button {
     backgroundnormal = [source:local]/config/gtibd-interface/menu-button.png
     backgroundhovered = [source:local]/config/gtibd-interface/menu-button-hover.apng
     background_texture_inactive = [source:local]/config/gtibd-interface/menu-button-inactive.png
-    nine_slice_custom_background = false
+    nine_slice_custom_background = true
+    nine_slice_border_x = 14
+    nine_slice_border_y = 8
     anchor_point = mid-left
     sticky_anchor = false
     x = 24
@@ -144,7 +148,9 @@ vanilla_button {
     backgroundnormal = [source:local]/config/gtibd-interface/menu-button.png
     backgroundhovered = [source:local]/config/gtibd-interface/menu-button-hover.apng
     background_texture_inactive = [source:local]/config/gtibd-interface/menu-button-inactive.png
-    nine_slice_custom_background = false
+    nine_slice_custom_background = true
+    nine_slice_border_x = 14
+    nine_slice_border_y = 8
     anchor_point = mid-left
     sticky_anchor = false
     x = 128
@@ -162,7 +168,9 @@ vanilla_button {
     backgroundnormal = [source:local]/config/gtibd-interface/menu-button.png
     backgroundhovered = [source:local]/config/gtibd-interface/menu-button-hover.apng
     background_texture_inactive = [source:local]/config/gtibd-interface/menu-button-inactive.png
-    nine_slice_custom_background = false
+    nine_slice_custom_background = true
+    nine_slice_border_x = 14
+    nine_slice_border_y = 8
     anchor_point = mid-left
     sticky_anchor = false
     x = 24
@@ -180,7 +188,9 @@ vanilla_button {
     backgroundnormal = [source:local]/config/gtibd-interface/menu-button.png
     backgroundhovered = [source:local]/config/gtibd-interface/menu-button-hover.apng
     background_texture_inactive = [source:local]/config/gtibd-interface/menu-button-inactive.png
-    nine_slice_custom_background = false
+    nine_slice_custom_background = true
+    nine_slice_border_x = 14
+    nine_slice_border_y = 8
     anchor_point = mid-left
     sticky_anchor = false
     x = 108
@@ -198,7 +208,9 @@ vanilla_button {
     backgroundnormal = [source:local]/config/gtibd-interface/menu-button.png
     backgroundhovered = [source:local]/config/gtibd-interface/menu-button-hover.apng
     background_texture_inactive = [source:local]/config/gtibd-interface/menu-button-inactive.png
-    nine_slice_custom_background = false
+    nine_slice_custom_background = true
+    nine_slice_border_x = 14
+    nine_slice_border_y = 8
     anchor_point = mid-left
     sticky_anchor = false
     x = 108
@@ -258,7 +270,9 @@ vanilla_button {
     backgroundnormal = [source:local]/config/gtibd-interface/menu-button.png
     backgroundhovered = [source:local]/config/gtibd-interface/menu-button-hover.apng
     background_texture_inactive = [source:local]/config/gtibd-interface/menu-button-inactive.png
-    nine_slice_custom_background = false
+    nine_slice_custom_background = true
+    nine_slice_border_x = 14
+    nine_slice_border_y = 8
     anchor_point = mid-left
     sticky_anchor = false
     x = 24
@@ -276,7 +290,9 @@ vanilla_button {
     backgroundnormal = [source:local]/config/gtibd-interface/menu-button.png
     backgroundhovered = [source:local]/config/gtibd-interface/menu-button-hover.apng
     background_texture_inactive = [source:local]/config/gtibd-interface/menu-button-inactive.png
-    nine_slice_custom_background = false
+    nine_slice_custom_background = true
+    nine_slice_border_x = 14
+    nine_slice_border_y = 8
     anchor_point = mid-left
     sticky_anchor = false
     x = 24
@@ -298,7 +314,9 @@ element {
     backgroundnormal = [source:local]/config/gtibd-interface/menu-button.png
     backgroundhovered = [source:local]/config/gtibd-interface/menu-button-hover.apng
     background_texture_inactive = [source:local]/config/gtibd-interface/menu-button-inactive.png
-    nine_slice_custom_background = false
+    nine_slice_custom_background = true
+    nine_slice_border_x = 14
+    nine_slice_border_y = 8
     anchor_point = mid-left
     sticky_anchor = false
     x = 128
@@ -315,7 +333,9 @@ vanilla_button {
     backgroundnormal = [source:local]/config/gtibd-interface/menu-button.png
     backgroundhovered = [source:local]/config/gtibd-interface/menu-button-hover.apng
     background_texture_inactive = [source:local]/config/gtibd-interface/menu-button-inactive.png
-    nine_slice_custom_background = false
+    nine_slice_custom_background = true
+    nine_slice_border_x = 14
+    nine_slice_border_y = 8
     anchor_point = mid-left
     sticky_anchor = false
     x = 24
