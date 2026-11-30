@@ -1,825 +1,1865 @@
 {
-  default_hide_dependency_lines: true
-  default_quest_shape: ""
-  filename: "drawers"
-  group: "468EF37A10F16FBE"
-  icon: "storagedrawers:controller"
-  title: "Складские ящики"
-  id: "4A6C700642AA8D7B"
-  order_index: 15
-  quest_links: []
-  images: [{
-    image: "kubejs:textures/quests/web/drawers.png"
-    x: 0.0d
-    y: 0.0d
-    width: 32.667d
-    height: 22.944d
-    order: -1
-  }]
+  default_hide_dependency_lines: true,
+  default_quest_shape: "",
+  filename: "drawers",
+  group: "468EF37A10F16FBE",
+  icon: "storagedrawers:controller",
+  title: "Складские ящики",
+  id: "4A6C700642AA8D7B",
+  order_index: 15,
+  quest_links: [],
+  images: [
+    {
+      image: "kubejs:textures/quests/web/drawers.png",
+      x: 0,
+      y: 0,
+      width: 32.667,
+      height: 22.944,
+      order: -1
+    }
+  ],
   quests: [
     {
-      id: "45522306E2761FAD"
-      title: "Заготовка направляющих"
-      description: ["Собери четыре кованые пластины на втулке с заклёпками. Абразивом подгони поверхности."]
-      x: -12.490d
-      y: 1.661d
-      shape: "circle"
-      size: 1.090d
-      dependencies: ["4F86238C829276F1","4650DF862BB30C74","4E25A659A8E18BF9"]
-      tasks: [{
-        id: "4079F954277E384E"
-        type: "item"
-        item: "storagedrawers:gregsingularity_drawer_runner_blank"
-      }]
-      rewards: [{
-        id: "4B47557135A95793"
-        type: "item"
-        item: "gtceu:gregsingularity_wooden_peg"
-        count: 3
-      }]
-    }
+      id: "45522306E2761FAD",
+      title: "Заготовка направляющих",
+      description: ["{gs.q.630d1b6a817622}"],
+      x: -12.49,
+      y: 1.661,
+      shape: "circle",
+      size: 1.09,
+      dependencies: ["4F86238C829276F1", "4650DF862BB30C74", "4E25A659A8E18BF9"],
+      tasks: [
+        {
+          id: "4079F954277E384E",
+          type: "item",
+          item: "storagedrawers:gregsingularity_drawer_runner_blank"
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 5,
+          id: "4B47557135A95793"
+        }
+      ]
+    },
     {
-      id: "42479D8BE5CE4B21"
-      title: "Прокат направляющих"
-      description: ["Для операции «Прокат направляющих» подготовь рабочее место в паровом или электрическом молоте. В состав загрузки входят «Заготовка направляющих ящика»."]
-      x: -9.110d
-      y: 0.668d
-      shape: "circle"
-      size: 1.090d
-      dependencies: ["45522306E2761FAD","469A55FCA93CAF3C"]
-      tasks: [{
-        id: "40E977DF1E58DFE7"
-        type: "item"
-        item: "storagedrawers:gregsingularity_drawer_slide"
-        count: 4L
-      }]
-      rewards: [{
-        id: "4A20962E537F3277"
-        type: "item"
-        item: "gtceu:gregsingularity_wooden_peg"
-        count: 3
-      }]
-    }
+      id: "42479D8BE5CE4B21",
+      title: "Прокат направляющих",
+      description: ["{gs.q.4301bc92d27549}"],
+      x: -9.11,
+      y: 0.668,
+      shape: "circle",
+      size: 1.09,
+      dependencies: ["45522306E2761FAD", "469A55FCA93CAF3C"],
+      tasks: [
+        {
+          id: "40E977DF1E58DFE7",
+          type: "item",
+          item: "storagedrawers:gregsingularity_drawer_slide",
+          count: 4
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 5,
+          id: "4A20962E537F3277"
+        }
+      ]
+    },
     {
-      id: "4028C8F729C27CAF"
-      title: "Выдвижная кассета"
-      description: ["Соедини направляющую с досками, нагелями, кованой петлёй и шнуром."]
-      x: -7.090d
-      y: -1.976d
-      shape: "circle"
-      size: 1.090d
-      dependencies: ["42479D8BE5CE4B21","493BCB782DD7F53E"]
-      tasks: [{
-        id: "4607E9CE90200D87"
-        type: "item"
-        item: "storagedrawers:gregsingularity_drawer_cartridge"
-        count: 2L
-      }]
-      rewards: [{
-        id: "40B4F5D2EAF17A81"
-        type: "item"
-        item: "gtceu:gregsingularity_wooden_peg"
-        count: 3
-      }]
-    }
+      id: "4028C8F729C27CAF",
+      title: "Выдвижная кассета",
+      description: ["{gs.q.bbc99038128212}"],
+      x: -7.09,
+      y: -1.976,
+      shape: "circle",
+      size: 1.09,
+      dependencies: ["42479D8BE5CE4B21", "493BCB782DD7F53E"],
+      tasks: [
+        {
+          id: "4607E9CE90200D87",
+          type: "item",
+          item: "storagedrawers:gregsingularity_drawer_cartridge",
+          count: 2
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 5,
+          id: "40B4F5D2EAF17A81"
+        }
+      ]
+    },
     {
-      id: "49C678786C5356E0"
-      title: "Первый складской ящик"
-      description: ["Вставь кассету в дубовую обшивку и добавь направляющую с петлёй. Такой ящик хранит один вид предметов."]
-      x: -4.050d
-      y: 0.000d
-      shape: "circle"
-      size: 1.550d
-      dependencies: ["4028C8F729C27CAF"]
-      tasks: [{
-        id: "4B3472610E574D46"
-        type: "item"
-        item: "storagedrawers:oak_full_drawers_1"
-      }]
-      rewards: [{
-        id: "441B1A6AF00C0BB5"
-        type: "item"
-        item: "gtceu:gregsingularity_wooden_joint"
-        count: 3
-      }]
-    }
+      id: "49C678786C5356E0",
+      title: "Первый складской ящик",
+      description: ["{gs.q.dbd09b4738314a}"],
+      x: -4.05,
+      y: 0,
+      shape: "circle",
+      size: 1.55,
+      tasks: [
+        {
+          id: "4B3472610E574D46",
+          type: "item",
+          item: "storagedrawers:oak_full_drawers_1"
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 5,
+          id: "441B1A6AF00C0BB5"
+        }
+      ]
+    },
     {
-      id: "41D33BE5BA738EC7"
-      title: "Ящик на два отделения"
-      description: ["Собери дубовый ящик с двумя отделениями. Оба отделения делят вместимость одного корпуса."]
-      x: -1.690d
-      y: -0.853d
-      shape: "circle"
-      size: 1.090d
-      dependencies: ["49C678786C5356E0","42479D8BE5CE4B21"]
-      tasks: [{
-        id: "42A791089C816046"
-        type: "item"
-        item: "storagedrawers:oak_full_drawers_2"
-      }]
-      rewards: [{
-        id: "4299B01C9D9C289D"
-        type: "item"
-        item: "gtceu:gregsingularity_wooden_peg"
-        count: 3
-      }]
-    }
+      id: "41D33BE5BA738EC7",
+      title: "Ящик на два отделения",
+      description: ["{gs.q.8edd715c1e401b}"],
+      x: -1.69,
+      y: -0.853,
+      shape: "circle",
+      size: 1.09,
+      dependencies: ["49C678786C5356E0", "42479D8BE5CE4B21"],
+      tasks: [
+        {
+          id: "42A791089C816046",
+          type: "item",
+          item: "storagedrawers:oak_full_drawers_2"
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 5,
+          id: "4299B01C9D9C289D"
+        }
+      ]
+    },
     {
-      id: "4B49EFED8B424667"
-      title: "Ящик на четыре отделения"
-      description: ["На корпус с четырьмя отделениями возьми две кассеты, две направляющие и две петли."]
-      x: 1.010d
-      y: -1.017d
-      shape: "circle"
-      size: 1.090d
-      dependencies: ["41D33BE5BA738EC7"]
-      tasks: [{
-        id: "4FB0A1A65F0B71A7"
-        type: "item"
-        item: "storagedrawers:oak_full_drawers_4"
-      }]
-      rewards: [{
-        id: "4C58612BB698EEC3"
-        type: "item"
-        item: "gtceu:gregsingularity_wooden_peg"
-        count: 3
-      }]
-    }
+      id: "4B49EFED8B424667",
+      title: "Ящик на четыре отделения",
+      description: ["{gs.q.e67bde6e8c4187}"],
+      x: 1.01,
+      y: -1.017,
+      shape: "circle",
+      size: 1.09,
+      dependencies: ["41D33BE5BA738EC7"],
+      tasks: [
+        {
+          id: "4FB0A1A65F0B71A7",
+          type: "item",
+          item: "storagedrawers:oak_full_drawers_4"
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 5,
+          id: "4C58612BB698EEC3"
+        }
+      ]
+    },
     {
-      id: "41C99C41C644A44E"
-      title: "Ящик половинной глубины"
-      description: ["Замени доски корпуса плитами. Ящик половинной глубины помещается в узком проходе."]
-      x: -1.010d
-      y: 0.613d
-      shape: "circle"
-      size: 1.090d
-      dependencies: ["49C678786C5356E0"]
-      tasks: [{
-        id: "4288B99737062007"
-        type: "item"
-        item: "storagedrawers:oak_half_drawers_1"
-      }]
-      rewards: [{
-        id: "47955B496B3A7279"
-        type: "item"
-        item: "gtceu:gregsingularity_iron_rivet"
-        count: 3
-      }]
-    }
+      id: "41C99C41C644A44E",
+      title: "Ящик половинной глубины",
+      description: ["{gs.q.a1b2d79872fd24}"],
+      x: -1.01,
+      y: 0.613,
+      shape: "circle",
+      size: 1.09,
+      dependencies: ["49C678786C5356E0"],
+      tasks: [
+        {
+          id: "4288B99737062007",
+          type: "item",
+          item: "storagedrawers:oak_half_drawers_1"
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 5,
+          id: "47955B496B3A7279"
+        }
+      ]
+    },
     {
-      id: "4F20785AFDF305D4"
-      title: "Обвязка складских ящиков"
-      description: ["Обвязка соединяет ящики без свободного гнезда хранения. За крафт выходят две секции."]
-      x: -1.690d
-      y: -2.448d
-      shape: "circle"
-      size: 1.090d
-      dependencies: ["49C678786C5356E0","4650DF862BB30C74"]
-      tasks: [{
-        id: "4737D2D765CEFBBC"
-        type: "item"
-        item: "storagedrawers:oak_trim"
-        count: 8L
-      }]
-      rewards: [{
-        id: "4802379D37E72892"
-        type: "item"
-        item: "gtceu:gregsingularity_iron_rivet"
-        count: 3
-      }]
-    }
+      id: "4F20785AFDF305D4",
+      title: "Обвязка складских ящиков",
+      description: ["{gs.q.76dfa6e9a5af9b}"],
+      x: -1.69,
+      y: -2.448,
+      shape: "circle",
+      size: 1.09,
+      dependencies: ["49C678786C5356E0", "4650DF862BB30C74"],
+      tasks: [
+        {
+          id: "4737D2D765CEFBBC",
+          type: "item",
+          item: "storagedrawers:oak_trim",
+          count: 8
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 5,
+          id: "4802379D37E72892"
+        }
+      ]
+    },
     {
-      id: "477629F7E1A0CC1E"
-      title: "Ключ фиксации ячейки"
-      description: ["Нажми ключом по заполненному ящику, чтобы закрепить тип предмета после опустошения."]
-      x: -1.690d
-      y: -5.139d
-      shape: "circle"
-      size: 1.090d
-      dependencies: ["49C678786C5356E0","42479D8BE5CE4B21"]
-      tasks: [{
-        id: "44FBEFF6125D3135"
-        type: "item"
-        item: "storagedrawers:drawer_key"
-      }]
-      rewards: [{
-        id: "40AF231652BF3A69"
-        type: "item"
-        item: "gtceu:gregsingularity_wooden_joint"
-        count: 3
-      }]
-    }
+      id: "477629F7E1A0CC1E",
+      title: "Ключ фиксации ячейки",
+      description: ["{gs.q.d0bd5f1d045ea2}"],
+      x: -1.69,
+      y: -5.139,
+      shape: "circle",
+      size: 1.09,
+      dependencies: ["49C678786C5356E0", "42479D8BE5CE4B21"],
+      tasks: [
+        {
+          id: "44FBEFF6125D3135",
+          type: "item",
+          item: "storagedrawers:drawer_key"
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 5,
+          id: "40AF231652BF3A69"
+        }
+      ]
+    },
     {
-      id: "4EB4691ED306C606"
-      title: "Рамка складского улучшения"
-      description: ["На рамку улучшения уходят четыре направляющие, кассета и крепёж."]
-      x: -4.390d
-      y: -2.956d
-      shape: "circle"
-      size: 1.090d
-      dependencies: ["4028C8F729C27CAF","42479D8BE5CE4B21"]
-      tasks: [{
-        id: "4ED1CFC021430FCF"
-        type: "item"
-        item: "storagedrawers:upgrade_template"
-        count: 2L
-      }]
-      rewards: [{
-        id: "42F3643DCF4A2368"
-        type: "item"
-        item: "gtceu:gregsingularity_wooden_peg"
-        count: 3
-      }]
-    }
+      id: "4EB4691ED306C606",
+      title: "Рамка складского улучшения",
+      description: ["{gs.q.5e5bbf1caa1d93}"],
+      x: -4.39,
+      y: -2.956,
+      shape: "circle",
+      size: 1.09,
+      dependencies: ["4028C8F729C27CAF", "42479D8BE5CE4B21"],
+      tasks: [
+        {
+          id: "4ED1CFC021430FCF",
+          type: "item",
+          item: "storagedrawers:upgrade_template",
+          count: 2
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 5,
+          id: "42F3643DCF4A2368"
+        }
+      ]
+    },
     {
-      id: "4D9079F4675A2086"
-      title: "Стол облицовки"
-      description: ["Для корпуса стола нужны ящик, две пилы в разобранном виде и направляющие. Используй штатный интерфейс стола, чтобы облицевать готовый ящик."]
-      x: -1.690d
-      y: 5.231d
-      shape: "circle"
-      size: 1.090d
-      dependencies: ["49C678786C5356E0","4CA6ADB18CCFF965","42479D8BE5CE4B21"]
-      tasks: [{
-        id: "428960AFD77FDA67"
-        type: "item"
-        item: "storagedrawers:framing_table"
-      }]
-      rewards: [{
-        id: "424E668870AC7721"
-        type: "item"
-        item: "gtceu:gregsingularity_wooden_peg"
-        count: 3
-      }]
-    }
+      id: "4D9079F4675A2086",
+      title: "Стол облицовки",
+      description: ["{gs.q.485d3173d21c1f}"],
+      x: -1.69,
+      y: 5.231,
+      shape: "circle",
+      size: 1.09,
+      dependencies: ["49C678786C5356E0", "4CA6ADB18CCFF965", "42479D8BE5CE4B21"],
+      tasks: [
+        {
+          id: "428960AFD77FDA67",
+          type: "item",
+          item: "storagedrawers:framing_table"
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 5,
+          id: "424E668870AC7721"
+        }
+      ]
+    },
     {
-      id: "4C0FE1EC7972E1E1"
-      title: "Медное расширение склада"
-      description: ["Сборщик LV потребляет медные листы, кассеты, схему и стальную раму."]
-      x: -1.010d
-      y: 6.504d
-      shape: "circle"
-      size: 1.090d
-      dependencies: ["4EB4691ED306C606","4FCC63C022147426"]
-      tasks: [{
-        id: "4B4F3C8CEF0176B9"
-        type: "item"
-        item: "storagedrawers:copper_storage_upgrade"
-      }]
-      rewards: [{
-        id: "48F899A2859EB179"
-        type: "item"
-        item: "gtceu:bronze_plate"
-        count: 3
-      }]
-    }
+      id: "4C0FE1EC7972E1E1",
+      title: "Медное расширение склада",
+      description: ["{gs.q.5abfc93d1058a5}"],
+      x: -1.01,
+      y: 6.504,
+      shape: "circle",
+      size: 1.09,
+      dependencies: ["4EB4691ED306C606", "4FCC63C022147426"],
+      tasks: [
+        {
+          id: "4B4F3C8CEF0176B9",
+          type: "item",
+          item: "storagedrawers:copper_storage_upgrade"
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 5,
+          id: "48F899A2859EB179"
+        }
+      ]
+    },
     {
-      id: "488159E2A40B2067"
-      title: "Железное расширение склада"
-      description: ["Железное улучшение строится из медного. На второй ящик изготовь полный комплект заново."]
-      x: 1.690d
-      y: -2.370d
-      shape: "circle"
-      size: 1.090d
-      dependencies: ["4C0FE1EC7972E1E1","4975F2C8A1CEDA75"]
-      tasks: [{
-        id: "4C55B165957A236C"
-        type: "item"
-        item: "storagedrawers:iron_storage_upgrade"
-      }]
-      rewards: [{
-        id: "4D3D5D9339D7047F"
-        type: "item"
-        item: "gtceu:copper_plate"
-        count: 3
-      }]
-    }
+      id: "488159E2A40B2067",
+      title: "Железное расширение склада",
+      description: ["{gs.q.598fd533fc46f7}"],
+      x: 1.69,
+      y: -2.37,
+      shape: "circle",
+      size: 1.09,
+      dependencies: ["4C0FE1EC7972E1E1", "4975F2C8A1CEDA75"],
+      tasks: [
+        {
+          id: "4C55B165957A236C",
+          type: "item",
+          item: "storagedrawers:iron_storage_upgrade"
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 5,
+          id: "4D3D5D9339D7047F"
+        }
+      ]
+    },
     {
-      id: "42CB5D8692660807"
-      title: "Индикация заполнения"
-      description: ["Через сигнальное улучшение подключи схему LV и стеклянную колбу."]
-      x: -1.690d
-      y: -8.322d
-      shape: "circle"
-      size: 1.090d
-      dependencies: ["4EB4691ED306C606","48EE48FA97FC7401"]
-      tasks: [{
-        id: "48D69B08B5DF0480"
-        type: "item"
-        item: "storagedrawers:fill_level_upgrade"
-      }]
-      rewards: [{
-        id: "4ECD6D0DCE64BDCB"
-        type: "item"
-        item: "gtceu:bronze_plate"
-        count: 3
-      }]
-    }
+      id: "42CB5D8692660807",
+      title: "Индикация заполнения",
+      description: ["{gs.q.3579f5ad9eef54}"],
+      x: -1.69,
+      y: -8.322,
+      shape: "circle",
+      size: 1.09,
+      dependencies: ["4EB4691ED306C606", "48EE48FA97FC7401"],
+      tasks: [
+        {
+          id: "48D69B08B5DF0480",
+          type: "item",
+          item: "storagedrawers:fill_level_upgrade"
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 5,
+          id: "4ECD6D0DCE64BDCB"
+        }
+      ]
+    },
     {
-      id: "42E63A896FEC3177"
-      title: "Адресация складских ячеек"
-      description: ["Сборщик MV соединяет две схемы, кассеты, контакты и раму. Подай 180 мБ смазки."]
-      x: -3.710d
-      y: -1.611d
-      shape: "circle"
-      size: 1.090d
-      dependencies: ["4028C8F729C27CAF","4303A0AC3F43FE45","4799482036E52418"]
-      tasks: [{
-        id: "4B2328BC2279D290"
-        type: "item"
-        item: "storagedrawers:gregsingularity_drawer_selector"
-        count: 2L
-      }]
-      rewards: [{
-        id: "4E4C36C389A1B77E"
-        type: "item"
-        item: "gtceu:gregsingularity_wooden_joint"
-        count: 3
-      }]
-    }
+      id: "42E63A896FEC3177",
+      title: "Адресация складских ячеек",
+      description: ["{gs.q.024d810f192d66}"],
+      x: -3.71,
+      y: -1.611,
+      shape: "circle",
+      size: 1.09,
+      dependencies: ["4028C8F729C27CAF", "4303A0AC3F43FE45", "4799482036E52418"],
+      tasks: [
+        {
+          id: "4B2328BC2279D290",
+          type: "item",
+          item: "storagedrawers:gregsingularity_drawer_selector",
+          count: 2
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 5,
+          id: "4E4C36C389A1B77E"
+        }
+      ]
+    },
     {
-      id: "44EB05CF179B4517"
-      title: "Контроллер общего склада"
-      description: ["Из двух ящиков и селектора собери контроллер. Подключи к нему ряд ящиков и обвязку."]
-      x: -1.350d
-      y: 2.482d
-      shape: "circle"
-      size: 1.900d
-      dependencies: ["42E63A896FEC3177","49C678786C5356E0","41AF8F5C14E516BE"]
-      tasks: [{
-        id: "462FDE390B4701DD"
-        type: "item"
-        item: "storagedrawers:controller"
-      }]
-      rewards: [{
-        id: "4741F5B023B75E7D"
-        type: "item"
-        item: "gtceu:iron_plate"
-        count: 3
-      }]
-    }
+      id: "44EB05CF179B4517",
+      title: "Контроллер общего склада",
+      description: ["{gs.q.89beb476f637a7}"],
+      x: -1.35,
+      y: 2.482,
+      shape: "circle",
+      size: 1.9,
+      dependencies: ["49C678786C5356E0", "4028C8F729C27CAF"],
+      tasks: [
+        {
+          id: "462FDE390B4701DD",
+          type: "item",
+          item: "storagedrawers:controller"
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 5,
+          id: "4741F5B023B75E7D"
+        }
+      ]
+    },
     {
-      id: "4D1607A933949760"
-      title: "Второй вход в склад"
-      description: ["На выносной порт уходит ещё один селектор, ящик, ключ подключения и конвейер."]
-      x: 1.350d
-      y: 0.598d
-      shape: "circle"
-      size: 1.550d
-      dependencies: ["44EB05CF179B4517","477629F7E1A0CC1E"]
-      tasks: [{
-        id: "4A066B0FF3EAC31F"
-        type: "item"
-        item: "storagedrawers:controller_slave"
-      }]
-      rewards: [{
-        id: "45900E051ED068A6"
-        type: "item"
-        item: "gtceu:iron_plate"
-        count: 3
-      }]
-    }
+      id: "4D1607A933949760",
+      title: "Второй вход в склад",
+      description: ["{gs.q.2266ed12d4290f}"],
+      x: 1.35,
+      y: 0.598,
+      shape: "circle",
+      size: 1.55,
+      dependencies: ["44EB05CF179B4517", "477629F7E1A0CC1E"],
+      tasks: [
+        {
+          id: "4A066B0FF3EAC31F",
+          type: "item",
+          item: "storagedrawers:controller_slave"
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 5,
+          id: "45900E051ED068A6"
+        }
+      ]
+    },
     {
-      id: "45138745B07C2678"
-      title: "Ящик на две степени упаковки"
-      description: ["Установи два поршня MV и селектор. Ящик хранит предмет в двух совместимых формах и выдаёт его в любой из них. Пары смотри в JEI."]
-      x: 1.034d
-      y: -5.322d
-      shape: "circle"
-      size: 1.090d
-      dependencies: ["42E63A896FEC3177","41D33BE5BA738EC7","42F96AB63F8EABA4"]
-      tasks: [{
-        id: "4472071790F27444"
-        type: "item"
-        item: "storagedrawers:compacting_drawers_2"
-      }]
-      rewards: [{
-        id: "47DFA94E2081B90F"
-        type: "item"
-        item: "gtceu:gregsingularity_wooden_peg"
-        count: 3
-      }]
-    }
+      id: "45138745B07C2678",
+      title: "Ящик на две степени упаковки",
+      description: ["{gs.q.2f2b8661175456}"],
+      x: 1.034,
+      y: -5.322,
+      shape: "circle",
+      size: 1.09,
+      dependencies: ["42E63A896FEC3177", "41D33BE5BA738EC7", "42F96AB63F8EABA4"],
+      tasks: [
+        {
+          id: "4472071790F27444",
+          type: "item",
+          item: "storagedrawers:compacting_drawers_2"
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 5,
+          id: "47DFA94E2081B90F"
+        }
+      ]
+    },
     {
-      id: "423A56AC556E9A11"
-      title: "Ящик на три степени упаковки"
-      description: ["Добавь к двухступенчатому ящику два селектора, два поршня и две рамы. Совместимые формы предметов смотри в JEI."]
-      x: 4.390d
-      y: -5.532d
-      shape: "circle"
-      size: 1.090d
-      dependencies: ["45138745B07C2678"]
-      tasks: [{
-        id: "4EE057707EA6B4AD"
-        type: "item"
-        item: "storagedrawers:compacting_drawers_3"
-      }]
-      rewards: [{
-        id: "440F7E9BCD3379DD"
-        type: "item"
-        item: "gtceu:gregsingularity_wooden_joint"
-        count: 3
-      }]
-    }
+      id: "423A56AC556E9A11",
+      title: "Ящик на три степени упаковки",
+      description: ["{gs.q.1493133bf603ad}"],
+      x: 4.39,
+      y: -5.532,
+      shape: "circle",
+      size: 1.09,
+      dependencies: ["45138745B07C2678"],
+      tasks: [
+        {
+          id: "4EE057707EA6B4AD",
+          type: "item",
+          item: "storagedrawers:compacting_drawers_3"
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 5,
+          id: "440F7E9BCD3379DD"
+        }
+      ]
+    },
     {
-      id: "4DC8B69999DD7A8B"
-      title: "Выдача в линию"
-      description: ["В сборщике установи два поршня LV на кассету с воронкой и магнитным якорем."]
-      x: -1.010d
-      y: -3.847d
-      shape: "circle"
-      size: 1.090d
-      dependencies: ["4EB4691ED306C606","4FCC63C022147426"]
-      tasks: [{
-        id: "4205976AC9B0F223"
-        type: "item"
-        item: "storagedrawers:push_upgrade"
-      }]
-      rewards: [{
-        id: "4A49345A2011DC7D"
-        type: "item"
-        item: "gtceu:gregsingularity_wooden_peg"
-        count: 3
-      }]
-    }
+      id: "4DC8B69999DD7A8B",
+      title: "Выдача в линию",
+      description: ["{gs.q.4d8628801863f8}"],
+      x: -1.01,
+      y: -3.847,
+      shape: "circle",
+      size: 1.09,
+      dependencies: ["4EB4691ED306C606", "4FCC63C022147426"],
+      tasks: [
+        {
+          id: "4205976AC9B0F223",
+          type: "item",
+          item: "storagedrawers:push_upgrade"
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 5,
+          id: "4A49345A2011DC7D"
+        }
+      ]
+    },
     {
-      id: "4B32950345549C2E"
-      title: "Автоматическая подача"
-      description: ["Сначала собери улучшение подачи LV. Затем добавь два конвейера MV, селектор и раму."]
-      x: -1.010d
-      y: 4.101d
-      shape: "circle"
-      size: 1.090d
-      dependencies: ["42E63A896FEC3177","41AF8F5C14E516BE"]
-      tasks: [{
-        id: "4315829DDAC8F510"
-        type: "item"
-        item: "storagedrawers:pull_upgrade_2"
-      }]
-      rewards: [{
-        id: "4DB0CAB22102A289"
-        type: "item"
-        item: "gtceu:iron_plate"
-        count: 3
-      }]
-    }
+      id: "4B32950345549C2E",
+      title: "Автоматическая подача",
+      description: ["{gs.q.8e1f6bb4d3d922}"],
+      x: -1.01,
+      y: 4.101,
+      shape: "circle",
+      size: 1.09,
+      dependencies: ["42E63A896FEC3177", "41AF8F5C14E516BE"],
+      tasks: [
+        {
+          id: "4315829DDAC8F510",
+          type: "item",
+          item: "storagedrawers:pull_upgrade_2"
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 5,
+          id: "4DB0CAB22102A289"
+        }
+      ]
+    },
     {
-      id: "490F54AD79EF4777"
-      title: "Золотое расширение склада"
-      description: ["Добавь четыре золотых листа, две кассеты, схему MV и раму к железному улучшению."]
-      x: 3.851d
-      y: -8.223d
-      shape: "circle"
-      size: 1.090d
-      dependencies: ["488159E2A40B2067","481EFC0EEFC2DEF6"]
-      tasks: [{
-        id: "493A262901EADD30"
-        type: "item"
-        item: "storagedrawers:gold_storage_upgrade"
-      }]
-      rewards: [{
-        id: "446BC8B43E751EEC"
-        type: "item"
-        item: "gtceu:copper_plate"
-        count: 3
-      }]
-    }
+      id: "490F54AD79EF4777",
+      title: "Золотое расширение склада",
+      description: ["{gs.q.38dc9592dbc5b7}"],
+      x: 3.851,
+      y: -8.223,
+      shape: "circle",
+      size: 1.09,
+      dependencies: ["488159E2A40B2067", "481EFC0EEFC2DEF6"],
+      tasks: [
+        {
+          id: "493A262901EADD30",
+          type: "item",
+          item: "storagedrawers:gold_storage_upgrade"
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 5,
+          id: "446BC8B43E751EEC"
+        }
+      ]
+    },
     {
-      id: "4A6C7B630EEFCE0B"
-      title: "Изумрудное расширение склада"
-      description: ["На золотой каркас уйдут четыре изумруда и новая пара кассет."]
-      x: 7.090d
-      y: -5.893d
-      shape: "circle"
-      size: 1.090d
-      dependencies: ["490F54AD79EF4777"]
-      tasks: [{
-        id: "473553169E066ADC"
-        type: "item"
-        item: "storagedrawers:emerald_storage_upgrade"
-      }]
-      rewards: [{
-        id: "40D950210710993E"
-        type: "item"
-        item: "gtceu:gregsingularity_wooden_peg"
-        count: 3
-      }]
-    }
+      id: "4A6C7B630EEFCE0B",
+      title: "Изумрудное расширение склада",
+      description: ["{gs.q.d0d2d48ae1674b}"],
+      x: 7.09,
+      y: -5.893,
+      shape: "circle",
+      size: 1.09,
+      dependencies: ["490F54AD79EF4777"],
+      tasks: [
+        {
+          id: "473553169E066ADC",
+          type: "item",
+          item: "storagedrawers:emerald_storage_upgrade"
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 5,
+          id: "40D950210710993E"
+        }
+      ]
+    },
     {
-      id: "4A580917A6414C57"
-      title: "Алмазное расширение склада HV"
-      description: ["Добавь четыре алмаза и схему HV. Сборщик работает при 480 EU/t."]
-      x: 9.450d
-      y: -2.338d
-      shape: "circle"
-      size: 1.550d
-      dependencies: ["4A6C7B630EEFCE0B","42E99CE4711A8261"]
-      tasks: [{
-        id: "42AF730F2AF15448"
-        type: "item"
-        item: "storagedrawers:diamond_storage_upgrade"
-      }]
-      rewards: [{
-        id: "4B757E4F27109780"
-        type: "item"
-        item: "gtceu:gregsingularity_wooden_peg"
-        count: 3
-      }]
-    }
+      id: "4A580917A6414C57",
+      title: "Алмазное расширение склада HV",
+      description: ["{gs.q.f5a1895b392d7e}"],
+      x: 9.45,
+      y: -2.338,
+      shape: "circle",
+      size: 1.55,
+      dependencies: ["4A6C7B630EEFCE0B", "42E99CE4711A8261"],
+      tasks: [
+        {
+          id: "42AF730F2AF15448",
+          type: "item",
+          item: "storagedrawers:diamond_storage_upgrade"
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 5,
+          id: "4B757E4F27109780"
+        }
+      ]
+    },
     {
-      id: "489B155B69E5FEC2"
-      title: "Контроль переполнения HV"
-      description: ["Поршень, дугогаситель и обсидиан превращают стандартную рамку в сброс переполнения. Проверь настройки перед подачей дорогих деталей."]
-      x: -1.690d
-      y: 7.969d
-      shape: "circle"
-      size: 0.910d
-      dependencies: ["4EB4691ED306C606","42DCC7F618DACF0C"]
-      optional: true
-      tasks: [{
-        id: "407985F52A92DC39"
-        type: "item"
-        item: "storagedrawers:void_upgrade"
-      }]
-      rewards: [{
-        id: "4425BD05D8CAAB56"
-        type: "item"
-        item: "gtceu:copper_plate"
-        count: 2
-      }]
-    }
+      id: "489B155B69E5FEC2",
+      title: "Контроль переполнения HV",
+      description: ["{gs.q.76cf4e154c5d60}"],
+      x: -1.69,
+      y: 7.969,
+      shape: "circle",
+      size: 0.91,
+      optional: true,
+      dependencies: ["4EB4691ED306C606", "42DCC7F618DACF0C"],
+      tasks: [
+        {
+          id: "407985F52A92DC39",
+          type: "item",
+          item: "storagedrawers:void_upgrade"
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 5,
+          id: "4425BD05D8CAAB56"
+        }
+      ]
+    },
     {
-      id: "4CD686DD4CF5ED86"
-      title: "Выносная связь HV"
-      description: ["Из порта, эмиттера и схемы собери привязку склада. Используй для удалённых стеллажей."]
-      x: 4.390d
-      y: 0.370d
-      shape: "circle"
-      size: 0.910d
-      dependencies: ["4D1607A933949760","42E99CE4711A8261"]
-      optional: true
-      tasks: [{
-        id: "4717FC201C37CF4B"
-        type: "item"
-        item: "storagedrawers:remote_upgrade"
-      }]
-      rewards: [{
-        id: "4F314D67FCA201BD"
-        type: "item"
-        item: "gtceu:gregsingularity_iron_rivet"
-        count: 2
-      }]
-    }
+      id: "4CD686DD4CF5ED86",
+      title: "Выносная связь HV",
+      description: ["{gs.q.cb4135733b4006}"],
+      x: 4.39,
+      y: 0.37,
+      shape: "circle",
+      size: 0.91,
+      optional: true,
+      dependencies: ["4D1607A933949760", "42E99CE4711A8261"],
+      tasks: [
+        {
+          id: "4717FC201C37CF4B",
+          type: "item",
+          item: "storagedrawers:remote_upgrade"
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 5,
+          id: "4F314D67FCA201BD"
+        }
+      ]
+    },
     {
-      id: "4E5A2C34CA2BF29C"
-      title: "Незеритовое расширение склада EV"
-      description: ["Закончи обсидиановое усиление. В сборщике EV добавь незерит, титановые листы и протокол EV."]
-      x: 12.490d
-      y: -4.037d
-      shape: "circle"
-      size: 0.910d
-      dependencies: ["4A580917A6414C57","463599FF8883FD0D"]
-      optional: true
-      tasks: [{
-        id: "4DFEEA3D5AAB9491"
-        type: "item"
-        item: "storagedrawers:netherite_storage_upgrade"
-      }]
-      rewards: [{
-        id: "40D09DF3F7B2479E"
-        type: "item"
-        item: "gtceu:gregsingularity_iron_rivet"
-        count: 2
-      }]
-    }
+      id: "4E5A2C34CA2BF29C",
+      title: "Незеритовое расширение склада EV",
+      description: ["{gs.q.1ae9cd10640c3e}"],
+      x: 12.49,
+      y: -4.037,
+      shape: "circle",
+      size: 0.91,
+      optional: true,
+      dependencies: ["4A580917A6414C57", "463599FF8883FD0D"],
+      tasks: [
+        {
+          id: "4DFEEA3D5AAB9491",
+          type: "item",
+          item: "storagedrawers:netherite_storage_upgrade"
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 5,
+          id: "40D09DF3F7B2479E"
+        }
+      ]
+    },
     {
-      id: "483ECEF108156F5C"
-      title: "Направляющие под два складских стеллажа"
-      description: ["Прокатай шестнадцать направляющих на прессе. Часть уйдёт на кассеты, остаток оставь на расширение склада."]
-      x: 1.010d
-      y: 5.585d
-      shape: "circle"
-      size: 0.910d
-      dependencies: ["42479D8BE5CE4B21","44EB05CF179B4517"]
-      optional: true
-      tasks: [{
-        id: "4922204AD6D379FF"
-        type: "item"
-        item: "storagedrawers:gregsingularity_drawer_slide"
-        count: 16L
-      }]
-      rewards: [{
-        id: "4B44AB2F6D8B6B79"
-        type: "item"
-        item: "gtceu:iron_plate"
-        count: 2
-      }]
-    }
+      id: "483ECEF108156F5C",
+      title: "Направляющие под два складских стеллажа",
+      description: ["{gs.q.0d993a28bbff8e}"],
+      x: 1.01,
+      y: 5.585,
+      shape: "circle",
+      size: 0.91,
+      optional: true,
+      dependencies: ["42479D8BE5CE4B21", "44EB05CF179B4517"],
+      tasks: [
+        {
+          id: "4922204AD6D379FF",
+          type: "item",
+          item: "storagedrawers:gregsingularity_drawer_slide",
+          count: 16
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 5,
+          id: "4B44AB2F6D8B6B79"
+        }
+      ]
+    },
     {
-      id: "491DE56798D042A0"
-      title: "Малые стеллажи крепежа"
-      description: ["Собери четыре дубовых ящика с двумя отделениями. Выдели гнёзда под нагели и шарниры."]
-      x: 1.010d
-      y: -3.723d
-      shape: "circle"
-      size: 0.910d
-      dependencies: ["41D33BE5BA738EC7","44EB05CF179B4517"]
-      optional: true
-      tasks: [{
-        id: "48CF7F925AE77D27"
-        type: "item"
-        item: "storagedrawers:oak_full_drawers_2"
-        count: 4L
-      }]
-      rewards: [{
-        id: "46269D0286314F4C"
-        type: "item"
-        item: "gtceu:copper_plate"
-        count: 2
-      }]
-    }
+      id: "491DE56798D042A0",
+      title: "Малые стеллажи крепежа",
+      description: ["{gs.q.42ad17235f31a5}"],
+      x: 1.01,
+      y: -3.723,
+      shape: "circle",
+      size: 0.91,
+      optional: true,
+      dependencies: ["41D33BE5BA738EC7", "44EB05CF179B4517"],
+      tasks: [
+        {
+          id: "48CF7F925AE77D27",
+          type: "item",
+          item: "storagedrawers:oak_full_drawers_2",
+          count: 4
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 5,
+          id: "46269D0286314F4C"
+        }
+      ]
+    },
     {
-      id: "455C8F48CB2D3853"
-      title: "Ящики для образцов и остатков"
-      description: ["Поставь четыре ящика на четыре отделения. Закрепи ключом типы мелких деталей перед опустошением ячеек."]
-      x: 3.710d
-      y: 3.054d
-      shape: "circle"
-      size: 0.910d
-      dependencies: ["4B49EFED8B424667","477629F7E1A0CC1E"]
-      optional: true
-      tasks: [{
-        id: "42348C8E85CFC436"
-        type: "item"
-        item: "storagedrawers:oak_full_drawers_4"
-        count: 4L
-      }]
-      rewards: [{
-        id: "43CA9772DAD54011"
-        type: "item"
-        item: "gtceu:gregsingularity_wooden_joint"
-        count: 2
-      }]
-    }
+      id: "455C8F48CB2D3853",
+      title: "Ящики для образцов и остатков",
+      description: ["{gs.q.bcc66afe9dea4f}"],
+      x: 3.71,
+      y: 3.054,
+      shape: "circle",
+      size: 0.91,
+      optional: true,
+      dependencies: ["4B49EFED8B424667", "477629F7E1A0CC1E"],
+      tasks: [
+        {
+          id: "42348C8E85CFC436",
+          type: "item",
+          item: "storagedrawers:oak_full_drawers_4",
+          count: 4
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 5,
+          id: "43CA9772DAD54011"
+        }
+      ]
+    },
     {
-      id: "468BE4944C91920D"
-      title: "Обвязка между рядами ящиков"
-      description: ["Подготовь шестнадцать секций обвязки. Соедини ряды с портом, сохранив проход перед дверцами."]
-      x: 3.790d
-      y: -3.254d
-      shape: "circle"
-      size: 0.910d
-      dependencies: ["4F20785AFDF305D4","4D1607A933949760"]
-      optional: true
-      tasks: [{
-        id: "4CC6596A6E8B834D"
-        type: "item"
-        item: "storagedrawers:oak_trim"
-        count: 16L
-      }]
-      rewards: [{
-        id: "49A7DEF4E0FA6492"
-        type: "item"
-        item: "gtceu:bronze_plate"
-        count: 2
-      }]
-    }
+      id: "468BE4944C91920D",
+      title: "Обвязка между рядами ящиков",
+      description: ["{gs.q.a133cee9e37c09}"],
+      x: 3.79,
+      y: -3.254,
+      shape: "circle",
+      size: 0.91,
+      optional: true,
+      dependencies: ["4F20785AFDF305D4", "4D1607A933949760"],
+      tasks: [
+        {
+          id: "4CC6596A6E8B834D",
+          type: "item",
+          item: "storagedrawers:oak_trim",
+          count: 16
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 5,
+          id: "49A7DEF4E0FA6492"
+        }
+      ]
+    },
     {
-      id: "46836BD1ADB0EFED"
-      title: "Контроллер отдельного стеллажа"
-      description: ["Собери второй контроллер для отдельного ряда. Выдели ему ящики, которые не связаны с первым складом."]
-      x: 4.390d
-      y: -1.081d
-      shape: "circle"
-      size: 0.910d
-      dependencies: ["44EB05CF179B4517","4D1607A933949760"]
-      optional: true
-      tasks: [{
-        id: "486C0CCC0C5BC90A"
-        type: "item"
-        item: "storagedrawers:controller"
-        count: 2L
-      }]
-      rewards: [{
-        id: "4D1520D481CA56B9"
-        type: "item"
-        item: "gtceu:bronze_plate"
-        count: 2
-      }]
-    }
+      id: "46836BD1ADB0EFED",
+      title: "Контроллер отдельного стеллажа",
+      description: ["{gs.q.9e576e02ac0369}"],
+      x: 4.39,
+      y: -1.081,
+      shape: "circle",
+      size: 0.91,
+      optional: true,
+      dependencies: ["44EB05CF179B4517", "4D1607A933949760"],
+      tasks: [
+        {
+          id: "486C0CCC0C5BC90A",
+          type: "item",
+          item: "storagedrawers:controller",
+          count: 2
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 5,
+          id: "4D1520D481CA56B9"
+        }
+      ]
+    },
     {
-      id: "437666A01AE2EEA5"
-      title: "Расширение для рядов руды"
-      description: ["Собери четыре железных улучшения для ящиков дроблёной руды и концентратов."]
-      x: 6.410d
-      y: -8.138d
-      shape: "circle"
-      size: 0.910d
-      dependencies: ["488159E2A40B2067","490F54AD79EF4777"]
-      optional: true
-      tasks: [{
-        id: "4B8309678A9BA8F0"
-        type: "item"
-        item: "storagedrawers:iron_storage_upgrade"
-        count: 4L
-      }]
-      rewards: [{
-        id: "480073BA2AB3F50F"
-        type: "item"
-        item: "gtceu:gregsingularity_wooden_peg"
-        count: 2
-      }]
-    }
+      id: "437666A01AE2EEA5",
+      title: "Расширение для рядов руды",
+      description: ["{gs.q.427173fd6119b8}"],
+      x: 6.41,
+      y: -8.138,
+      shape: "circle",
+      size: 0.91,
+      optional: true,
+      dependencies: ["488159E2A40B2067", "490F54AD79EF4777"],
+      tasks: [
+        {
+          id: "4B8309678A9BA8F0",
+          type: "item",
+          item: "storagedrawers:iron_storage_upgrade",
+          count: 4
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 5,
+          id: "480073BA2AB3F50F"
+        }
+      ]
+    },
     {
-      id: "46378581FFAD35A5"
-      title: "Ящик упаковки половинной глубины"
-      description: ["Собери компактный ящик половинной глубины для материала с двумя формами. Примеры упаковки смотри в JEI."]
-      x: 3.710d
-      y: 1.580d
-      shape: "circle"
-      size: 0.910d
-      dependencies: ["45138745B07C2678","41C99C41C644A44E"]
-      optional: true
-      tasks: [{
-        id: "4987E891F162C8AF"
-        type: "item"
-        item: "storagedrawers:compacting_half_drawers_2"
-      }]
-      rewards: [{
-        id: "46544A051FA6E170"
-        type: "item"
-        item: "gtceu:gregsingularity_iron_rivet"
-        count: 2
-      }]
-    }
+      id: "46378581FFAD35A5",
+      title: "Ящик упаковки половинной глубины",
+      description: ["{gs.q.5ff2a47c027186}"],
+      x: 3.71,
+      y: 1.58,
+      shape: "circle",
+      size: 0.91,
+      optional: true,
+      dependencies: ["45138745B07C2678", "41C99C41C644A44E"],
+      tasks: [
+        {
+          id: "4987E891F162C8AF",
+          type: "item",
+          item: "storagedrawers:compacting_half_drawers_2"
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 5,
+          id: "46544A051FA6E170"
+        }
+      ]
+    },
     {
-      id: "4B8B90A25B864515"
-      title: "Ряд ящиков трёх форм"
-      description: ["Подготовь два ящика трёх форм. Раздели материалы между ними и проверь обратную выдачу."]
-      x: 7.090d
-      y: -1.377d
-      shape: "circle"
-      size: 0.910d
-      dependencies: ["423A56AC556E9A11","46378581FFAD35A5"]
-      optional: true
-      tasks: [{
-        id: "4ADA1A9E9B76F4A8"
-        type: "item"
-        item: "storagedrawers:compacting_drawers_3"
-        count: 2L
-      }]
-      rewards: [{
-        id: "444EFC7B2163C8B4"
-        type: "item"
-        item: "gtceu:gregsingularity_iron_rivet"
-        count: 2
-      }]
-    }
+      id: "4B8B90A25B864515",
+      title: "Ряд ящиков трёх форм",
+      description: ["{gs.q.c4385c3d1264ab}"],
+      x: 7.09,
+      y: -1.377,
+      shape: "circle",
+      size: 0.91,
+      optional: true,
+      dependencies: ["423A56AC556E9A11", "46378581FFAD35A5"],
+      tasks: [
+        {
+          id: "4ADA1A9E9B76F4A8",
+          type: "item",
+          item: "storagedrawers:compacting_drawers_3",
+          count: 2
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 5,
+          id: "444EFC7B2163C8B4"
+        }
+      ]
+    },
     {
-      id: "48880F7C7C40EFDF"
-      title: "Выносные порты двух стеллажей"
-      description: ["Собери два порта. Подключи по одному к каждому контроллеру и проверь, куда выдаются предметы."]
-      x: 7.090d
-      y: 2.645d
-      shape: "circle"
-      size: 0.910d
-      dependencies: ["4D1607A933949760","46836BD1ADB0EFED"]
-      optional: true
-      tasks: [{
-        id: "4D8F33FA337D9A55"
-        type: "item"
-        item: "storagedrawers:controller_slave"
-        count: 2L
-      }]
-      rewards: [{
-        id: "4E2ECF1A11FB5D28"
-        type: "item"
-        item: "gtceu:copper_plate"
-        count: 2
-      }]
-    }
+      id: "48880F7C7C40EFDF",
+      title: "Выносные порты двух стеллажей",
+      description: ["{gs.q.d04f40d58cb1b6}"],
+      x: 7.09,
+      y: 2.645,
+      shape: "circle",
+      size: 0.91,
+      optional: true,
+      dependencies: ["4D1607A933949760", "46836BD1ADB0EFED"],
+      tasks: [
+        {
+          id: "4D8F33FA337D9A55",
+          type: "item",
+          item: "storagedrawers:controller_slave",
+          count: 2
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 5,
+          id: "4E2ECF1A11FB5D28"
+        }
+      ]
+    },
     {
-      id: "428B741FFFCBB289"
-      title: "Медное расширение для кассет"
-      description: ["Подготовь четыре медных расширения для ящиков крепежа. Железные усиления оставь для тяжёлого сырья."]
-      x: 3.710d
-      y: 5.438d
-      shape: "circle"
-      size: 0.910d
-      dependencies: ["4C0FE1EC7972E1E1","488159E2A40B2067"]
-      optional: true
-      tasks: [{
-        id: "48BCE669A2BD3498"
-        type: "item"
-        item: "storagedrawers:copper_storage_upgrade"
-        count: 4L
-      }]
-      rewards: [{
-        id: "4F8ADB09566ACC07"
-        type: "item"
-        item: "gtceu:bronze_plate"
-        count: 2
-      }]
+      id: "428B741FFFCBB289",
+      title: "Медное расширение для кассет",
+      description: ["{gs.q.8ade4d8a4436e1}"],
+      x: 3.71,
+      y: 5.438,
+      shape: "circle",
+      size: 0.91,
+      optional: true,
+      dependencies: ["4C0FE1EC7972E1E1", "488159E2A40B2067"],
+      tasks: [
+        {
+          id: "48BCE669A2BD3498",
+          type: "item",
+          item: "storagedrawers:copper_storage_upgrade",
+          count: 4
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 5,
+          id: "4F8ADB09566ACC07"
+        }
+      ]
+    },
+    {
+      id: "4FB614372984FD6A",
+      title: "Рюкзак на 27 ячеек",
+      description: ["{gs.q.134fafa009e3bd}"],
+      x: -11.147,
+      y: 2.62,
+      shape: "circle",
+      size: 1,
+      optional: true,
+      dependencies: ["44E5E24E52DC8208"],
+      tasks: [
+        {
+          type: "item",
+          item: "sophisticatedbackpacks:backpack",
+          count: 1,
+          id: "44ED57C11BF4CDF9"
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 5,
+          id: "42EC6B68B06BF3F4"
+        }
+      ]
+    },
+    {
+      id: "4517019460F702A0",
+      title: "Медное усиление",
+      description: ["{gs.q.ba18fc06d981af}"],
+      x: -9.804,
+      y: 3.579,
+      shape: "circle",
+      size: 1,
+      optional: true,
+      dependencies: ["4FB614372984FD6A"],
+      tasks: [
+        {
+          type: "item",
+          item: "sophisticatedbackpacks:copper_backpack",
+          count: 1,
+          id: "43476C63A8DEAB04"
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 5,
+          id: "446974141C573272"
+        }
+      ]
+    },
+    {
+      id: "43D9AD4642CF25A7",
+      title: "Железный каркас",
+      description: ["{gs.q.10f8a14820f47a}"],
+      x: -8.461,
+      y: 4.538,
+      shape: "circle",
+      size: 1,
+      optional: true,
+      dependencies: ["4517019460F702A0"],
+      tasks: [
+        {
+          type: "item",
+          item: "sophisticatedbackpacks:iron_backpack",
+          count: 1,
+          id: "452C9E7F1C100A46"
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 5,
+          id: "4CFD6A6062EF800F"
+        }
+      ]
+    },
+    {
+      id: "4EE2F3E796920D70",
+      title: "Золотой рюкзак",
+      description: ["{gs.q.6fab853b9e50d3}"],
+      x: -7.118,
+      y: 5.497,
+      shape: "circle",
+      size: 1,
+      optional: true,
+      dependencies: ["43D9AD4642CF25A7", "451F187CE1B03BFD"],
+      tasks: [
+        {
+          type: "item",
+          item: "sophisticatedbackpacks:gold_backpack",
+          count: 1,
+          id: "435A09B52C970646"
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 5,
+          id: "44A298F3C20E97DD"
+        }
+      ]
+    },
+    {
+      id: "4218F9C91C751C11",
+      title: "Алмазный рюкзак",
+      description: ["{gs.q.64e77ea6fe1405}"],
+      x: -5.775,
+      y: 6.456,
+      shape: "circle",
+      size: 1,
+      optional: true,
+      dependencies: ["4EE2F3E796920D70", "48F119B2DE41A2F7"],
+      tasks: [
+        {
+          type: "item",
+          item: "sophisticatedbackpacks:diamond_backpack",
+          count: 1,
+          id: "406B2F36320D5A47"
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 5,
+          id: "46E2604B9D564311"
+        }
+      ]
+    },
+    {
+      id: "411AE4B72F93665D",
+      title: "Рюкзак для экспедиций",
+      description: ["{gs.q.e17adc3663586c}"],
+      x: -4.432,
+      y: 7.415,
+      shape: "circle",
+      size: 1,
+      optional: true,
+      dependencies: ["4218F9C91C751C11", "4B2F01C443C485F4"],
+      tasks: [
+        {
+          type: "item",
+          item: "sophisticatedbackpacks:netherite_backpack",
+          count: 1,
+          id: "4E44DEBFE8CDB065"
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 5,
+          id: "4B88778679F2DF65"
+        }
+      ]
+    },
+    {
+      id: "4D3A1093BC4D1D31",
+      title: "Медный сундук",
+      description: ["{gs.q.74ab4c9449eb18}"],
+      x: 0.3,
+      y: 2.482,
+      shape: "circle",
+      size: 1,
+      optional: true,
+      dependencies: ["44EB05CF179B4517"],
+      tasks: [
+        {
+          type: "item",
+          item: "ironchest:copper_chest",
+          count: 1,
+          id: "43E21D35FDD76646"
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 5,
+          id: "4130B4E5F52ACB0E"
+        }
+      ]
+    },
+    {
+      id: "46FD0B19880EC53F",
+      title: "Железный сундук",
+      description: ["{gs.q.e238f321247841}"],
+      x: 1.643,
+      y: 3.441,
+      shape: "circle",
+      size: 1,
+      optional: true,
+      dependencies: ["4D3A1093BC4D1D31"],
+      tasks: [
+        {
+          type: "item",
+          item: "ironchest:iron_chest",
+          count: 1,
+          id: "404DF6C945053D89"
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 5,
+          id: "4C054A48ED0F3345"
+        }
+      ]
+    },
+    {
+      id: "4DCE3837A51075F4",
+      title: "Золотой склад",
+      description: ["{gs.q.9e89bd77bac49b}"],
+      x: 2.245,
+      y: 6.124,
+      shape: "circle",
+      size: 1,
+      optional: true,
+      dependencies: ["46FD0B19880EC53F"],
+      tasks: [
+        {
+          type: "item",
+          item: "ironchest:gold_chest",
+          count: 1,
+          id: "4ED9015BFFD2EDFC"
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 5,
+          id: "4EBC8AA24190F35D"
+        }
+      ]
+    },
+    {
+      id: "47E9C71938F15422",
+      title: "Алмазное хранилище",
+      description: ["{gs.q.0718fd2a868c71}"],
+      x: 3.588,
+      y: 7.083,
+      shape: "circle",
+      size: 1,
+      optional: true,
+      dependencies: ["4DCE3837A51075F4"],
+      tasks: [
+        {
+          type: "item",
+          item: "ironchest:diamond_chest",
+          count: 1,
+          id: "426DAFEBB86D8093"
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 5,
+          id: "4AFA54CC3445A663"
+        }
+      ]
+    },
+    {
+      id: "4AB05294B90F0D33",
+      title: "Прозрачный модуль",
+      description: ["{gs.q.c6546c97a77150}"],
+      x: 4.931,
+      y: 8.042,
+      shape: "circle",
+      size: 1,
+      optional: true,
+      dependencies: ["47E9C71938F15422"],
+      tasks: [
+        {
+          type: "item",
+          item: "ironchest:crystal_chest",
+          count: 1,
+          id: "4B1F0ECFF641B1F8"
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 5,
+          id: "48AC709D81CDDFAD"
+        }
+      ]
+    },
+    {
+      id: "4FB96FE433B3774C",
+      title: "Защищённый аварийный запас",
+      description: ["{gs.q.00d94b71642342}"],
+      x: 6.274,
+      y: 9.001,
+      shape: "circle",
+      size: 1,
+      optional: true,
+      dependencies: ["4AB05294B90F0D33"],
+      tasks: [
+        {
+          type: "item",
+          item: "ironchest:obsidian_chest",
+          count: 1,
+          id: "42F84BADEF8780AE"
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 5,
+          id: "4BF0007642B9AD63"
+        }
+      ]
+    },
+    {
+      id: "4AE9F76B0A155906",
+      title: "Переоснащение сундука · COPPER",
+      description: ["{gs.q.3fb13ba78ccd6f}"],
+      x: -3,
+      y: 2.482,
+      shape: "circle",
+      size: 1,
+      optional: true,
+      dependencies: ["4D3A1093BC4D1D31"],
+      tasks: [
+        {
+          type: "item",
+          item: "ironchest:wood_to_copper_chest_upgrade",
+          count: 1,
+          id: "45176A01D9A3EB92"
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 5,
+          id: "400AEE9E5230DA61"
+        }
+      ]
+    },
+    {
+      id: "4DBF4E51D7F8FEBB",
+      title: "Переоснащение сундука · IRON",
+      description: ["{gs.q.3fb13ba78ccd6f}"],
+      x: 4.943,
+      y: 3.441,
+      shape: "circle",
+      size: 1,
+      optional: true,
+      dependencies: ["46FD0B19880EC53F"],
+      tasks: [
+        {
+          type: "item",
+          item: "ironchest:copper_to_iron_chest_upgrade",
+          count: 1,
+          id: "453BDD86170801EF"
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 5,
+          id: "4DDAEAF556130FFC"
+        }
+      ]
+    },
+    {
+      id: "411A116998B88A12",
+      title: "Переоснащение сундука · GOLD",
+      description: ["{gs.q.3fb13ba78ccd6f}"],
+      x: 1.412,
+      y: 7.548,
+      shape: "circle",
+      size: 1,
+      optional: true,
+      dependencies: ["4DCE3837A51075F4"],
+      tasks: [
+        {
+          type: "item",
+          item: "ironchest:iron_to_gold_chest_upgrade",
+          count: 1,
+          id: "47DABD2A50ED760A"
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 5,
+          id: "448AA34E1033F362"
+        }
+      ]
+    },
+    {
+      id: "4DB0C43EB7486404",
+      title: "Переоснащение сундука · DIAMOND",
+      description: ["{gs.q.3fb13ba78ccd6f}"],
+      x: 4.931,
+      y: 6.124,
+      shape: "circle",
+      size: 1,
+      optional: true,
+      dependencies: ["47E9C71938F15422"],
+      tasks: [
+        {
+          type: "item",
+          item: "ironchest:gold_to_diamond_chest_upgrade",
+          count: 1,
+          id: "4B860C70613B15B1"
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 5,
+          id: "4A86F6D2A32BA404"
+        }
+      ]
+    },
+    {
+      id: "479B0B8FAD85ABEA",
+      title: "Сбор на шахте",
+      description: ["{gs.q.6f9e7a57add323}"],
+      x: -7.118,
+      y: 3.579,
+      shape: "circle",
+      size: 1,
+      optional: true,
+      dependencies: ["43D9AD4642CF25A7"],
+      tasks: [
+        {
+          type: "item",
+          item: "sophisticatedbackpacks:pickup_upgrade",
+          count: 1,
+          id: "428B5D3D01450D63"
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 5,
+          id: "4CA3220DAD78F31D"
+        }
+      ]
+    },
+    {
+      id: "42BBA993E6412736",
+      title: "Рюкзак под одну партию",
+      description: ["{gs.q.67f46513897676}"],
+      x: -9.294,
+      y: 5.962,
+      shape: "circle",
+      size: 1,
+      optional: true,
+      dependencies: ["43D9AD4642CF25A7"],
+      tasks: [
+        {
+          type: "item",
+          item: "sophisticatedbackpacks:filter_upgrade",
+          count: 1,
+          id: "42F3582DCDB240A2"
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 5,
+          id: "48476F1A16BC15DD"
+        }
+      ]
+    },
+    {
+      id: "47839CB85BBB9F08",
+      title: "Уплотнение добычи",
+      description: ["{gs.q.2fe1eb2df79cb1}"],
+      x: -7.979,
+      y: 6.685,
+      shape: "circle",
+      size: 1,
+      optional: true,
+      dependencies: ["43D9AD4642CF25A7"],
+      tasks: [
+        {
+          type: "item",
+          item: "sophisticatedbackpacks:compacting_upgrade",
+          count: 1,
+          id: "4B4B38E2B00839EE"
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 5,
+          id: "48CFD5A37078C962"
+        }
+      ]
+    },
+    {
+      id: "42BA56248815C23C",
+      title: "Разгрузка у склада",
+      description: ["{gs.q.3904f501b2d8d3}"],
+      x: -7.979,
+      y: 2.391,
+      shape: "circle",
+      size: 1,
+      optional: true,
+      dependencies: ["43D9AD4642CF25A7"],
+      tasks: [
+        {
+          type: "item",
+          item: "sophisticatedbackpacks:deposit_upgrade",
+          count: 1,
+          id: "4661CCAF209D01F2"
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 5,
+          id: "40EEEE89B2F8B799"
+        }
+      ]
+    },
+    {
+      id: "4D26356780F2B1DD",
+      title: "Запас стройматериалов",
+      description: ["{gs.q.37d1cc2dc2f8ab}"],
+      x: -5.711,
+      y: 4.538,
+      shape: "circle",
+      size: 1,
+      optional: true,
+      dependencies: ["43D9AD4642CF25A7"],
+      tasks: [
+        {
+          type: "item",
+          item: "sophisticatedbackpacks:refill_upgrade",
+          count: 1,
+          id: "4EBC852585EC873A"
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 5,
+          id: "4E8A740D1743380F"
+        }
+      ]
+    },
+    {
+      id: "405A6C86540DCAE3",
+      title: "Смена рабочего инструмента",
+      description: ["{gs.q.fcb79855785b32}"],
+      x: -9.849,
+      y: 2.164,
+      shape: "circle",
+      size: 1,
+      optional: true,
+      dependencies: ["43D9AD4642CF25A7"],
+      tasks: [
+        {
+          type: "item",
+          item: "sophisticatedbackpacks:tool_swapper_upgrade",
+          count: 1,
+          id: "49B07DD62A931859"
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 5,
+          id: "4EDD8010C4A0BA17"
+        }
+      ]
+    },
+    {
+      id: "42644F6673D5B911",
+      title: "Переносной резервуар",
+      description: ["{gs.q.ca3528de2b29f6}"],
+      x: -6.636,
+      y: 7.644,
+      shape: "circle",
+      size: 1,
+      optional: true,
+      dependencies: ["4EE2F3E796920D70"],
+      tasks: [
+        {
+          type: "item",
+          item: "sophisticatedbackpacks:tank_upgrade",
+          count: 1,
+          id: "4E02C882890CA35E"
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 5,
+          id: "40240C037C032D20"
+        }
+      ]
+    },
+    {
+      id: "4B89F11344E36B84",
+      title: "Перелив у оборудования",
+      description: ["{gs.q.30338f15669b2f}"],
+      x: -5.293,
+      y: 8.603,
+      shape: "circle",
+      size: 1,
+      optional: true,
+      dependencies: ["42644F6673D5B911"],
+      tasks: [
+        {
+          type: "item",
+          item: "sophisticatedbackpacks:pump_upgrade",
+          count: 1,
+          id: "4D50710232C6B0D0"
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 5,
+          id: "4D3C4BD138071317"
+        }
+      ]
+    },
+    {
+      id: "47AC915D38E27664",
+      title: "Пополнение ячеек",
+      description: ["{gs.q.cbfbea78b10e67}"],
+      x: -11.211,
+      y: 4.538,
+      shape: "circle",
+      size: 1,
+      optional: true,
+      dependencies: ["43D9AD4642CF25A7"],
+      tasks: [
+        {
+          type: "item",
+          item: "sophisticatedbackpacks:restock_upgrade",
+          count: 1,
+          id: "4460B53EFB2BD7CB"
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 5,
+          id: "4BC316659109F217"
+        }
+      ]
+    },
+    {
+      id: "465B001A350AD460",
+      title: "Магнит для рудной выработки",
+      description: ["{gs.q.669b2c3c47b08b}"],
+      x: -4.368,
+      y: 5.497,
+      shape: "circle",
+      size: 1,
+      optional: true,
+      dependencies: ["4EE2F3E796920D70"],
+      tasks: [
+        {
+          type: "item",
+          item: "sophisticatedbackpacks:magnet_upgrade",
+          count: 1,
+          id: "4F5CC31DE2B2E55E"
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 5,
+          id: "420AEDAF0EDA9960"
+        }
+      ]
+    },
+    {
+      id: "438B66C462632B62",
+      title: "Тонкая настройка фильтра",
+      description: ["{gs.q.ce745723f026de}"],
+      x: -10.127,
+      y: 7.386,
+      shape: "circle",
+      size: 1,
+      optional: true,
+      dependencies: ["42BBA993E6412736"],
+      tasks: [
+        {
+          type: "item",
+          item: "sophisticatedbackpacks:advanced_filter_upgrade",
+          count: 1,
+          id: "4A038B8C6EC3A83D"
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 5,
+          id: "4E0A2635F26C2DFC"
+        }
+      ]
+    },
+    {
+      id: "4CC169D3907B43A2",
+      title: "Расширенная перекачка",
+      description: ["{gs.q.5a4e82a26f3962}"],
+      x: -3.95,
+      y: 9.562,
+      shape: "circle",
+      size: 1,
+      optional: true,
+      dependencies: ["4B89F11344E36B84"],
+      tasks: [
+        {
+          type: "item",
+          item: "sophisticatedbackpacks:advanced_pump_upgrade",
+          count: 1,
+          id: "4AF452049B20267C"
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 5,
+          id: "4E386C74C4B1F867"
+        }
+      ]
+    },
+    {
+      id: "4F5F8A4F156EDB17",
+      title: "Увеличенные стаки · Старт",
+      description: ["{gs.q.f3da9399ac696a}"],
+      x: -8.506,
+      y: 7.871,
+      shape: "circle",
+      size: 1,
+      optional: true,
+      dependencies: ["4EE2F3E796920D70"],
+      tasks: [
+        {
+          type: "item",
+          item: "sophisticatedbackpacks:stack_upgrade_starter_tier",
+          count: 1,
+          id: "452B00E4510CE3E5"
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 5,
+          id: "44C1F22B242E09DF"
+        }
+      ]
+    },
+    {
+      id: "4E867BA63D40C800",
+      title: "Увеличенные стаки · Tier 1",
+      description: ["{gs.q.f3da9399ac696a}"],
+      x: -7.163,
+      y: 8.83,
+      shape: "circle",
+      size: 1,
+      optional: true,
+      dependencies: ["4F5F8A4F156EDB17"],
+      tasks: [
+        {
+          type: "item",
+          item: "sophisticatedbackpacks:stack_upgrade_tier_1",
+          count: 1,
+          id: "417C527D5B0894D0"
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 5,
+          id: "42186B8E1E13A9FE"
+        }
+      ]
+    },
+    {
+      id: "432B2602481E86E0",
+      title: "Увеличенные стаки · Tier 2",
+      description: ["{gs.q.f3da9399ac696a}"],
+      x: -5.82,
+      y: 9.789,
+      shape: "circle",
+      size: 1,
+      optional: true,
+      dependencies: ["4E867BA63D40C800"],
+      tasks: [
+        {
+          type: "item",
+          item: "sophisticatedbackpacks:stack_upgrade_tier_2",
+          count: 1,
+          id: "44B5C859BCC9A5B3"
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 5,
+          id: "4AA2C83E855A8EC7"
+        }
+      ]
+    },
+    {
+      id: "4C6CA842F6A03771",
+      title: "Увеличенные стаки · Tier 3",
+      description: ["{gs.q.f3da9399ac696a}"],
+      x: -4.477,
+      y: 10.748,
+      shape: "circle",
+      size: 1,
+      optional: true,
+      dependencies: ["432B2602481E86E0"],
+      tasks: [
+        {
+          type: "item",
+          item: "sophisticatedbackpacks:stack_upgrade_tier_3",
+          count: 1,
+          id: "4C55A8F9E67EE408"
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 5,
+          id: "44CDB306E94D55FD"
+        }
+      ]
+    },
+    {
+      id: "4132D92F8B2783E7",
+      title: "Увеличенные стаки · Tier 4",
+      description: ["{gs.q.f3da9399ac696a}"],
+      x: -3.134,
+      y: 11.707,
+      shape: "circle",
+      size: 1,
+      optional: true,
+      dependencies: ["4C6CA842F6A03771"],
+      tasks: [
+        {
+          type: "item",
+          item: "sophisticatedbackpacks:stack_upgrade_tier_4",
+          count: 1,
+          id: "435DFDE85EF2F7FE"
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 5,
+          id: "4C42E6374DD8D446"
+        }
+      ]
     }
   ]
 }

@@ -1,542 +1,663 @@
 {
-  default_hide_dependency_lines: true
-  default_quest_shape: ""
-  filename: "masonry"
-  group: "468EF37A10F16FBE"
-  icon: "minecraft:stonecutter"
-  title: "Камень и стекло"
-  id: "4F1646F95F4E803F"
-  order_index: 17
-  quest_links: []
-  images: [{
-    image: "kubejs:textures/quests/web/masonry.png"
-    x: 0.0d
-    y: 0.0d
-    width: 20.093d
-    height: 19.574d
-    order: -1
-  }]
+  default_hide_dependency_lines: true,
+  default_quest_shape: "",
+  filename: "masonry",
+  group: "468EF37A10F16FBE",
+  icon: "minecraft:stonecutter",
+  title: "Камень и стекло",
+  id: "4F1646F95F4E803F",
+  order_index: 17,
+  quest_links: [],
+  images: [
+    {
+      image: "kubejs:textures/quests/web/masonry.png",
+      x: 0,
+      y: 0,
+      width: 20.093,
+      height: 19.574,
+      order: -1
+    }
+  ],
   quests: [
     {
-      id: "4B9AC55A97FEBAF9"
-      title: "Кремнёвое зубило"
-      description: ["Собери отдельный инструмент для камня. Он изнашивается при ручной обработке."]
-      x: -6.750d
-      y: 0.000d
-      shape: "circle"
-      size: 1.550d
-      dependencies: ["44E5E24E52DC8208","4DD5BD0433FCD2A5","468D4C1249381858"]
-      tasks: [{
-        id: "4F7412E898241A08"
-        type: "item"
-        item: "gtceu:gregsingularity_stone_chisel"
-      }]
-      rewards: [{
-        id: "4C3F921049144031"
-        type: "item"
-        item: "gtceu:gregsingularity_washed_fibre"
-        count: 2
-      }]
-    }
+      id: "4B9AC55A97FEBAF9",
+      title: "Кремнёвый напильник",
+      description: ["{gs.q.040b546099c944}"],
+      x: -6.75,
+      y: 0,
+      shape: "circle",
+      size: 1.55,
+      dependencies: ["44E5E24E52DC8208", "4DD5BD0433FCD2A5", "468D4C1249381858"],
+      tasks: [
+        {
+          id: "4F7412E898241A08",
+          type: "item",
+          item: "gtceu:gregsingularity_stone_chisel"
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 5,
+          id: "4C3F921049144031"
+        }
+      ]
+    },
     {
-      id: "4E25A659A8E18BF9"
-      title: "Подготовка абразива"
-      description: ["Разотри гравий и песок с промытым волокном."]
-      x: -6.410d
-      y: -3.094d
-      shape: "circle"
-      size: 0.910d
-      dependencies: ["4CD088474AE49C19","47A521E814192495"]
-      tasks: [{
-        id: "42E60629D88FA3B3"
-        type: "item"
-        item: "gtceu:gregsingularity_abrasive_paste"
-        count: 4L
-      }]
-      rewards: [{
-        id: "44DDB1700442E364"
-        type: "item"
-        item: "gtceu:gregsingularity_washed_fibre"
-        count: 2
-      }]
-    }
+      id: "4E25A659A8E18BF9",
+      title: "Подготовка абразива",
+      description: ["{gs.q.39d93db736022a}"],
+      x: -6.41,
+      y: -3.094,
+      shape: "circle",
+      size: 0.91,
+      dependencies: ["4CD088474AE49C19", "47A521E814192495"],
+      tasks: [
+        {
+          id: "42E60629D88FA3B3",
+          type: "item",
+          item: "gtceu:gregsingularity_abrasive_paste",
+          count: 4
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 5,
+          id: "44DDB1700442E364"
+        }
+      ]
+    },
     {
-      id: "4DB9F7C628654BD1"
-      title: "Глиняный раствор"
-      description: ["Раствор нужен для стен, кирпича и основания станка."]
-      x: -4.031d
-      y: -1.023d
-      shape: "circle"
-      size: 0.910d
-      dependencies: ["4FD71992F8C53B7D","4E25A659A8E18BF9","48F79DB5C825B40D"]
-      tasks: [{
-        id: "4A8BC099A672333A"
-        type: "item"
-        item: "gtceu:gregsingularity_clay_mortar"
-        count: 4L
-      }]
-      rewards: [{
-        id: "45FB5D58866F05BC"
-        type: "item"
-        item: "gtceu:gregsingularity_abrasive_paste"
-        count: 2
-      }]
-    }
+      id: "4DB9F7C628654BD1",
+      title: "Глиняный раствор",
+      description: ["{gs.q.71b9768de5bc26}"],
+      x: -4.031,
+      y: -1.023,
+      shape: "circle",
+      size: 0.91,
+      dependencies: ["4FD71992F8C53B7D", "4E25A659A8E18BF9", "48F79DB5C825B40D"],
+      tasks: [
+        {
+          id: "4A8BC099A672333A",
+          type: "item",
+          item: "gtceu:gregsingularity_clay_mortar",
+          count: 4
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 5,
+          id: "45FB5D58866F05BC"
+        }
+      ]
+    },
     {
-      id: "4D09ECAD45E3744D"
-      title: "Каменные плиты вручную"
-      description: ["Три камня с абразивом дают одну плиту. Подготовь четыре детали."]
-      x: -3.710d
-      y: -4.007d
-      shape: "circle"
-      size: 0.910d
-      dependencies: ["4B9AC55A97FEBAF9","4E25A659A8E18BF9","406FCCBDC3668AE7"]
-      optional: true
-      tasks: [{
-        id: "425A79CF15C781EC"
-        type: "item"
-        item: "minecraft:stone_slab"
-        count: 4L
-      }]
-      rewards: [{
-        id: "4E1E4CEEAE32824E"
-        type: "item"
-        item: "gtceu:gregsingularity_washed_fibre"
-        count: 2
-      }]
-    }
+      id: "4D09ECAD45E3744D",
+      title: "Каменные плиты вручную",
+      description: ["{gs.q.265f1d5816025f}"],
+      x: -3.71,
+      y: -4.007,
+      shape: "circle",
+      size: 0.91,
+      optional: true,
+      dependencies: ["4B9AC55A97FEBAF9", "4E25A659A8E18BF9", "406FCCBDC3668AE7"],
+      tasks: [
+        {
+          id: "425A79CF15C781EC",
+          type: "item",
+          item: "minecraft:stone_slab",
+          count: 4
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 5,
+          id: "4E1E4CEEAE32824E"
+        }
+      ]
+    },
     {
-      id: "47114A2B1220EEED"
-      title: "Кладка под станину"
-      description: ["Отдельно обработай камни и собери кладку на глиняном растворе."]
-      x: -1.350d
-      y: -1.500d
-      shape: "circle"
-      size: 1.550d
-      dependencies: ["4B9AC55A97FEBAF9","4DB9F7C628654BD1","406FCCBDC3668AE7"]
-      optional: true
-      tasks: [{
-        id: "43B6301228BE5637"
-        type: "item"
-        item: "minecraft:stone_bricks"
-        count: 3L
-      }]
-      rewards: [{
-        id: "4B806A2106C890CD"
-        type: "item"
-        item: "minecraft:clay_ball"
-        count: 2
-      }]
-    }
+      id: "47114A2B1220EEED",
+      title: "Кладка под станину",
+      description: ["{gs.q.03eee593d54813}"],
+      x: -1.35,
+      y: -1.5,
+      shape: "circle",
+      size: 1.55,
+      optional: true,
+      dependencies: ["4B9AC55A97FEBAF9", "4DB9F7C628654BD1", "406FCCBDC3668AE7"],
+      tasks: [
+        {
+          id: "43B6301228BE5637",
+          type: "item",
+          item: "minecraft:stone_bricks",
+          count: 3
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 5,
+          id: "4B806A2106C890CD"
+        }
+      ]
+    },
     {
-      id: "4FD4E169DB18CC70"
-      title: "Каменная перегородка"
-      description: ["Сложи восемь секций на растворе. Запас пригодится при ограждении цеха."]
-      x: -1.690d
-      y: 3.221d
-      shape: "circle"
-      size: 0.910d
-      dependencies: ["4DB9F7C628654BD1","4B9AC55A97FEBAF9"]
-      optional: true
-      tasks: [{
-        id: "45E645A32B2916E2"
-        type: "item"
-        item: "minecraft:cobblestone_wall"
-        count: 8L
-      }]
-      rewards: [{
-        id: "4DF84AC6A03AAE65"
-        type: "item"
-        item: "gtceu:gregsingularity_abrasive_paste"
-        count: 2
-      }]
-    }
+      id: "4FD4E169DB18CC70",
+      title: "Каменная перегородка",
+      description: ["{gs.q.8265e04b364453}"],
+      x: -1.69,
+      y: 3.221,
+      shape: "circle",
+      size: 0.91,
+      optional: true,
+      dependencies: ["4DB9F7C628654BD1", "4B9AC55A97FEBAF9"],
+      tasks: [
+        {
+          id: "45E645A32B2916E2",
+          type: "item",
+          item: "minecraft:cobblestone_wall",
+          count: 8
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 5,
+          id: "4DF84AC6A03AAE65"
+        }
+      ]
+    },
     {
-      id: "4538A5542283FE40"
-      title: "Каменный марш"
-      description: ["Сделай подъём к настилу и оставь ступени для доступа к станку."]
-      x: 1.010d
-      y: 3.605d
-      shape: "circle"
-      size: 0.910d
-      dependencies: ["47114A2B1220EEED"]
-      optional: true
-      tasks: [{
-        id: "4043934FA4C8CA17"
-        type: "item"
-        item: "minecraft:stone_brick_stairs"
-        count: 4L
-      }]
-      rewards: [{
-        id: "4F7E5198C24D9965"
-        type: "item"
-        item: "gtceu:gregsingularity_washed_fibre"
-        count: 2
-      }]
-    }
+      id: "4538A5542283FE40",
+      title: "Каменный марш",
+      description: ["{gs.q.a604808aefad82}"],
+      x: 1.01,
+      y: 3.605,
+      shape: "circle",
+      size: 0.91,
+      optional: true,
+      dependencies: ["47114A2B1220EEED"],
+      tasks: [
+        {
+          id: "4043934FA4C8CA17",
+          type: "item",
+          item: "minecraft:stone_brick_stairs",
+          count: 4
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 5,
+          id: "4F7E5198C24D9965"
+        }
+      ]
+    },
     {
-      id: "4B27230AE538F79F"
-      title: "Станок для резки камня"
-      description: ["Собери камнерез из трёх каменных кирпичей, двух железных листов, полотна пилы и втулки вала. Из одного блока камнерез даёт две плиты."]
-      x: 1.350d
-      y: 0.598d
-      shape: "circle"
-      size: 1.900d
-      dependencies: ["47114A2B1220EEED","4CA6ADB18CCFF965","4975F2C8A1CEDA75"]
-      optional: true
-      tasks: [{
-        id: "41B7D983A378AA93"
-        type: "item"
-        item: "minecraft:stonecutter"
-      }]
-      rewards: [{
-        id: "4ADC9ED24173D20F"
-        type: "item"
-        item: "minecraft:clay_ball"
-        count: 2
-      }]
-    }
+      id: "4B27230AE538F79F",
+      title: "Станок для резки камня",
+      description: ["{gs.q.aab3b9434e617e}"],
+      x: 1.35,
+      y: 0.598,
+      shape: "circle",
+      size: 1.9,
+      optional: true,
+      dependencies: ["47114A2B1220EEED", "4CA6ADB18CCFF965", "4975F2C8A1CEDA75"],
+      tasks: [
+        {
+          id: "41B7D983A378AA93",
+          type: "item",
+          item: "minecraft:stonecutter"
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 5,
+          id: "4ADC9ED24173D20F"
+        }
+      ]
+    },
     {
-      id: "4220F5B406051C3D"
-      title: "Резка плит серией"
-      description: ["Подготовь запас из 32 плит для пола первого цеха."]
-      x: 3.710d
-      y: -5.507d
-      shape: "circle"
-      size: 0.910d
-      dependencies: ["4B27230AE538F79F","4D09ECAD45E3744D"]
-      optional: true
-      tasks: [{
-        id: "426B040D737DCBCA"
-        type: "item"
-        item: "minecraft:stone_slab"
-        count: 32L
-      }]
-      rewards: [{
-        id: "4F8144D517F951E5"
-        type: "item"
-        item: "minecraft:clay_ball"
-        count: 2
-      }]
-    }
+      id: "4220F5B406051C3D",
+      title: "Резка плит серией",
+      description: ["{gs.q.0c2bccccd33998}"],
+      x: 3.71,
+      y: -5.507,
+      shape: "circle",
+      size: 0.91,
+      optional: true,
+      dependencies: ["4B27230AE538F79F", "4D09ECAD45E3744D"],
+      tasks: [
+        {
+          id: "426B040D737DCBCA",
+          type: "item",
+          item: "minecraft:stone_slab",
+          count: 32
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 5,
+          id: "4F8144D517F951E5"
+        }
+      ]
+    },
     {
-      id: "4C8D2891EB5DE413"
-      title: "Стекольная шихта"
-      description: ["Смешай песок с абразивом, углём и огнеупорной добавкой."]
-      x: -4.390d
-      y: 2.542d
-      shape: "circle"
-      size: 0.910d
-      dependencies: ["406FCCBDC3668AE7","4E25A659A8E18BF9","4A969DC8CC61D772"]
-      tasks: [{
-        id: "48A316B18BC5B63B"
-        type: "item"
-        item: "gtceu:gregsingularity_glass_batch"
-        count: 5L
-      }]
-      rewards: [{
-        id: "4EFBD46339C4BDBC"
-        type: "item"
-        item: "gtceu:gregsingularity_washed_fibre"
-        count: 2
-      }]
-    }
+      id: "4C8D2891EB5DE413",
+      title: "Песок для остекления",
+      description: ["{gs.q.64e0d191a94c79}"],
+      x: -4.39,
+      y: 2.542,
+      shape: "circle",
+      size: 0.91,
+      dependencies: ["406FCCBDC3668AE7"],
+      tasks: [
+        {
+          id: "48A316B18BC5B63B",
+          type: "item",
+          item: "minecraft:sand",
+          count: 5
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 5,
+          id: "4EFBD46339C4BDBC"
+        }
+      ]
+    },
     {
-      id: "44FCB127F66F0B21"
-      title: "Отжиг стекла"
-      description: ["Обожги пять загрузок. Голый песок не плавится в готовый блок."]
-      x: -1.350d
-      y: 1.500d
-      shape: "circle"
-      size: 1.550d
-      dependencies: ["4C8D2891EB5DE413"]
-      tasks: [{
-        id: "4D4B959C519F4F37"
-        type: "item"
-        item: "minecraft:glass"
-        count: 5L
-      }]
-      rewards: [{
-        id: "49E68686324E2032"
-        type: "item"
-        item: "minecraft:clay_ball"
-        count: 2
-      }]
-    }
+      id: "44FCB127F66F0B21",
+      title: "Отжиг стекла",
+      description: ["{gs.q.7f44794fb23cab}"],
+      x: -1.35,
+      y: 1.5,
+      shape: "circle",
+      size: 1.55,
+      dependencies: ["4C8D2891EB5DE413"],
+      tasks: [
+        {
+          id: "4D4B959C519F4F37",
+          type: "item",
+          item: "minecraft:glass",
+          count: 5
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 5,
+          id: "49E68686324E2032"
+        }
+      ]
+    },
     {
-      id: "4B29F52E5A6FAD55"
-      title: "Раскрой остекления"
-      description: ["На две панели идут четыре блока стекла, зубило и абразив."]
-      x: 1.010d
-      y: -1.255d
-      shape: "circle"
-      size: 0.910d
-      dependencies: ["44FCB127F66F0B21","4B9AC55A97FEBAF9"]
-      tasks: [{
-        id: "489E593B56054A91"
-        type: "item"
-        item: "minecraft:glass_pane"
-        count: 2L
-      }]
-      rewards: [{
-        id: "42C926B44EDA7F35"
-        type: "item"
-        item: "gtceu:gregsingularity_washed_fibre"
-        count: 2
-      }]
-    }
+      id: "4B29F52E5A6FAD55",
+      title: "Раскрой остекления",
+      description: ["{gs.q.7eaf45589c95f7}"],
+      x: 1.01,
+      y: -1.255,
+      shape: "circle",
+      size: 0.91,
+      dependencies: ["44FCB127F66F0B21"],
+      tasks: [
+        {
+          id: "489E593B56054A91",
+          type: "item",
+          item: "minecraft:glass_pane",
+          count: 16
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 5,
+          id: "42C926B44EDA7F35"
+        }
+      ]
+    },
     {
-      id: "4C0B4EDF6EA99801"
-      title: "Зубила для камнерезного поста"
-      description: ["Собери три зубила. Одно оставь в работе, остальные держи у ручной резки плит."]
-      x: -1.690d
-      y: -0.021d
-      shape: "circle"
-      size: 0.910d
-      dependencies: ["4B9AC55A97FEBAF9","4D09ECAD45E3744D"]
-      optional: true
-      tasks: [{
-        id: "48E563E1F9706465"
-        type: "item"
-        item: "gtceu:gregsingularity_stone_chisel"
-        count: 3L
-      }]
-      rewards: [{
-        id: "47611E23793ACD42"
-        type: "item"
-        item: "gtceu:gregsingularity_washed_fibre"
-        count: 2
-      }]
-    }
+      id: "4C0B4EDF6EA99801",
+      title: "Зубила для камнерезного поста",
+      description: ["{gs.q.70993bfd152cb6}"],
+      x: -1.69,
+      y: -0.021,
+      shape: "circle",
+      size: 0.91,
+      optional: true,
+      dependencies: ["4B9AC55A97FEBAF9", "4D09ECAD45E3744D"],
+      tasks: [
+        {
+          id: "48E563E1F9706465",
+          type: "item",
+          item: "gtceu:gregsingularity_stone_chisel",
+          count: 3
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 5,
+          id: "47611E23793ACD42"
+        }
+      ]
+    },
     {
-      id: "49A65DBDCE5FA68C"
-      title: "Абразив на ручную резку"
-      description: ["Разотри гравий и песок с промытым волокном. Подготовь шестнадцать порций для ручной резки и последующих заготовок."]
-      x: -1.690d
-      y: -6.258d
-      shape: "circle"
-      size: 0.910d
-      dependencies: ["4E25A659A8E18BF9","4D09ECAD45E3744D"]
-      optional: true
-      tasks: [{
-        id: "44B48E609391ABEA"
-        type: "item"
-        item: "gtceu:gregsingularity_abrasive_paste"
-        count: 16L
-      }]
-      rewards: [{
-        id: "4BE58098F3F3B3A2"
-        type: "item"
-        item: "minecraft:clay_ball"
-        count: 2
-      }]
-    }
+      id: "49A65DBDCE5FA68C",
+      title: "Абразив на ручную резку",
+      description: ["{gs.q.7984425921ada4}"],
+      x: -1.69,
+      y: -6.258,
+      shape: "circle",
+      size: 0.91,
+      optional: true,
+      dependencies: ["4E25A659A8E18BF9", "4D09ECAD45E3744D"],
+      tasks: [
+        {
+          id: "44B48E609391ABEA",
+          type: "item",
+          item: "gtceu:gregsingularity_abrasive_paste",
+          count: 16
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 5,
+          id: "4BE58098F3F3B3A2"
+        }
+      ]
+    },
     {
-      id: "475525413C2F89BD"
-      title: "Раствор на перегородки цеха"
-      description: ["Замеси двенадцать порций глиняного раствора. Часть отложи на огнеупорные заготовки."]
-      x: 1.010d
-      y: -3.260d
-      shape: "circle"
-      size: 0.910d
-      dependencies: ["4DB9F7C628654BD1","4FD4E169DB18CC70"]
-      optional: true
-      tasks: [{
-        id: "4FEF0DA9E504AEC8"
-        type: "item"
-        item: "gtceu:gregsingularity_clay_mortar"
-        count: 12L
-      }]
-      rewards: [{
-        id: "42FECC3B19E0ED95"
-        type: "item"
-        item: "gtceu:gregsingularity_sand_temper"
-        count: 2
-      }]
-    }
+      id: "475525413C2F89BD",
+      title: "Раствор на перегородки цеха",
+      description: ["{gs.q.30b1cba791a4a5}"],
+      x: 1.01,
+      y: -3.26,
+      shape: "circle",
+      size: 0.91,
+      optional: true,
+      dependencies: ["4DB9F7C628654BD1", "4FD4E169DB18CC70"],
+      tasks: [
+        {
+          id: "4FEF0DA9E504AEC8",
+          type: "item",
+          item: "gtceu:gregsingularity_clay_mortar",
+          count: 12
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 5,
+          id: "42FECC3B19E0ED95"
+        }
+      ]
+    },
     {
-      id: "4802876B35A2A218"
-      title: "Полированный андезит под привод"
-      description: ["Подготовь шестнадцать блоков полированного андезита для пола вдоль валов и редукторов."]
-      x: 4.390d
-      y: -1.491d
-      shape: "circle"
-      size: 0.910d
-      dependencies: ["4B27230AE538F79F","48A2A3262AA37D5A"]
-      optional: true
-      tasks: [{
-        id: "4E1C636C949EB217"
-        type: "item"
-        item: "minecraft:polished_andesite"
-        count: 16L
-      }]
-      rewards: [{
-        id: "4367A45688DD0404"
-        type: "item"
-        item: "gtceu:gregsingularity_clay_mortar"
-        count: 2
-      }]
-    }
+      id: "4802876B35A2A218",
+      title: "Полированный андезит под привод",
+      description: ["{gs.q.30e98faf1ea964}"],
+      x: 4.39,
+      y: -1.491,
+      shape: "circle",
+      size: 0.91,
+      optional: true,
+      dependencies: ["4B27230AE538F79F", "48A2A3262AA37D5A"],
+      tasks: [
+        {
+          id: "4E1C636C949EB217",
+          type: "item",
+          item: "minecraft:polished_andesite",
+          count: 16
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 5,
+          id: "4367A45688DD0404"
+        }
+      ]
+    },
     {
-      id: "49B19DBA4057FE9E"
-      title: "Андезитовые ступени обслуживания"
-      description: ["Вырежи восемь ступеней из обычного андезита для проходов к приводу."]
-      x: 7.090d
-      y: -2.633d
-      shape: "circle"
-      size: 0.910d
-      dependencies: ["4802876B35A2A218"]
-      optional: true
-      tasks: [{
-        id: "49667EF863FF822D"
-        type: "item"
-        item: "minecraft:andesite_stairs"
-        count: 8L
-      }]
-      rewards: [{
-        id: "45EE262012C412DB"
-        type: "item"
-        item: "minecraft:charcoal"
-        count: 2
-      }]
-    }
+      id: "49B19DBA4057FE9E",
+      title: "Андезитовые ступени обслуживания",
+      description: ["{gs.q.677a7d2a720939}"],
+      x: 7.09,
+      y: -2.633,
+      shape: "circle",
+      size: 0.91,
+      optional: true,
+      dependencies: ["4802876B35A2A218"],
+      tasks: [
+        {
+          id: "49667EF863FF822D",
+          type: "item",
+          item: "minecraft:andesite_stairs",
+          count: 8
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 5,
+          id: "45EE262012C412DB"
+        }
+      ]
+    },
     {
-      id: "4C6B0773BAFCA4A9"
-      title: "Кирпичные плиты вокруг топок"
-      description: ["Вырежи шестнадцать плит из каменных кирпичей. Оставь проход для подачи топлива."]
-      x: 4.215d
-      y: 0.621d
-      shape: "circle"
-      size: 0.910d
-      dependencies: ["4B27230AE538F79F","47114A2B1220EEED"]
-      optional: true
-      tasks: [{
-        id: "450FB0CBA0AC531B"
-        type: "item"
-        item: "minecraft:stone_brick_slab"
-        count: 16L
-      }]
-      rewards: [{
-        id: "4AC3A1EB23C5BFD4"
-        type: "item"
-        item: "gtceu:gregsingularity_washed_fibre"
-        count: 2
-      }]
-    }
+      id: "4C6B0773BAFCA4A9",
+      title: "Кирпичные плиты вокруг топок",
+      description: ["{gs.q.c0acb37d322adc}"],
+      x: 4.215,
+      y: 0.621,
+      shape: "circle",
+      size: 0.91,
+      optional: true,
+      dependencies: ["4B27230AE538F79F", "47114A2B1220EEED"],
+      tasks: [
+        {
+          id: "450FB0CBA0AC531B",
+          type: "item",
+          item: "minecraft:stone_brick_slab",
+          count: 16
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 5,
+          id: "4AC3A1EB23C5BFD4"
+        }
+      ]
+    },
     {
-      id: "45F70250B4A9AFC1"
-      title: "Кирпичная ограда горячего участка"
-      description: ["Подготовь двенадцать секций стенки из каменных кирпичей для ограды вокруг топок."]
-      x: 7.090d
-      y: 2.352d
-      shape: "circle"
-      size: 0.910d
-      dependencies: ["4C6B0773BAFCA4A9"]
-      optional: true
-      tasks: [{
-        id: "4A4B20BC1ED6559F"
-        type: "item"
-        item: "minecraft:stone_brick_wall"
-        count: 12L
-      }]
-      rewards: [{
-        id: "42D32B67821B97DE"
-        type: "item"
-        item: "gtceu:gregsingularity_abrasive_paste"
-        count: 2
-      }]
-    }
+      id: "45F70250B4A9AFC1",
+      title: "Кирпичная ограда горячего участка",
+      description: ["{gs.q.a7b5ad2fecb4e3}"],
+      x: 7.09,
+      y: 2.352,
+      shape: "circle",
+      size: 0.91,
+      optional: true,
+      dependencies: ["4C6B0773BAFCA4A9"],
+      tasks: [
+        {
+          id: "4A4B20BC1ED6559F",
+          type: "item",
+          item: "minecraft:stone_brick_wall",
+          count: 12
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 5,
+          id: "42D32B67821B97DE"
+        }
+      ]
+    },
     {
-      id: "419F9409ECDF7E20"
-      title: "Остекление двух рабочих постов"
-      description: ["Раскрои стекло на двенадцать панелей. Часть пойдёт на колбы, остальное оставь для остекления."]
-      x: 3.710d
-      y: 4.536d
-      shape: "circle"
-      size: 0.910d
-      dependencies: ["4B29F52E5A6FAD55","44FCB127F66F0B21","4430AD5B6F8B697E"]
-      optional: true
-      tasks: [{
-        id: "488B482C9C0E4529"
-        type: "item"
-        item: "minecraft:glass_pane"
-        count: 12L
-      }]
-      rewards: [{
-        id: "4C70C0232AB7E977"
-        type: "item"
-        item: "minecraft:clay_ball"
-        count: 2
-      }]
-    }
+      id: "419F9409ECDF7E20",
+      title: "Остекление двух рабочих постов",
+      description: ["{gs.q.e1bb3dd2ee3629}"],
+      x: 3.71,
+      y: 4.536,
+      shape: "circle",
+      size: 0.91,
+      optional: true,
+      dependencies: ["4B29F52E5A6FAD55", "44FCB127F66F0B21", "4430AD5B6F8B697E"],
+      tasks: [
+        {
+          id: "488B482C9C0E4529",
+          type: "item",
+          item: "minecraft:glass_pane",
+          count: 12
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 5,
+          id: "4C70C0232AB7E977"
+        }
+      ]
+    },
     {
-      id: "4D17881871AC97F1"
-      title: "Стекло на ранние корпуса"
-      description: ["Обожги запас из шестнадцати блоков стекла. Из него нарежешь панели для камеры давления и резервуаров."]
-      x: 1.010d
-      y: 6.871d
-      shape: "circle"
-      size: 0.910d
-      dependencies: ["44FCB127F66F0B21","4A840D36716D0603"]
-      optional: true
-      tasks: [{
-        id: "49D74448968D554A"
-        type: "item"
-        item: "minecraft:glass"
-        count: 16L
-      }]
-      rewards: [{
-        id: "44A3E4C6779F6D48"
-        type: "item"
-        item: "gtceu:gregsingularity_washed_fibre"
-        count: 2
-      }]
-    }
+      id: "4D17881871AC97F1",
+      title: "Стекло на ранние корпуса",
+      description: ["{gs.q.b6027d21daefcf}"],
+      x: 1.01,
+      y: 6.871,
+      shape: "circle",
+      size: 0.91,
+      optional: true,
+      dependencies: ["44FCB127F66F0B21", "4A840D36716D0603"],
+      tasks: [
+        {
+          id: "49D74448968D554A",
+          type: "item",
+          item: "minecraft:glass",
+          count: 16
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 5,
+          id: "44A3E4C6779F6D48"
+        }
+      ]
+    },
     {
-      id: "45527D4D23EF5B40"
-      title: "Глубинный сланец на настил шахты"
-      description: ["Вырежи шестнадцать плит из колотого глубинного сланца для сухого настила у забоя."]
-      x: 4.390d
-      y: 2.864d
-      shape: "circle"
-      size: 0.910d
-      dependencies: ["4B27230AE538F79F","4F7D5CE189689B06"]
-      optional: true
-      tasks: [{
-        id: "4713B7AD1E5A6850"
-        type: "item"
-        item: "minecraft:cobbled_deepslate_slab"
-        count: 16L
-      }]
-      rewards: [{
-        id: "410D82DC8CA67D61"
-        type: "item"
-        item: "gtceu:gregsingularity_sand_temper"
-        count: 2
-      }]
-    }
+      id: "45527D4D23EF5B40",
+      title: "Глубинный сланец на настил шахты",
+      description: ["{gs.q.a8feac26f3108d}"],
+      x: 4.39,
+      y: 2.864,
+      shape: "circle",
+      size: 0.91,
+      optional: true,
+      dependencies: ["4B27230AE538F79F", "4F7D5CE189689B06"],
+      tasks: [
+        {
+          id: "4713B7AD1E5A6850",
+          type: "item",
+          item: "minecraft:cobbled_deepslate_slab",
+          count: 16
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 5,
+          id: "410D82DC8CA67D61"
+        }
+      ]
+    },
     {
-      id: "4B12FABBDA1F50EE"
-      title: "Каменные кирпичи под второй станок"
-      description: ["Подготовь двадцать четыре каменных кирпича. Отложи три на второй камнерез, остальное используй под станину и пол."]
-      x: 3.710d
-      y: -3.385d
-      shape: "circle"
-      size: 0.910d
-      dependencies: ["47114A2B1220EEED","4B27230AE538F79F"]
-      optional: true
-      tasks: [{
-        id: "413AB1CAFAC70F05"
-        type: "item"
-        item: "minecraft:stone_bricks"
-        count: 24L
-      }]
-      rewards: [{
-        id: "4329F58AAA979042"
-        type: "item"
-        item: "gtceu:gregsingularity_washed_fibre"
-        count: 2
-      }]
+      id: "4B12FABBDA1F50EE",
+      title: "Каменные кирпичи под второй станок",
+      description: ["{gs.q.9c4864bd3212d4}"],
+      x: 3.71,
+      y: -3.385,
+      shape: "circle",
+      size: 0.91,
+      optional: true,
+      dependencies: ["47114A2B1220EEED", "4B27230AE538F79F"],
+      tasks: [
+        {
+          id: "413AB1CAFAC70F05",
+          type: "item",
+          item: "minecraft:stone_bricks",
+          count: 24
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 5,
+          id: "4329F58AAA979042"
+        }
+      ]
+    },
+    {
+      id: "48E86DD022D1A61B",
+      title: "Плитка для цеха",
+      description: ["{gs.q.f88a79110e6c14}"],
+      x: -0.989,
+      y: -3.11,
+      shape: "circle",
+      size: 1,
+      optional: true,
+      dependencies: ["47114A2B1220EEED"],
+      tasks: [
+        {
+          type: "item",
+          item: "xtonesreworked:xtone_tile",
+          count: 8,
+          id: "44932D383A6C7672"
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 5,
+          id: "480300C031974090"
+        }
+      ]
     }
   ]
 }

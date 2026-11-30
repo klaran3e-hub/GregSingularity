@@ -1,2973 +1,3627 @@
 {
-  default_hide_dependency_lines: true
-  default_quest_shape: ""
-  filename: "start"
-  group: "49C57C767912BC15"
-  icon: "gtceu:bronze_ingot"
-  title: "Начало"
-  id: "422E3E124BC80F8F"
-  order_index: 0
-  quest_links: []
-  images: [{
-    image: "kubejs:textures/quests/web/start.png"
-    x: 0.0d
-    y: 0.0d
-    width: 66.889d
-    height: 29.426d
-    order: -1
-  }]
+  default_hide_dependency_lines: true,
+  default_quest_shape: "",
+  filename: "start",
+  group: "49C57C767912BC15",
+  icon: "gtceu:bronze_ingot",
+  title: "Начало",
+  id: "422E3E124BC80F8F",
+  order_index: 0,
+  quest_links: [],
+  images: [
+    {
+      image: "kubejs:textures/quests/web/start.png",
+      x: 0,
+      y: 0,
+      width: 66.889,
+      height: 29.426,
+      order: -1
+    }
+  ],
   quests: [
     {
-      id: "48E2C67CD23B90EC"
-      title: "Ручной разбор гравия"
-      description: ["Собери четыре блока гравия. В сетке 2×2 из них можно сделать один кремень."]
-      x: -26.482d
-      y: -1.805d
-      shape: "circle"
-      size: 1.090d
-      tasks: [{
-        id: "4E478691422BC7F7"
-        type: "item"
-        item: "minecraft:gravel"
-        count: 4L
-      }]
-      rewards: [{
-        id: "48542B1F9BE9ECBE"
-        type: "item"
-        item: "minecraft:stick"
-        count: 2
-      }]
-    }
-    {
-      id: "4B20DED2EAABC731"
-      title: "Сортировка кремня"
-      description: ["Два кремня пойдут на раскол. Ещё один нужен для обуха ножа."]
-      x: -25.537d
-      y: 3.575d
-      shape: "circle"
-      size: 1.090d
-      dependencies: ["48E2C67CD23B90EC"]
-      tasks: [{
-        id: "415E39BC957F1B56"
-        type: "item"
-        item: "minecraft:flint"
-        count: 3L
-      }]
-      rewards: [{
-        id: "406530045DE8CE13"
-        type: "item"
-        item: "minecraft:gravel"
-        count: 3
-      }]
-    }
-    {
-      id: "482E3615721F6FA1"
-      title: "Сухие ветви"
-      description: ["Палки можно добыть из листвы, сухих кустов или собрать из двух саженцев."]
-      x: -26.482d
-      y: -0.250d
-      shape: "circle"
-      size: 1.090d
-      tasks: [{
-        id: "4BFD45FDC59C703A"
-        type: "item"
-        item: "minecraft:stick"
-        count: 4L
-      }]
-      rewards: [{
-        id: "45F992E8D5510DFF"
-        type: "item"
-        item: "gtceu:gregsingularity_plant_fibre"
-        count: 2
-      }]
-    }
-    {
-      id: "40F255BBE540EBE8"
-      title: "Волокно с берега"
-      description: ["Собери волокно с травы и папоротника. Когда сделаешь нож, режь им тростник, пшеницу или ламинарию."]
-      x: -26.482d
-      y: 1.385d
-      shape: "circle"
-      size: 1.090d
-      tasks: [{
-        id: "4A9008CA8FCEC803"
-        type: "item"
-        item: "gtceu:gregsingularity_plant_fibre"
-        count: 4L
-      }]
-      rewards: [{
-        id: "4F3A1A3F896702E4"
-        type: "item"
-        item: "minecraft:gravel"
-        count: 2
-      }]
-    }
-    {
-      id: "4DD5BD0433FCD2A5"
-      title: "Удар по ядрищу"
-      description: ["Ударь по надсечённому кремню гравием. Полученный скол пригодится для кромки."]
-      x: -21.606d
-      y: 5.107d
-      shape: "circle"
-      size: 1.090d
-      dependencies: ["41D5FD6AEF129AB6"]
-      tasks: [{
-        id: "48331B0256C31FFC"
-        type: "item"
-        item: "gtceu:gregsingularity_flint_shard"
-      }]
-      rewards: [{
-        id: "4E133A7B888243F2"
-        type: "item"
-        item: "minecraft:gravel"
-        count: 3
-      }]
-    }
-    {
-      id: "435AD3172CD57ED7"
-      title: "Кремнёвый нож GregTech"
-      description: ["Привяжи притёртую кромку к палке шнуром и промытым волокном. Все четыре детали помещаются в инвентаре."]
-      x: -18.694d
-      y: 0.000d
-      shape: "circle"
-      size: 1.550d
-      dependencies: ["41F66A28E5BDAF87","44F44EB6168E16BC","482E3615721F6FA1"]
-      tasks: [{
-        id: "4634637C21BD62D6"
-        type: "item"
-        item: "gtceu:flint_knife"
-      }]
-      rewards: [{
-        id: "4BF6FD8F9737ED5D"
-        type: "item"
-        item: "minecraft:stick"
-        count: 3
-      }]
-    }
-    {
-      id: "47A521E814192495"
-      title: "Вычесать волокно"
-      description: ["Разотри вымоченную связку гравием. Из каждой выходят два промытых волокна."]
-      x: -21.606d
-      y: -0.291d
-      shape: "circle"
-      size: 1.090d
-      dependencies: ["4A7E903063416278","48E2C67CD23B90EC"]
-      tasks: [{
-        id: "4B0E55C7508FD0B7"
-        type: "item"
-        item: "gtceu:gregsingularity_washed_fibre"
-        count: 4L
-      }]
-      rewards: [{
-        id: "453B4F1BEEBDAFBB"
-        type: "item"
-        item: "minecraft:gravel"
-        count: 3
-      }]
-    }
-    {
-      id: "44F44EB6168E16BC"
-      title: "Плетение шнура"
-      description: ["На два шнура уйдёт восемь единиц промытого волокна."]
-      x: -19.980d
-      y: -1.196d
-      shape: "circle"
-      size: 1.090d
-      dependencies: ["47A521E814192495"]
-      tasks: [{
-        id: "4A67CB0C7362080C"
-        type: "item"
-        item: "gtceu:gregsingularity_fibre_cord"
-        count: 2L
-      }]
-      rewards: [{
-        id: "46B6BD06B558D32E"
-        type: "item"
-        item: "gtceu:gregsingularity_plant_fibre"
-        count: 3
-      }]
-    }
-    {
-      id: "45D72E4E790DEE89"
-      title: "Вязка креплений"
-      description: ["Два шнура и промытое волокно дают одно крепление. До верстака понадобятся три крепления."]
-      x: -18.354d
-      y: -1.552d
-      shape: "circle"
-      size: 1.090d
-      dependencies: ["44F44EB6168E16BC"]
-      tasks: [{
-        id: "454EDCEE0B9D313A"
-        type: "item"
-        item: "gtceu:gregsingularity_tool_binding"
-      }]
-      rewards: [{
-        id: "4F529E9CC31B0DE8"
-        type: "item"
-        item: "minecraft:gravel"
-        count: 3
-      }]
-    }
-    {
-      id: "468D4C1249381858"
-      title: "Подгонка рукояти"
-      description: ["Пройдись ножом по заготовке с песком и промытым волокном. Гладкая рукоять пойдёт в раму верстака и инструменты."]
-      x: -15.103d
-      y: 2.024d
-      shape: "circle"
-      size: 1.090d
-      dependencies: ["413B19371E52DA4F","47A521E814192495"]
-      tasks: [{
-        id: "4BB890A699E9BBA2"
-        type: "item"
-        item: "gtceu:gregsingularity_tool_handle"
-      }]
-      rewards: [{
-        id: "428DCEAF7588C34C"
-        type: "item"
-        item: "minecraft:stick"
-        count: 3
-      }]
-    }
-    {
-      id: "4A88897457730988"
-      title: "Щепные планки для настила"
-      description: ["На одну щепную планку потрать три ветви. Для настила верстака собери три планки."]
-      x: -16.729d
-      y: 3.130d
-      shape: "circle"
-      size: 1.090d
-      dependencies: ["435AD3172CD57ED7"]
-      tasks: [{
-        id: "4853CE142D46CAFB"
-        type: "item"
-        item: "gtceu:gregsingularity_rough_slat"
-        count: 3L
-      }]
-      rewards: [{
-        id: "46F555ECEDDB1D5A"
-        type: "item"
-        item: "minecraft:gravel"
-        count: 3
-      }]
-    }
-    {
-      id: "4F6874E031173E06"
-      title: "Нагели вместо гвоздей"
-      description: ["Одна ветвь даёт два нагеля. Часть уйдёт на верстак, остальные оставь для инструментов."]
-      x: -16.729d
-      y: 0.955d
-      shape: "circle"
-      size: 1.090d
-      dependencies: ["435AD3172CD57ED7"]
-      tasks: [{
-        id: "41FB353A109ED553"
-        type: "item"
-        item: "gtceu:gregsingularity_wooden_peg"
-        count: 2L
-      }]
-      rewards: [{
-        id: "4569094A9E217C85"
-        type: "item"
-        item: "minecraft:gravel"
-        count: 3
-      }]
-    }
-    {
-      id: "44085C938170158D"
-      title: "Рама верстака"
-      description: ["Собери две рукояти на нагеле и вязаном креплении в сетке 2×2."]
-      x: -13.598d
-      y: -1.011d
-      shape: "circle"
-      size: 1.090d
-      dependencies: ["468D4C1249381858","4F6874E031173E06","45D72E4E790DEE89"]
-      tasks: [{
-        id: "44827133410ED334"
-        type: "item"
-        item: "gtceu:gregsingularity_workbench_frame"
-      }]
-      rewards: [{
-        id: "4BC8ED01DDCA7303"
-        type: "item"
-        item: "minecraft:gravel"
-        count: 3
-      }]
-    }
-    {
-      id: "4E460BDB3A690926"
-      title: "Настил верстака"
-      description: ["Три планки и крепление складываются в инвентаре."]
-      x: -15.103d
-      y: 0.279d
-      shape: "circle"
-      size: 1.090d
-      dependencies: ["4A88897457730988","45D72E4E790DEE89"]
-      tasks: [{
-        id: "42D7CE1F98417DE3"
-        type: "item"
-        item: "gtceu:gregsingularity_workbench_top"
-      }]
-      rewards: [{
-        id: "46FB4E3B8166A527"
-        type: "item"
-        item: "minecraft:stick"
-        count: 3
-      }]
-    }
-    {
-      id: "44E5E24E52DC8208"
-      title: "Первый настоящий верстак"
-      description: ["Соедини столешницу, шип, деревянную раму и вязаное крепление в сетке 2×2."]
-      x: -12.192d
-      y: 2.482d
-      shape: "circle"
-      size: 1.550d
-      dependencies: ["44085C938170158D","4E460BDB3A690926","48A2A3262AA37D5A","45D72E4E790DEE89"]
-      tasks: [{
-        id: "40122659DBC42234"
-        type: "item"
-        item: "minecraft:crafting_table"
-      }]
-      rewards: [{
-        id: "4FE711763A570959"
-        type: "item"
-        item: "gtceu:gregsingularity_washed_fibre"
-        count: 3
-      }]
-    }
-    {
-      id: "42A319164F84D373"
-      title: "Широкая кромка топора"
-      description: ["Подгони три притёртые кромки гравием. Дальше понадобятся рукоять и обвязка."]
-      x: -10.906d
-      y: 1.060d
-      shape: "circle"
-      size: 1.090d
-      dependencies: ["44E5E24E52DC8208","41F66A28E5BDAF87"]
-      tasks: [{
-        id: "47D29C169546DFF6"
-        type: "item"
-        item: "gtceu:gregsingularity_axe_head"
-      }]
-      rewards: [{
-        id: "4811AF725556E909"
-        type: "item"
-        item: "minecraft:gravel"
-        count: 3
-      }]
-    }
-    {
-      id: "48A8D65F2FC16415"
-      title: "Острие первой кирки"
-      description: ["Сложи три притёртые кромки в ряд и подложи гравий под середину."]
-      x: -10.906d
-      y: -1.294d
-      shape: "circle"
-      size: 1.090d
-      dependencies: ["44E5E24E52DC8208","41F66A28E5BDAF87"]
-      tasks: [{
-        id: "475573B68388B0F1"
-        type: "item"
-        item: "gtceu:gregsingularity_pick_head"
-      }]
-      rewards: [{
-        id: "47AE15447B10E40A"
-        type: "item"
-        item: "minecraft:stick"
-        count: 3
-      }]
-    }
-    {
-      id: "469A83EB7EBD443A"
-      title: "Первый топор"
-      description: ["Рукоять фиксируется нагелем и двумя креплениями. Теперь можно валить целые деревья. Присядь, чтобы срубить одно бревно."]
-      x: -9.281d
-      y: 2.147d
-      shape: "circle"
-      size: 1.090d
-      dependencies: ["42A319164F84D373","45D72E4E790DEE89","468D4C1249381858"]
-      tasks: [{
-        id: "4394510C8DD84FBE"
-        type: "item"
-        item: "gtceu:flint_axe"
-      }]
-      rewards: [{
-        id: "48F851E8F04D5B53"
-        type: "item"
-        item: "gtceu:gregsingularity_wooden_peg"
-        count: 3
-      }]
-    }
-    {
-      id: "4606926DBDE39BB8"
-      title: "Первая кирка"
-      description: ["Для камня и первых руд. Возьми сменный инструмент, если идёшь далеко."]
-      x: -9.281d
-      y: 0.508d
-      shape: "circle"
-      size: 1.090d
-      dependencies: ["48A8D65F2FC16415","45D72E4E790DEE89","468D4C1249381858"]
-      tasks: [{
-        id: "4708F09169F32EE7"
-        type: "item"
-        item: "gtceu:flint_pickaxe"
-      }]
-      rewards: [{
-        id: "43221FCC7FE33195"
-        type: "item"
-        item: "gtceu:gregsingularity_plant_fibre"
-        count: 3
-      }]
-    }
-    {
-      id: "4CD088474AE49C19"
-      title: "Кремнёвый молот"
-      description: ["Нужен для дробления руды, ковки и приготовления отощителя."]
-      x: -6.975d
-      y: 0.711d
-      shape: "circle"
-      size: 1.090d
-      dependencies: ["4606926DBDE39BB8","468D4C1249381858"]
-      tasks: [{
-        id: "426904C278E50161"
-        type: "item"
-        item: "gtceu:flint_hammer"
-      }]
-      rewards: [{
-        id: "48702F2FA34D19E7"
-        type: "item"
-        item: "gtceu:gregsingularity_washed_fibre"
-        count: 3
-      }]
-    }
-    {
-      id: "4C7BAE0FB15D57DD"
-      title: "Огневое сверло"
-      description: ["Собери сверло из нагеля, рукояти, планки и двух шнуров. Сверло входит в крафт костра и пилы."]
-      x: -10.906d
-      y: 5.181d
-      shape: "circle"
-      size: 1.090d
-      dependencies: ["44E5E24E52DC8208","44F44EB6168E16BC","468D4C1249381858","4A88897457730988","4F6874E031173E06"]
-      tasks: [{
-        id: "4D638E14F5AF2A5B"
-        type: "item"
-        item: "gtceu:gregsingularity_fire_drill"
-      }]
-      rewards: [{
-        id: "4DA018F408970397"
-        type: "item"
-        item: "minecraft:gravel"
-        count: 3
-      }]
-    }
-    {
-      id: "493BCB782DD7F53E"
-      title: "Столярная вязка"
-      description: ["Подгони доски ножом и скрепи их нагелями, шнуром и креплением. Столярное соединение идёт в мебель и приводы."]
-      x: -7.655d
-      y: -4.113d
-      shape: "circle"
-      size: 1.090d
-      dependencies: ["469A83EB7EBD443A","4F6874E031173E06"]
-      tasks: [{
-        id: "4DEE4724C133E380"
-        type: "item"
-        item: "gtceu:gregsingularity_wooden_joint"
-      }]
-      rewards: [{
-        id: "4C1FE26C0274BA9E"
-        type: "item"
-        item: "minecraft:flint"
-        count: 3
-      }]
-    }
-    {
-      id: "4A09AF0ABA19165C"
-      title: "Сундук без клея"
-      description: ["Сундук требует досок, нагеля и двух вязаных креплений."]
-      x: -6.030d
-      y: -3.973d
-      shape: "circle"
-      size: 1.090d
-      dependencies: ["493BCB782DD7F53E"]
-      tasks: [{
-        id: "4320A67CE51ADE7F"
-        type: "item"
-        item: "minecraft:chest"
-      }]
-      rewards: [{
-        id: "4481193C53110824"
-        type: "item"
-        item: "minecraft:gravel"
-        count: 3
-      }]
-    }
-    {
-      id: "4C5EDD8F82704B98"
-      title: "Бочка на обвязке"
-      description: ["Собери бочку из сундука, обвязки и плит. Рецепт для своей породы дерева посмотри в JEI."]
-      x: -3.724d
-      y: 2.963d
-      shape: "circle"
-      size: 1.090d
-      dependencies: ["4A09AF0ABA19165C"]
-      tasks: [{
-        id: "4CAF2CA02DE973EB"
-        type: "item"
-        item: "minecraft:barrel"
-      }]
-      rewards: [{
-        id: "4D83F517FA9F6775"
-        type: "item"
-        item: "minecraft:flint"
-        count: 3
-      }]
-    }
-    {
-      id: "4F7D5CE189689B06"
-      title: "Лестница к рудной жиле"
-      description: ["Собери восемь секций лестницы перед разведкой под землёй."]
-      x: -15.103d
-      y: -2.377d
-      shape: "circle"
-      size: 1.090d
-      dependencies: ["4F6874E031173E06","44F44EB6168E16BC"]
-      tasks: [{
-        id: "45BA4B297781E0F8"
-        type: "item"
-        item: "minecraft:ladder"
-        count: 8L
-      }]
-      rewards: [{
-        id: "477F56DFCB227D43"
-        type: "item"
-        item: "minecraft:flint"
-        count: 3
-      }]
-    }
-    {
-      id: "42C21930549F51D4"
-      title: "Костёр для обжига"
-      description: ["Брёвна, ветви, сухое волокно и огневое сверло. Поставь костёр рядом с водой."]
-      x: -6.975d
-      y: -0.916d
-      shape: "circle"
-      size: 1.090d
-      dependencies: ["469A83EB7EBD443A","4C7BAE0FB15D57DD"]
-      tasks: [{
-        id: "411B878F36D7B890"
-        type: "item"
-        item: "minecraft:campfire"
-      }]
-      rewards: [{
-        id: "401407FF1026B476"
-        type: "item"
-        item: "gtceu:gregsingularity_wooden_peg"
-        count: 3
-      }]
-    }
-    {
-      id: "42A6109600EE0940"
-      title: "Волокно на растопку и обвязку"
-      description: ["Собери двенадцать единиц растительного волокна. Часть отложи сухой для костра, остальное промой для шнура."]
-      x: -17.144d
-      y: -0.556d
-      shape: "circle"
-      size: 0.910d
-      dependencies: ["40F255BBE540EBE8","435AD3172CD57ED7"]
-      optional: true
-      tasks: [{
-        id: "41F54216DBD491FF"
-        type: "item"
-        item: "gtceu:gregsingularity_plant_fibre"
-        count: 12L
-      }]
-      rewards: [{
-        id: "41761335C4B8140C"
-        type: "item"
-        item: "minecraft:stick"
-        count: 2
-      }]
-    }
-    {
-      id: "466A45812A562432"
-      title: "Гравий на три кремня"
-      description: ["Для трёх гарантированных кремней собери двенадцать блоков гравия. Разложи их в сетке 2×2 тремя порциями."]
-      x: -23.911d
-      y: 4.765d
-      shape: "circle"
-      size: 0.910d
-      dependencies: ["48E2C67CD23B90EC","4B20DED2EAABC731"]
-      optional: true
-      tasks: [{
-        id: "472890B86681DA07"
-        type: "item"
-        item: "minecraft:gravel"
-        count: 12L
-      }]
-      rewards: [{
-        id: "43B5513AB0DB861E"
-        type: "item"
-        item: "minecraft:flint"
-        count: 2
-      }]
-    }
-    {
-      id: "450581277314EBA7"
-      title: "Промытое волокно для шнуров"
-      description: ["Свяжи шестнадцать сырых волокон в восемь связок. Вымочи их у воды, затем прочеши гравием или ножом. Из каждой связки выйдут два промытых волокна."]
-      x: -19.034d
-      y: 4.216d
-      shape: "circle"
-      size: 0.910d
-      dependencies: ["47A521E814192495","44F44EB6168E16BC"]
-      optional: true
-      tasks: [{
-        id: "4A52C1314F91AEB3"
-        type: "item"
-        item: "gtceu:gregsingularity_washed_fibre"
-        count: 16L
-      }]
-      rewards: [{
-        id: "489CDD76D35A21C5"
-        type: "item"
-        item: "gtceu:gregsingularity_plant_fibre"
-        count: 2
-      }]
-    }
-    {
-      id: "42446E81316E9872"
-      title: "Два запасных кремнёвых ножа"
-      description: ["Собери три ножа. Один оставь для распила, два держи у верстака для замены изношенного инструмента."]
-      x: -10.906d
-      y: -3.719d
-      shape: "circle"
-      size: 0.910d
-      dependencies: ["435AD3172CD57ED7","44E5E24E52DC8208"]
-      optional: true
-      tasks: [{
-        id: "48E30C42C05DFD29"
-        type: "item"
-        item: "gtceu:flint_knife"
-        count: 3L
-      }]
-      rewards: [{
-        id: "461D48F0934D56FD"
-        type: "item"
-        item: "gtceu:gregsingularity_washed_fibre"
-        count: 2
-      }]
-    }
-    {
-      id: "4D8CA3BD8D5AB414"
-      title: "Нагели для столярного поста"
-      description: ["Нарежь шестнадцать нагелей из восьми палок. Держи их у верстака вместе с досками и шнуром."]
-      x: -6.030d
-      y: -7.592d
-      shape: "circle"
-      size: 0.910d
-      dependencies: ["4F6874E031173E06","493BCB782DD7F53E"]
-      optional: true
-      tasks: [{
-        id: "423A080555805BC1"
-        type: "item"
-        item: "gtceu:gregsingularity_wooden_peg"
-        count: 16L
-      }]
-      rewards: [{
-        id: "4D29EB65F0642DC3"
-        type: "item"
-        item: "minecraft:gravel"
-        count: 2
-      }]
-    }
-    {
-      id: "48DB42526D304B21"
-      title: "Соединения для деревянной оснастки"
-      description: ["Для операции «Соединения для деревянной оснастки» понадобятся «доски подходящей породы», «Деревянный нагель», «нож GregTech». Подготовь комплект по рецепту."]
-      x: -4.404d
-      y: -9.649d
-      shape: "circle"
-      size: 0.910d
-      dependencies: ["493BCB782DD7F53E","4D8CA3BD8D5AB414"]
-      optional: true
-      tasks: [{
-        id: "419B4BCCF67D7A5F"
-        type: "item"
-        item: "gtceu:gregsingularity_wooden_joint"
-        count: 12L
-      }]
-      rewards: [{
-        id: "49452A944CCCDAD6"
-        type: "item"
-        item: "gtceu:gregsingularity_plant_fibre"
-        count: 2
-      }]
-    }
-    {
-      id: "42D4ED31B2F13D53"
-      title: "Крепления для сменных инструментов"
-      description: ["Сплети восемь креплений. На два сменных топора и две кирки уйдёт по два крепления на инструмент."]
-      x: -7.655d
-      y: 3.903d
-      shape: "circle"
-      size: 0.910d
-      dependencies: ["45D72E4E790DEE89","469A83EB7EBD443A","4606926DBDE39BB8"]
-      optional: true
-      tasks: [{
-        id: "42B25DD8A7F31FD3"
-        type: "item"
-        item: "gtceu:gregsingularity_tool_binding"
-        count: 8L
-      }]
-      rewards: [{
-        id: "4C3A277645E461EF"
-        type: "item"
-        item: "minecraft:flint"
-        count: 2
-      }]
-    }
-    {
-      id: "44D8067DAC9CEEEF"
-      title: "Рукояти на два комплекта инструмента"
-      description: ["Подгони шесть рукоятей. Отложи их для кирок, топоров, молота и следующего огневого сверла."]
-      x: -6.030d
-      y: 4.951d
-      shape: "circle"
-      size: 0.910d
-      dependencies: ["468D4C1249381858","4CD088474AE49C19"]
-      optional: true
-      tasks: [{
-        id: "4C47FCD0CF0AD1DE"
-        type: "item"
-        item: "gtceu:gregsingularity_tool_handle"
-        count: 6L
-      }]
-      rewards: [{
-        id: "4CA5840E1329007B"
-        type: "item"
-        item: "minecraft:gravel"
-        count: 2
-      }]
-    }
-    {
-      id: "43D5CB49D7716912"
-      title: "Сундуки у забоя и верстака"
-      description: ["Собери три сундука. Разложи гравий, руду и сменный инструмент по разным местам, чтобы освободить инвентарь."]
-      x: -4.404d
-      y: 4.858d
-      shape: "circle"
-      size: 0.910d
-      dependencies: ["4A09AF0ABA19165C","4F7D5CE189689B06"]
-      optional: true
-      tasks: [{
-        id: "441D97310B96D24A"
-        type: "item"
-        item: "minecraft:chest"
-        count: 3L
-      }]
-      rewards: [{
-        id: "41148C82187A76E8"
-        type: "item"
-        item: "gtceu:gregsingularity_washed_fibre"
-        count: 2
-      }]
-    }
-    {
-      id: "4DC8851E350F826D"
-      title: "Длинный спуск по лестницам"
-      description: ["Возьми двадцать четыре секции лестницы и освещение для вертикального спуска в шахту."]
-      x: -2.778d
-      y: -3.601d
-      shape: "circle"
-      size: 0.910d
-      dependencies: ["4F7D5CE189689B06","44DEA566E88B53D3"]
-      optional: true
-      tasks: [{
-        id: "4BD7870E11C8C473"
-        type: "item"
-        item: "minecraft:ladder"
-        count: 24L
-      }]
-      rewards: [{
-        id: "43CE55125E84B58E"
-        type: "item"
-        item: "minecraft:stick"
-        count: 2
-      }]
-    }
-    {
-      id: "49BB030F23339ABE"
-      title: "Костры под две партии обжига"
-      description: ["Поставь два костра рядом с водой. Разложи сырую футеровку на обоих, чтобы обжигать две загрузки одновременно."]
-      x: 2.098d
-      y: -6.655d
-      shape: "circle"
-      size: 0.910d
-      dependencies: ["42C21930549F51D4","4D561E66A394757B"]
-      optional: true
-      tasks: [{
-        id: "4BD4D425B4336FA1"
-        type: "item"
-        item: "minecraft:campfire"
-        count: 2L
-      }]
-      rewards: [{
-        id: "477934B3BD2BB486"
-        type: "item"
-        item: "gtceu:gregsingularity_washed_fibre"
-        count: 2
-      }]
-    }
-    {
-      id: "41D5FD6AEF129AB6"
-      title: "Надрез на кремне"
-      description: ["Надсеки гравием два кремня. С такого ядрища можно снять острый скол."]
-      x: -23.911d
-      y: 1.661d
-      shape: "circle"
-      size: 1.090d
-      dependencies: ["4B20DED2EAABC731","48E2C67CD23B90EC"]
-      tasks: [{
-        id: "4B347443001D4249"
-        type: "item"
-        item: "gtceu:gregsingularity_scored_flint_core"
-      }]
-      rewards: [{
-        id: "43B89C72613C218B"
-        type: "item"
-        item: "minecraft:flint"
-        count: 3
-      }]
-    }
-    {
-      id: "40F04D5C007A599A"
-      title: "Связка на вымочку"
-      description: ["Свяжи два стебля в пучок. Такими связками удобнее работать у воды."]
-      x: -25.537d
-      y: -4.088d
-      shape: "circle"
-      size: 1.090d
-      dependencies: ["40F255BBE540EBE8"]
-      tasks: [{
-        id: "488B5CCC058906F8"
-        type: "item"
-        item: "gtceu:gregsingularity_retting_bundle"
-      }]
-      rewards: [{
-        id: "44733F9105C4D384"
-        type: "item"
-        item: "gtceu:gregsingularity_plant_fibre"
-        count: 3
-      }]
-    }
-    {
-      id: "4A7E903063416278"
-      title: "Вымоченные стебли"
-      description: ["Возьми связку в руку и нажми по воде. С зажатым Shift можно вымочить до четырёх связок."]
-      x: -23.231d
-      y: -5.193d
-      shape: "circle"
-      size: 1.090d
-      dependencies: ["40F04D5C007A599A"]
-      tasks: [{
-        id: "49A2CB22FBDD21EC"
-        type: "item"
-        item: "gtceu:gregsingularity_retted_bundle"
-      }]
-      rewards: [{
-        id: "4ECD7B33C842B3F1"
-        type: "item"
-        item: "gtceu:gregsingularity_plant_fibre"
-        count: 3
-      }]
-    }
-    {
-      id: "41F66A28E5BDAF87"
-      title: "Кромка под песком"
-      description: ["Притри кремнёвый скол песком и промытым волокном. Теперь он годится на лезвие."]
-      x: -19.980d
-      y: 2.040d
-      shape: "circle"
-      size: 1.090d
-      dependencies: ["4DD5BD0433FCD2A5","47A521E814192495"]
-      tasks: [{
-        id: "4FC87CA5913805DE"
-        type: "item"
-        item: "gtceu:gregsingularity_lapped_edge"
-      }]
-      rewards: [{
-        id: "461D470422BBCA2D"
-        type: "item"
-        item: "gtceu:gregsingularity_plant_fibre"
-        count: 3
-      }]
-    }
-    {
-      id: "413B19371E52DA4F"
-      title: "Зарубка под обвязку"
-      description: ["Ножом заруби две палки. Эту заготовку можно пустить на рукоять или столярный шип."]
-      x: -17.409d
-      y: -3.586d
-      shape: "circle"
-      size: 1.090d
-      dependencies: ["435AD3172CD57ED7","482E3615721F6FA1"]
-      tasks: [{
-        id: "49C40A5A7DFFDDF0"
-        type: "item"
-        item: "gtceu:gregsingularity_haft_blank"
-      }]
-      rewards: [{
-        id: "40971F4B9A144C68"
-        type: "item"
-        item: "minecraft:flint"
-        count: 3
-      }]
-    }
-    {
-      id: "48A2A3262AA37D5A"
-      title: "Расклиненный шип"
-      description: ["Подгони рейку, нагель и заготовку рукояти. Стяни соединение шнуром для верстака."]
-      x: -15.103d
-      y: 3.875d
-      shape: "circle"
-      size: 1.090d
-      dependencies: ["413B19371E52DA4F","4A88897457730988","4F6874E031173E06","44F44EB6168E16BC"]
-      tasks: [{
-        id: "435094CE5C62F11B"
-        type: "item"
-        item: "gtceu:gregsingularity_wedged_tenon"
-      }]
-      rewards: [{
-        id: "4022E4096E7ED7AA"
-        type: "item"
-        item: "gtceu:gregsingularity_plant_fibre"
-        count: 3
-      }]
-    }
-    {
-      id: "4FD71992F8C53B7D"
-      title: "Береговая глина"
-      description: ["Ищи глину на мелководье. Часть уйдёт в футеровку, часть в тигли."]
-      x: -6.975d
-      y: 7.654d
-      shape: "circle"
-      size: 1.090d
-      dependencies: ["4606926DBDE39BB8"]
-      tasks: [{
-        id: "42716A0051F0557E"
-        type: "item"
-        item: "minecraft:clay_ball"
-        count: 16L
-      }]
-      rewards: [{
-        id: "44265D19DAB9331D"
-        type: "item"
-        item: "gtceu:gregsingularity_washed_fibre"
-        count: 3
-      }]
-    }
-    {
-      id: "48F79DB5C825B40D"
-      title: "Песчаный отощитель"
-      description: ["Разотри песок и гравий молотом. Примесь нужна глине."]
-      x: -5.350d
-      y: 0.693d
-      shape: "circle"
-      size: 1.090d
-      dependencies: ["4CD088474AE49C19"]
-      tasks: [{
-        id: "4EBA726B65B55F8A"
-        type: "item"
-        item: "gtceu:gregsingularity_sand_temper"
-        count: 4L
-      }]
-      rewards: [{
-        id: "4898A17534D14474"
-        type: "item"
-        item: "gtceu:gregsingularity_washed_fibre"
-        count: 3
-      }]
-    }
-    {
-      id: "4D561E66A394757B"
-      title: "Сырая футеровка"
-      description: ["Две порции набивной массы, отощитель и промытое волокно дают две заготовки футеровки."]
-      x: 0.473d
-      y: 0.182d
-      shape: "circle"
-      size: 1.090d
-      dependencies: ["47FBC0ADC1036D17","48F79DB5C825B40D","47A521E814192495"]
-      tasks: [{
-        id: "4BEFCCBC24AAF6BC"
-        type: "item"
-        item: "gtceu:gregsingularity_wet_lining"
-        count: 2L
-      }]
-      rewards: [{
-        id: "49A0D816BEC02A6B"
-        type: "item"
-        item: "gtceu:gregsingularity_sand_temper"
-        count: 3
-      }]
-    }
-    {
-      id: "4A969DC8CC61D772"
-      title: "Обжиг футеровки на костре"
-      description: ["Разложи сырые детали по углам костра. Один обжиг занимает 90 секунд. После сборки печи можно обжигать следующую партию в ней. На колосник и первую печь нужны шесть обожжённых деталей."]
-      x: 2.778d
-      y: 1.825d
-      shape: "circle"
-      size: 1.090d
-      dependencies: ["4D561E66A394757B","42C21930549F51D4"]
-      tasks: [{
-        id: "49F401CFCF6D815D"
-        type: "item"
-        item: "gtceu:gregsingularity_fired_lining"
-        count: 2L
-      }]
-      rewards: [{
-        id: "4BAAABB4968B2023"
-        type: "item"
-        item: "gtceu:gregsingularity_washed_fibre"
-        count: 3
-      }]
-    }
-    {
-      id: "42461A09EFC7AF3E"
-      title: "Каменный колосник"
-      description: ["Собери каменное основание с огнеупорными вставками."]
-      x: 3.724d
-      y: -0.042d
-      shape: "circle"
-      size: 1.090d
-      dependencies: ["4A969DC8CC61D772","4CD088474AE49C19"]
-      tasks: [{
-        id: "4C244DD079B325E1"
-        type: "item"
-        item: "gtceu:gregsingularity_kiln_grate"
-      }]
-      rewards: [{
-        id: "4874A9AC0DE7A747"
-        type: "item"
-        item: "gtceu:gregsingularity_fired_lining"
-        count: 3
-      }]
-    }
-    {
-      id: "406FCCBDC3668AE7"
-      title: "Футерованная печь"
-      description: ["Окружи колосник камнем и обожжённой футеровкой."]
-      x: 5.690d
-      y: 0.598d
-      shape: "circle"
-      size: 1.550d
-      dependencies: ["42461A09EFC7AF3E"]
-      tasks: [{
-        id: "40932460D94CE2BB"
-        type: "item"
-        item: "minecraft:furnace"
-      }]
-      rewards: [{
-        id: "4D1074AC717B2DF9"
-        type: "item"
-        item: "gtceu:gregsingularity_sand_temper"
-        count: 3
-      }]
-    }
-    {
-      id: "49F90E9F2AFFA0DD"
-      title: "Углежжение"
-      description: ["Обожги обычные брёвна, например дуб или акацию. Одно бревно даёт один древесный уголь за 40 секунд на костре или 18 секунд в печи. Уголь нужен в шихте и в топке."]
-      x: -5.350d
-      y: -5.403d
-      shape: "circle"
-      size: 1.090d
-      dependencies: ["42C21930549F51D4"]
-      tasks: [{
-        id: "4C56AF75A16C7016"
-        type: "item"
-        item: "minecraft:charcoal"
-        count: 8L
-      }]
-      rewards: [{
-        id: "4815A7531124AA84"
-        type: "item"
-        item: "gtceu:gregsingularity_washed_fibre"
-        count: 3
-      }]
-    }
-    {
-      id: "40E032B0E0192F8D"
-      title: "Мотыга для первого поля"
-      description: ["Собери мотыгу из камня, кремня и деревянной оснастки. Вспаши землю рядом с водой."]
-      x: -10.906d
-      y: 3.673d
-      shape: "circle"
-      size: 0.910d
-      dependencies: ["44E5E24E52DC8208","4DD5BD0433FCD2A5","468D4C1249381858","4F6874E031173E06","45D72E4E790DEE89"]
-      optional: true
-      tasks: [{
-        id: "4CCD982C38DD7107"
-        type: "item"
-        item: "minecraft:stone_hoe"
-      }]
-      rewards: [{
-        id: "4F15601E2239F668"
-        type: "item"
-        item: "gtceu:gregsingularity_washed_fibre"
-        count: 2
-      }]
-    }
-    {
-      id: "43471160A705075D"
-      title: "Зерно на первую муку"
-      description: ["Выращивай пшеницу или разбери снопы из деревни. На одну порцию муки ручного помола идут три колоса."]
-      x: -6.030d
-      y: 6.327d
-      shape: "circle"
-      size: 0.910d
-      dependencies: ["40E032B0E0192F8D","4CD088474AE49C19","42C21930549F51D4"]
-      optional: true
-      tasks: [{
-        id: "43FAC53858F58754"
-        type: "item"
-        item: "minecraft:wheat"
-        count: 6L
-      }]
-      rewards: [{
-        id: "4B43391BF488461A"
-        type: "item"
-        item: "gtceu:gregsingularity_washed_fibre"
-        count: 2
-      }]
-    }
-    {
-      id: "47BE4E43DFD6948E"
-      title: "Первый помол зерна"
-      description: ["Молот размалывает пшеницу в муку грубого помола. Ступка выдаёт вдвое больше муки с той же партии."]
-      x: -3.724d
-      y: -1.896d
-      shape: "circle"
-      size: 0.910d
-      dependencies: ["43471160A705075D"]
-      optional: true
-      tasks: [{
-        id: "4A9EBCB2611466B7"
-        type: "item"
-        item: "gtceu:gregsingularity_coarse_flour"
-        count: 2L
-      }]
-      rewards: [{
-        id: "4B294040925EC588"
-        type: "item"
-        item: "gtceu:gregsingularity_washed_fibre"
-        count: 2
-      }]
-    }
-    {
-      id: "429921730CAD8150"
-      title: "Замес на берегу"
-      description: ["Нажми мукой по воде или замеси её с глиняным ведром воды. Готовое тесто можно испечь на костре."]
-      x: -2.098d
-      y: 7.781d
-      shape: "circle"
-      size: 0.910d
-      dependencies: ["47BE4E43DFD6948E"]
-      optional: true
-      tasks: [{
-        id: "4D46B15D3BCB3197"
-        type: "item"
-        item: "gtceu:gregsingularity_camp_dough"
-        count: 2L
-      }]
-      rewards: [{
-        id: "4B8EB1CDCD803716"
-        type: "item"
-        item: "gtceu:gregsingularity_washed_fibre"
-        count: 2
-      }]
-    }
-    {
-      id: "428EBE4E750FDD6E"
-      title: "Хлеб на костре"
-      description: ["Разложи тесто на костре. Печь и коптильня выпекают быстрее."]
-      x: -0.473d
-      y: 11.091d
-      shape: "circle"
-      size: 0.910d
-      dependencies: ["429921730CAD8150"]
-      optional: true
-      tasks: [{
-        id: "4AB012CD614BA8F0"
-        type: "item"
-        item: "minecraft:bread"
-        count: 2L
-      }]
-      rewards: [{
-        id: "4A02CFD03EAB7409"
-        type: "item"
-        item: "gtceu:gregsingularity_washed_fibre"
-        count: 2
-      }]
-    }
-    {
-      id: "44DEA566E88B53D3"
-      title: "Свет на забое"
-      description: ["Из промытого волокна сделай фитили. Один фитиль идёт на два факела."]
-      x: -4.404d
-      y: -0.723d
-      shape: "circle"
-      size: 1.090d
-      dependencies: ["49F90E9F2AFFA0DD","47A521E814192495"]
-      tasks: [{
-        id: "49AB28EA30C7E58C"
-        type: "item"
-        item: "minecraft:torch"
-        count: 16L
-      }]
-      rewards: [{
-        id: "4A9E055E55E8B260"
-        type: "item"
-        item: "minecraft:charcoal"
-        count: 3
-      }]
-    }
-    {
-      id: "42BA7213D0114741"
-      title: "Тигель перед обжигом"
-      description: ["Утрамбуй набивную массу вокруг отощителя. Такой тигель выдержит прокалку шихты."]
-      x: 6.975d
-      y: 3.186d
-      shape: "circle"
-      size: 1.090d
-      dependencies: ["47FBC0ADC1036D17","48F79DB5C825B40D","406FCCBDC3668AE7"]
-      tasks: [{
-        id: "4165136FCD8A10C7"
-        type: "item"
-        item: "gtceu:gregsingularity_unfired_crucible"
-      }]
-      rewards: [{
-        id: "4561BDF7708083CD"
-        type: "item"
-        item: "gtceu:gregsingularity_washed_fibre"
-        count: 3
-      }]
-    }
-    {
-      id: "4F91B6A200BBB092"
-      title: "Обожжённый тигель"
-      description: ["Обожги сырой тигель в печи. Загрузи шихту в тигель. После отливки забери пустой тигель из выхода горна и используй его снова."]
-      x: 9.281d
-      y: 3.166d
-      shape: "circle"
-      size: 1.090d
-      dependencies: ["42BA7213D0114741"]
-      tasks: [{
-        id: "4A6447836D440DAD"
-        type: "item"
-        item: "gtceu:gregsingularity_fired_crucible"
-      }]
-      rewards: [{
-        id: "4EB163FAD48DBA79"
-        type: "item"
-        item: "gtceu:gregsingularity_fired_lining"
-        count: 3
-      }]
-    }
-    {
-      id: "4772B3A38BB6B7AD"
-      title: "Медь под молотом"
-      description: ["Раздроби молотом одну порцию сырой меди, малахита или халькопирита. Получишь одну порцию медной крупки."]
-      x: -2.163d
-      y: -1.666d
-      shape: "circle"
-      size: 1.090d
-      dependencies: ["4CD088474AE49C19","44DEA566E88B53D3"]
-      tasks: [{
-        id: "4DB2184B3B7FB4CC"
-        type: "item"
-        item: "gtceu:gregsingularity_copper_grit"
-      }]
-      rewards: [{
-        id: "4CED25F27272C6BC"
-        type: "item"
-        item: "minecraft:charcoal"
-        count: 3
-      }]
-    }
-    {
-      id: "41689E048458B753"
-      title: "Первые зёрна меди"
-      description: ["Промой медную крупку в жёлобе у источника воды. Две порции медного концентрата понадобятся для одной бронзовой шихты."]
-      x: -0.473d
-      y: -1.547d
-      shape: "circle"
-      size: 1.090d
-      dependencies: ["482ACD7AFA0225CC","4772B3A38BB6B7AD"]
-      tasks: [{
-        id: "4BADE1FC36E4E4C1"
-        type: "item"
-        item: "gtceu:gregsingularity_washed_copper_grit"
-      }]
-      rewards: [{
-        id: "4C237550B59D8D2B"
-        type: "item"
-        item: "minecraft:charcoal"
-        count: 3
-      }]
-    }
-    {
-      id: "48755B9C008253F9"
-      title: "Склад хвостов"
-      description: ["Восемь промывок дадут восемь единиц хвостов. Приготовь отдельный отсек на складе."]
-      x: 1.153d
-      y: -5.448d
-      shape: "circle"
-      size: 1.090d
-      dependencies: ["41689E048458B753"]
-      tasks: [{
-        id: "4642B78D2C1158A5"
-        type: "item"
-        item: "gtceu:gregsingularity_ore_tailings"
-        count: 8L
-      }]
-      rewards: [{
-        id: "4BF6ED5E6147D639"
-        type: "item"
-        item: "gtceu:gregsingularity_washed_fibre"
-        count: 3
-      }]
-    }
-    {
-      id: "4B77FB5B85B13193"
-      title: "Загрузка медной шихты"
-      description: ["Загрузи в тигель две порции промытой меди и древесный уголь."]
-      x: 10.226d
-      y: -3.719d
-      shape: "circle"
-      size: 1.090d
-      dependencies: ["41689E048458B753","4F91B6A200BBB092","49F90E9F2AFFA0DD"]
-      tasks: [{
-        id: "4551677F1CCA4004"
-        type: "item"
-        item: "gtceu:gregsingularity_copper_charge"
-      }]
-      rewards: [{
-        id: "49A92E71F19F611F"
-        type: "item"
-        item: "minecraft:clay_ball"
-        count: 3
-      }]
-    }
-    {
-      id: "4F970C29ED1DBD0D"
-      title: "Отдельная плавка меди"
-      description: ["Загрузи медную шихту, два древесных угля и обожжённую изложницу. Слиток пригодится для медной полосы."]
-      x: 12.532d
-      y: -4.713d
-      shape: "circle"
-      size: 1.090d
-      dependencies: ["4C519A11EA47D76A","4B77FB5B85B13193","4FD1E01A26A77D90"]
-      tasks: [{
-        id: "423F1B6EAA1061AC"
-        type: "item"
-        item: "minecraft:copper_ingot"
-      }]
-      rewards: [{
-        id: "468C754F06015060"
-        type: "item"
-        item: "gtceu:gregsingularity_fired_lining"
-        count: 3
-      }]
-    }
-    {
-      id: "491D5107B7A6FFCD"
-      title: "Медная лента"
-      description: ["Расплющи медь молотом. Лента нужна для втулок и паровых трубных пакетов."]
-      x: 14.158d
-      y: 0.155d
-      shape: "circle"
-      size: 1.090d
-      dependencies: ["4F970C29ED1DBD0D","4CD088474AE49C19"]
-      tasks: [{
-        id: "4A562A9203AD3BEB"
-        type: "item"
-        item: "gtceu:gregsingularity_copper_strap"
-      }]
-      rewards: [{
-        id: "4F7326CBCFFF9F1E"
-        type: "item"
-        item: "gtceu:gregsingularity_fired_lining"
-        count: 3
-      }]
-    }
-    {
-      id: "49A6215F6D9779DE"
-      title: "Медная кирка"
-      description: ["Собери кирку из меди, двух лент, рукояти и крепления. Она добывает на том же уровне, что кремнёвая, но служит дольше."]
-      x: 15.103d
-      y: 5.450d
-      shape: "circle"
-      size: 0.910d
-      dependencies: ["491D5107B7A6FFCD","468D4C1249381858","45D72E4E790DEE89"]
-      optional: true
-      tasks: [{
-        id: "4B47D6540AFA7F35"
-        type: "item"
-        item: "gtceu:gregsingularity_copper_pickaxe"
-      }]
-      rewards: [{
-        id: "496D8F3703DC01BA"
-        type: "item"
-        item: "minecraft:clay_ball"
-        count: 2
-      }]
-    }
-    {
-      id: "4DEF74EBC1142323"
-      title: "Медный топор"
-      description: ["Посади медное лезвие на рукоять и обожми лентой. Топор быстрее разбирает дерево."]
-      x: 15.103d
-      y: 6.977d
-      shape: "circle"
-      size: 0.910d
-      dependencies: ["491D5107B7A6FFCD","468D4C1249381858","45D72E4E790DEE89"]
-      optional: true
-      tasks: [{
-        id: "4E2171F68BCE335F"
-        type: "item"
-        item: "gtceu:gregsingularity_copper_axe"
-      }]
-      rewards: [{
-        id: "4F7765D5E66B1928"
-        type: "item"
-        item: "gtceu:gregsingularity_fired_lining"
-        count: 2
-      }]
-    }
-    {
-      id: "4E58173EFAB34587"
-      title: "Медный меч"
-      description: ["Соедини две медные заготовки и стяни рукоять двумя лентами."]
-      x: 15.103d
-      y: -4.314d
-      shape: "circle"
-      size: 0.910d
-      dependencies: ["491D5107B7A6FFCD","468D4C1249381858","45D72E4E790DEE89"]
-      optional: true
-      tasks: [{
-        id: "499160655FF52639"
-        type: "item"
-        item: "gtceu:gregsingularity_copper_sword"
-      }]
-      rewards: [{
-        id: "4A7175C48CEC73C0"
-        type: "item"
-        item: "minecraft:clay_ball"
-        count: 2
-      }]
-    }
-    {
-      id: "48D3A2FD3BEB3A7B"
-      title: "Медная мотыга"
-      description: ["Две медные заготовки и лента держат лезвие, пока готовишь грядки."]
-      x: 15.103d
-      y: 8.601d
-      shape: "circle"
-      size: 0.910d
-      dependencies: ["491D5107B7A6FFCD","468D4C1249381858","45D72E4E790DEE89"]
-      optional: true
-      tasks: [{
-        id: "4E6FBAA47F5EDF77"
-        type: "item"
-        item: "gtceu:gregsingularity_copper_hoe"
-      }]
-      rewards: [{
-        id: "4BD20FE59F03F550"
-        type: "item"
-        item: "gtceu:gregsingularity_sand_temper"
-        count: 2
-      }]
-    }
-    {
-      id: "4AD97253EED77884"
-      title: "Медная лопата"
-      description: ["Стяни лопату двумя лентами. Возьми её на добычу глины и гравия."]
-      x: 15.103d
-      y: -6.109d
-      shape: "circle"
-      size: 0.910d
-      dependencies: ["491D5107B7A6FFCD","468D4C1249381858","45D72E4E790DEE89"]
-      optional: true
-      tasks: [{
-        id: "4B2C37A21D6C86F3"
-        type: "item"
-        item: "gtceu:gregsingularity_copper_shovel"
-      }]
-      rewards: [{
-        id: "48B6BE419628114F"
-        type: "item"
-        item: "gtceu:gregsingularity_fired_lining"
-        count: 2
-      }]
-    }
-    {
-      id: "4A76CE357623CA6A"
-      title: "Медный шахтёрский молот"
-      description: ["Собери обух из пяти слитков и стяни его двумя лентами. Молот раскрывает участок 3×3 в плоскости грани, по которой бьёшь."]
-      x: 15.103d
-      y: -2.474d
-      shape: "circle"
-      size: 0.910d
-      dependencies: ["491D5107B7A6FFCD","468D4C1249381858","45D72E4E790DEE89"]
-      optional: true
-      tasks: [{
-        id: "4ADCD005888FC118"
-        type: "item"
-        item: "gtceu:gregsingularity_copper_mining_hammer"
-      }]
-      rewards: [{
-        id: "4A6BEFA763EF90DB"
-        type: "item"
-        item: "gtceu:gregsingularity_sand_temper"
-        count: 2
-      }]
-    }
-    {
-      id: "4D0B250682216FA6"
-      title: "Дробление железа"
-      description: ["Дроби сырое железо, гётит, гематит, лимонит, магнетит или пирит. Одна порция сырья даёт одну порцию крупки."]
-      x: -2.778d
-      y: -5.132d
-      shape: "circle"
-      size: 1.090d
-      dependencies: ["4CD088474AE49C19","44DEA566E88B53D3"]
-      tasks: [{
-        id: "4F86BDD0D80AD14C"
-        type: "item"
-        item: "gtceu:gregsingularity_iron_grit"
-      }]
-      rewards: [{
-        id: "4D0E1986AE0A1676"
-        type: "item"
-        item: "gtceu:gregsingularity_washed_fibre"
-        count: 3
-      }]
-    }
-    {
-      id: "4D89158C3E05A1AF"
-      title: "Железо после промывки"
-      description: ["Пропусти железную крупку через жёлоб. Сохрани хвосты для огнеупорных материалов."]
-      x: -0.473d
-      y: 1.529d
-      shape: "circle"
-      size: 1.090d
-      dependencies: ["482ACD7AFA0225CC","4D0B250682216FA6"]
-      tasks: [{
-        id: "43BCB26697110DA4"
-        type: "item"
-        item: "gtceu:gregsingularity_washed_iron_grit"
-      }]
-      rewards: [{
-        id: "4B72807C0D3664CA"
-        type: "item"
-        item: "gtceu:gregsingularity_washed_fibre"
-        count: 3
-      }]
-    }
-    {
-      id: "4DA08EC148756311"
-      title: "Загрузка железной шихты"
-      description: ["Загрузи две порции промытого железного концентрата в обожжённый тигель. Добавь две порции древесного угля."]
-      x: 15.103d
-      y: 3.669d
-      shape: "circle"
-      size: 1.090d
-      dependencies: ["4D89158C3E05A1AF","4F91B6A200BBB092","49F90E9F2AFFA0DD"]
-      tasks: [{
-        id: "4EFC159DE3AAE5F0"
-        type: "item"
-        item: "gtceu:gregsingularity_iron_charge"
-      }]
-      rewards: [{
-        id: "48F64177760C56D2"
-        type: "item"
-        item: "minecraft:charcoal"
-        count: 3
-      }]
-    }
-    {
-      id: "4883609C0C4D3B4D"
-      title: "Крица из полевого горна"
-      description: ["Восстанови железную шихту в подготовленном горне. Полученную крицу предстоит проковать."]
-      x: 16.729d
-      y: -0.146d
-      shape: "circle"
-      size: 1.090d
-      dependencies: ["4C519A11EA47D76A","4DA08EC148756311","4FD1E01A26A77D90"]
-      tasks: [{
-        id: "499200B2F678E1E9"
-        type: "item"
-        item: "gtceu:gregsingularity_iron_bloom"
-      }]
-      rewards: [{
-        id: "4EB86C61CB4D7DEC"
-        type: "item"
-        item: "gtceu:gregsingularity_sand_temper"
-        count: 3
-      }]
-    }
-    {
-      id: "43C4612F0F6292A1"
-      title: "Ковка железа"
-      description: ["Прокуй крицу с углём и кремнёвым молотом GregTech."]
-      x: 19.034d
-      y: 1.763d
-      shape: "circle"
-      size: 1.090d
-      dependencies: ["4883609C0C4D3B4D"]
-      tasks: [{
-        id: "4FD446A71925F8C4"
-        type: "item"
-        item: "minecraft:iron_ingot"
-      }]
-      rewards: [{
-        id: "4B9116F9B223DB5F"
-        type: "item"
-        item: "minecraft:charcoal"
-        count: 4
-      }]
-    }
-    {
-      id: "4650DF862BB30C74"
-      title: "Ручные заклёпки"
-      description: ["Из одного слитка выкуй две заклёпки. Оставь запас для шарниров, пластин и первых станков."]
-      x: 20.660d
-      y: 0.918d
-      shape: "circle"
-      size: 1.090d
-      dependencies: ["43C4612F0F6292A1"]
-      tasks: [{
-        id: "4C4C53A1F41C5511"
-        type: "item"
-        item: "gtceu:gregsingularity_iron_rivet"
-        count: 2L
-      }]
-      rewards: [{
-        id: "47D4C8676E8BA294"
-        type: "item"
-        item: "gtceu:gregsingularity_fired_lining"
-        count: 3
-      }]
-    }
-    {
-      id: "4F86238C829276F1"
-      title: "Пластина под молотом"
-      description: ["Два слитка на грубую пластину. Стандартные пластины позже даёт пресс."]
-      x: 20.063d
-      y: -5.593d
-      shape: "circle"
-      size: 1.090d
-      dependencies: ["43C4612F0F6292A1"]
-      tasks: [{
-        id: "4A31C9A34FA7CB39"
-        type: "item"
-        item: "gtceu:gregsingularity_hand_forged_plate"
-      }]
-      rewards: [{
-        id: "43FC5C2478387DAB"
-        type: "item"
-        item: "gtceu:gregsingularity_washed_fibre"
-        count: 3
-      }]
-    }
-    {
-      id: "4B60FDD8C3547550"
-      title: "Шарнир для створок"
-      description: ["Две грубые пластины, медная лента, заклёпка и молот."]
-      x: 21.606d
-      y: -3.407d
-      shape: "circle"
-      size: 1.090d
-      dependencies: ["4F86238C829276F1","4650DF862BB30C74","491D5107B7A6FFCD"]
-      tasks: [{
-        id: "4649AFC918FA1796"
-        type: "item"
-        item: "gtceu:gregsingularity_iron_hinge"
-      }]
-      rewards: [{
-        id: "47DA312E3AC606C3"
-        type: "item"
-        item: "minecraft:charcoal"
-        count: 3
-      }]
-    }
-    {
-      id: "43F73BA603870F07"
-      title: "Золото в магнетитовой жиле"
-      description: ["Дроби золотую руду. На мельнице расход руды ниже."]
-      x: -2.098d
-      y: 0.427d
-      shape: "circle"
-      size: 0.910d
-      dependencies: ["4CD088474AE49C19","44DEA566E88B53D3"]
-      optional: true
-      tasks: [{
-        id: "44697E11B83CE130"
-        type: "item"
-        item: "gtceu:gregsingularity_gold_grit"
-      }]
-      rewards: [{
-        id: "4C2B208567AB91B4"
-        type: "item"
-        item: "gtceu:gregsingularity_washed_fibre"
-        count: 2
-      }]
-    }
-    {
-      id: "4ADFA5E49F791B08"
-      title: "Тяжёлый золотой остаток"
-      description: ["Нажми золотой крупкой по жёлобу с водой. Полученный концентрат идёт в отдельную шихту."]
-      x: -0.473d
-      y: -3.111d
-      shape: "circle"
-      size: 0.910d
-      dependencies: ["482ACD7AFA0225CC","43F73BA603870F07"]
-      optional: true
-      tasks: [{
-        id: "4C8DD2C4AB37EAA8"
-        type: "item"
-        item: "gtceu:gregsingularity_washed_gold_grit"
-        count: 3L
-      }]
-      rewards: [{
-        id: "4C8569BD092437D6"
-        type: "item"
-        item: "gtceu:gregsingularity_washed_fibre"
-        count: 2
-      }]
-    }
-    {
-      id: "46B7350592B17877"
-      title: "Золотая шихта"
-      description: ["Возьми две порции промытого золотого концентрата, две порции древесного угля и обожжённый тигель."]
-      x: 10.226d
-      y: 1.978d
-      shape: "circle"
-      size: 0.910d
-      dependencies: ["4ADFA5E49F791B08","4F91B6A200BBB092"]
-      optional: true
-      tasks: [{
-        id: "468DCE8A6DBD570E"
-        type: "item"
-        item: "gtceu:gregsingularity_gold_charge"
-      }]
-      rewards: [{
-        id: "40058ECBFE64FB47"
-        type: "item"
-        item: "minecraft:clay_ball"
-        count: 2
-      }]
-    }
-    {
-      id: "42F0238A60452AA4"
-      title: "Отливка золота"
-      description: ["Восстанови золотую шихту в горне. Забери золотой слиток, а изложницу оставь на следующую партию."]
-      x: 12.284d
-      y: -0.455d
-      shape: "circle"
-      size: 0.910d
-      dependencies: ["4C519A11EA47D76A","46B7350592B17877","4FD1E01A26A77D90"]
-      optional: true
-      tasks: [{
-        id: "4240DB5DD24BF175"
-        type: "item"
-        item: "minecraft:gold_ingot"
-      }]
-      rewards: [{
-        id: "4BE09E82C18DAC5A"
-        type: "item"
-        item: "gtceu:gregsingularity_fired_lining"
-        count: 2
-      }]
-    }
-    {
-      id: "44B1CC4455433EFD"
-      title: "Глина на партию тиглей"
-      description: ["Собери тридцать два комка глины на мелководье. Держи их рядом с запасом песчаного отощителя."]
-      x: 8.601d
-      y: -1.343d
-      shape: "circle"
-      size: 0.910d
-      dependencies: ["4FD71992F8C53B7D","42BA7213D0114741"]
-      optional: true
-      tasks: [{
-        id: "4E8B9A7F4FE9BF53"
-        type: "item"
-        item: "minecraft:clay_ball"
-        count: 32L
-      }]
-      rewards: [{
-        id: "46A9F96378A13FDF"
-        type: "item"
-        item: "gtceu:gregsingularity_washed_fibre"
-        count: 2
-      }]
-    }
-    {
-      id: "40709A14C06A2D5A"
-      title: "Отощитель для печной оснастки"
-      description: ["Разотри песок и гравий молотом. Отложи двенадцать единиц отощителя для футеровки и тиглей."]
-      x: 5.350d
-      y: 4.604d
-      shape: "circle"
-      size: 0.910d
-      dependencies: ["48F79DB5C825B40D","42461A09EFC7AF3E"]
-      optional: true
-      tasks: [{
-        id: "4CCAB5EB9F55E441"
-        type: "item"
-        item: "gtceu:gregsingularity_sand_temper"
-        count: 12L
-      }]
-      rewards: [{
-        id: "44D070216038414B"
-        type: "item"
-        item: "minecraft:clay_ball"
-        count: 2
-      }]
-    }
-    {
-      id: "474A572C8FC723D8"
-      title: "Обожжённые вкладыши для ремонта"
-      description: ["Обожги восемь деталей футеровки на костре. Отложи партию на дополнительную печь и детали шахтного горна."]
-      x: 6.975d
-      y: 6.354d
-      shape: "circle"
-      size: 0.910d
-      dependencies: ["4A969DC8CC61D772","406FCCBDC3668AE7"]
-      optional: true
-      tasks: [{
-        id: "4EC9F8D56109B91F"
-        type: "item"
-        item: "gtceu:gregsingularity_fired_lining"
-        count: 8L
-      }]
-      rewards: [{
-        id: "4B70C100E55CE26D"
-        type: "item"
-        item: "gtceu:gregsingularity_sand_temper"
-        count: 2
-      }]
-    }
-    {
-      id: "4064C3BCA0E201D0"
-      title: "Тигли под шесть ручных плавок"
-      description: ["Обожги шесть сырцов тиглей. Пустые тигли возвращаются после отливки. Несколько тиглей позволят приготовить следующую партию заранее."]
-      x: 16.729d
-      y: -1.892d
-      shape: "circle"
-      size: 0.910d
-      dependencies: ["4F91B6A200BBB092","4B77FB5B85B13193","4DA08EC148756311"]
-      optional: true
-      tasks: [{
-        id: "43A5FF100BC7AF22"
-        type: "item"
-        item: "gtceu:gregsingularity_fired_crucible"
-        count: 6L
-      }]
-      rewards: [{
-        id: "42032B453BF266B7"
-        type: "item"
-        item: "gtceu:gregsingularity_washed_fibre"
-        count: 2
-      }]
-    }
-    {
-      id: "40B14F684A305378"
-      title: "Древесный уголь для шихты и печи"
-      description: ["Обожги брёвна и сложи тридцать два куска угля. Часть пойдёт в шихту, остальное оставь у топки."]
-      x: 13.478d
-      y: 3.962d
-      shape: "circle"
-      size: 0.910d
-      dependencies: ["49F90E9F2AFFA0DD","4F970C29ED1DBD0D"]
-      optional: true
-      tasks: [{
-        id: "441C04044AB7F6AB"
-        type: "item"
-        item: "minecraft:charcoal"
-        count: 32L
-      }]
-      rewards: [{
-        id: "4B8DD549D088723E"
-        type: "item"
-        item: "gtceu:gregsingularity_fired_lining"
-        count: 2
-      }]
-    }
-    {
-      id: "4EC650742980202D"
-      title: "Концентрат на пять медных плавок"
-      description: ["Промой дроблёную медь. Отмеряй по две порции концентрата на тигель."]
-      x: 12.113d
-      y: -1.921d
-      shape: "circle"
-      size: 0.910d
-      dependencies: ["41689E048458B753","4B77FB5B85B13193"]
-      optional: true
-      tasks: [{
-        id: "4F66A7C21C9BC527"
-        type: "item"
-        item: "gtceu:gregsingularity_washed_copper_grit"
-        count: 10L
-      }]
-      rewards: [{
-        id: "46F9883E264CAB76"
-        type: "item"
-        item: "minecraft:charcoal"
-        count: 2
-      }]
-    }
-    {
-      id: "4989FA82BE9BBF8D"
-      title: "Партия железных криц под молот"
-      description: ["Обожги четыре загрузки железной шихты. Крицы отправь на ковку с углём и кремнёвым молотом GregTech."]
-      x: 19.980d
-      y: -2.297d
-      shape: "circle"
-      size: 0.910d
-      dependencies: ["4883609C0C4D3B4D","43C4612F0F6292A1"]
-      optional: true
-      tasks: [{
-        id: "4C79627C89678C97"
-        type: "item"
-        item: "gtceu:gregsingularity_iron_bloom"
-        count: 4L
-      }]
-      rewards: [{
-        id: "44AA00C271A25626"
-        type: "item"
-        item: "gtceu:gregsingularity_fired_lining"
-        count: 2
-      }]
-    }
-    {
-      id: "4236558E0C959DD2"
-      title: "Грубые листы для зубьев пилы"
-      description: ["Прокуй шесть грубых листов из железных слитков. Держи их вместе с заклёпками у места сборки полотна."]
-      x: 23.231d
-      y: -8.539d
-      shape: "circle"
-      size: 0.910d
-      dependencies: ["4F86238C829276F1","4C867C6D96BA473A"]
-      optional: true
-      tasks: [{
-        id: "491567A7A13CB32F"
-        type: "item"
-        item: "gtceu:gregsingularity_hand_forged_plate"
-        count: 6L
-      }]
-      rewards: [{
-        id: "4255A0B4EC351F67"
-        type: "item"
-        item: "minecraft:charcoal"
-        count: 2
-      }]
-    }
-    {
-      id: "471D9BBD22EBD8D8"
-      title: "Запас железных заклёпок"
-      description: ["Выкуй двенадцать заклёпок из шести слитков. Отложи часть на железные шарниры и пилу."]
-      x: 23.231d
-      y: -1.201d
-      shape: "circle"
-      size: 0.910d
-      dependencies: ["4650DF862BB30C74","4B60FDD8C3547550"]
-      optional: true
-      tasks: [{
-        id: "47B83C0C176A40F8"
-        type: "item"
-        item: "gtceu:gregsingularity_iron_rivet"
-        count: 12L
-      }]
-      rewards: [{
-        id: "4B59063D4DF9AA44"
-        type: "item"
-        item: "gtceu:gregsingularity_washed_fibre"
-        count: 2
-      }]
-    }
-    {
-      id: "42B7165513418E0A"
-      title: "Кованые ленты для печных узлов"
-      description: ["Для операции «Кованые ленты для печных узлов» понадобятся «медный слиток», «крафтовый молот GregTech». Подготовь комплект по рецепту."]
-      x: 17.409d
-      y: 5.375d
-      shape: "circle"
-      size: 0.910d
-      dependencies: ["491D5107B7A6FFCD","4DA08EC148756311","427909B3358090BF"]
-      optional: true
-      tasks: [{
-        id: "49593F27D6483BAE"
-        type: "item"
-        item: "gtceu:gregsingularity_copper_strap"
-        count: 8L
-      }]
-      rewards: [{
-        id: "437B429D81176112"
-        type: "item"
-        item: "minecraft:clay_ball"
-        count: 2
-      }]
-    }
-    {
-      id: "41EEF99E3DB32CC9"
-      title: "Золото для точёных контактов"
-      description: ["Выдели четыре золотых слитка для контактных заготовок. Для серийной плавки возвращай пустой тигель в подготовку шихты."]
-      x: 13.478d
-      y: -8.081d
-      shape: "circle"
-      size: 0.910d
-      dependencies: ["42F0238A60452AA4"]
-      optional: true
-      tasks: [{
-        id: "49CDF0AFDE6446B9"
-        type: "item"
-        item: "minecraft:gold_ingot"
-        count: 4L
-      }]
-      rewards: [{
-        id: "4310C129048E06BD"
-        type: "item"
-        item: "gtceu:gregsingularity_fired_lining"
-        count: 2
-      }]
-    }
-    {
-      id: "486E81E7FEAF809D"
-      title: "Отмучивание глины"
-      description: ["Промой глиняные комки в воде. Несколько лепёшек отложи сырыми для замеса."]
-      x: -5.350d
-      y: 3.613d
-      shape: "circle"
-      size: 1.090d
-      dependencies: ["4FD71992F8C53B7D"]
-      tasks: [{
-        id: "4F09BFB1E3DED9DF"
-        type: "item"
-        item: "gtceu:gregsingularity_clay_slip_cake"
-        count: 2L
-      }]
-      rewards: [{
-        id: "41C3380B6F6D0766"
-        type: "item"
-        item: "gtceu:gregsingularity_washed_fibre"
-        count: 3
-      }]
-    }
-    {
-      id: "4FD3C364ACEF40D7"
-      title: "Черепок для шамота"
-      description: ["Обожги на костре одну глиняную лепёшку. Её можно раздробить в наполнитель."]
-      x: -3.724d
-      y: 1.313d
-      shape: "circle"
-      size: 1.090d
-      dependencies: ["486E81E7FEAF809D","42C21930549F51D4"]
-      tasks: [{
-        id: "4A6D34E3B1B7EB92"
-        type: "item"
-        item: "gtceu:gregsingularity_kiln_biscuit"
-      }]
-      rewards: [{
-        id: "4A18876AEF8881C9"
-        type: "item"
-        item: "minecraft:clay_ball"
-        count: 3
-      }]
-    }
-    {
-      id: "42D0986EF4F7C94E"
-      title: "Зерно шамота"
-      description: ["Молот даёт две порции шамота с черепка. Кремнёвая ступка даёт четыре."]
-      x: -2.098d
-      y: 4.795d
-      shape: "circle"
-      size: 1.090d
-      dependencies: ["4FD3C364ACEF40D7","4CD088474AE49C19"]
-      tasks: [{
-        id: "4593D41DA7B27E55"
-        type: "item"
-        item: "gtceu:gregsingularity_chamotte"
-        count: 2L
-      }]
-      rewards: [{
-        id: "498D8526DB18A191"
-        type: "item"
-        item: "minecraft:clay_ball"
-        count: 3
-      }]
-    }
-    {
-      id: "47FBC0ADC1036D17"
-      title: "Набивка огнеупора"
-      description: ["Замеси шамот, отощитель и две глиняные лепёшки. Из трёх порций массы можно формовать детали."]
-      x: -0.473d
-      y: 3.485d
-      shape: "circle"
-      size: 1.090d
-      dependencies: ["42D0986EF4F7C94E","48F79DB5C825B40D","486E81E7FEAF809D"]
-      tasks: [{
-        id: "4BE81FD7D607F295"
-        type: "item"
-        item: "gtceu:gregsingularity_ramming_mix"
-        count: 3L
-      }]
-      rewards: [{
-        id: "4C5BB29F8C82B758"
-        type: "item"
-        item: "minecraft:clay_ball"
-        count: 3
-      }]
-    }
-    {
-      id: "489C435767950A4A"
-      title: "Канал для дутья"
-      description: ["Обложи деревянный нагель набивной массой. Он задаст канал фурмы."]
-      x: 1.153d
-      y: 4.779d
-      shape: "circle"
-      size: 1.090d
-      dependencies: ["47FBC0ADC1036D17","4F6874E031173E06"]
-      tasks: [{
-        id: "4DC17BF4CD2217DE"
-        type: "item"
-        item: "gtceu:gregsingularity_green_tuyere"
-      }]
-      rewards: [{
-        id: "49CEB0192BCE325D"
-        type: "item"
-        item: "gtceu:gregsingularity_sand_temper"
-        count: 3
-      }]
-    }
-    {
-      id: "4BFC2689B5584A03"
-      title: "Обжиг фурмы"
-      description: ["Обожги сырую фурму в печи. Для контроллера и перехода шахты понадобятся две."]
-      x: 6.975d
-      y: -1.851d
-      shape: "circle"
-      size: 1.090d
-      dependencies: ["489C435767950A4A","406FCCBDC3668AE7"]
-      tasks: [{
-        id: "4C2ED1B61EFDBA7E"
-        type: "item"
-        item: "gtceu:gregsingularity_fired_tuyere"
-      }]
-      rewards: [{
-        id: "435D3FB7B583C4D7"
-        type: "item"
-        item: "gtceu:gregsingularity_sand_temper"
-        count: 3
-      }]
-    }
-    {
-      id: "444779701F1F7683"
-      title: "Отпечаток под слиток"
-      description: ["Обожжённый черепок удержит стенки сырой изложницы. Обложи его четырьмя порциями набивной массы."]
-      x: 1.153d
-      y: -1.310d
-      shape: "circle"
-      size: 1.090d
-      dependencies: ["47FBC0ADC1036D17","4FD3C364ACEF40D7"]
-      tasks: [{
-        id: "49C41A982D2629C0"
-        type: "item"
-        item: "gtceu:gregsingularity_green_ingot_mould"
-      }]
-      rewards: [{
-        id: "4E57C7F9C5BDCB27"
-        type: "item"
-        item: "gtceu:gregsingularity_washed_fibre"
-        count: 3
-      }]
-    }
-    {
-      id: "4FD1E01A26A77D90"
-      title: "Две изложницы"
-      description: ["Обожги две формы. Одну заберёт рецепт литейной чаши, вторую поставишь в горн."]
-      x: 7.655d
-      y: -0.128d
-      shape: "circle"
-      size: 1.090d
-      dependencies: ["444779701F1F7683","406FCCBDC3668AE7"]
-      tasks: [{
-        id: "4D2FFA77CBBA1062"
-        type: "item"
-        item: "gtceu:gregsingularity_ingot_mould"
-        count: 2L
-      }]
-      rewards: [{
-        id: "47193E482924A427"
-        type: "item"
-        item: "gtceu:gregsingularity_washed_fibre"
-        count: 3
-      }]
-    }
-    {
-      id: "4E67249290D79101"
-      title: "Мехи у топки"
-      description: ["Собери мехи из реек, нагелей, обвязки и волокна. Фурма соединит их с топкой."]
-      x: -6.030d
-      y: 2.090d
-      shape: "circle"
-      size: 1.090d
-      dependencies: ["493BCB782DD7F53E","45D72E4E790DEE89","4A88897457730988","44F44EB6168E16BC"]
-      tasks: [{
-        id: "47BB1BCCFFCAB9A1"
-        type: "item"
-        item: "gtceu:gregsingularity_hearth_bellows"
-      }]
-      rewards: [{
-        id: "4D54DF143E1056A7"
-        type: "item"
-        item: "gtceu:gregsingularity_washed_fibre"
-        count: 3
-      }]
-    }
-    {
-      id: "43B6BE56116512A7"
-      title: "Огнеупорная кладка горна"
-      description: ["Обожги блоки глины в терракоту. Два блока терракоты и футеровка дают шесть блоков кладки. Подготовь три партии: одиннадцать блоков пойдут в стены, ещё четыре в фасонные детали."]
-      x: 6.975d
-      y: -3.567d
-      shape: "circle"
-      size: 1.090d
-      dependencies: ["4A969DC8CC61D772","406FCCBDC3668AE7"]
-      tasks: [{
-        id: "4265F8F6C0DA4D90"
-        type: "item"
-        item: "gtceu:gregsingularity_bloomery_masonry"
-        count: 15L
-      }]
-      rewards: [{
-        id: "48500DE685ED97DA"
-        type: "item"
-        item: "minecraft:clay_ball"
-        count: 3
-      }]
-    }
-    {
-      id: "4865C2481A547F87"
-      title: "Переход на узкую шахту"
-      description: ["Соедини два блока кладки с обожжённой фурмой. Переход ставится над пустым центром камеры."]
-      x: 8.601d
-      y: -5.349d
-      shape: "circle"
-      size: 1.090d
-      dependencies: ["43B6BE56116512A7","4BFC2689B5584A03"]
-      tasks: [{
-        id: "446B785323859FA2"
-        type: "item"
-        item: "gtceu:gregsingularity_bloomery_shoulder"
-      }]
-      rewards: [{
-        id: "4447DC74201A2D2E"
-        type: "item"
-        item: "gtceu:gregsingularity_sand_temper"
-        count: 3
-      }]
-    }
-    {
-      id: "44E632567E0C43AF"
-      title: "Верхний венец"
-      description: ["Собери венец из кладки, черепка и шамота. Он завершает шахту на пятом слое."]
-      x: 8.601d
-      y: 1.549d
-      shape: "circle"
-      size: 1.090d
-      dependencies: ["43B6BE56116512A7","42D0986EF4F7C94E","4FD3C364ACEF40D7"]
-      tasks: [{
-        id: "44D0F0BC1BAFC0D1"
-        type: "item"
-        item: "gtceu:gregsingularity_bloomery_stack"
-      }]
-      rewards: [{
-        id: "49CD7C1271007E5B"
-        type: "item"
-        item: "gtceu:gregsingularity_washed_fibre"
-        count: 3
-      }]
-    }
-    {
-      id: "4B37485643F4B01A"
-      title: "Чаша у выпускного носка"
-      description: ["Закрепи одну обожжённую изложницу на основании. Установи чашу перед топочным окном."]
-      x: 8.601d
-      y: -7.011d
-      shape: "circle"
-      size: 1.090d
-      dependencies: ["43B6BE56116512A7","4FD1E01A26A77D90"]
-      tasks: [{
-        id: "457013FA74DCE6DA"
-        type: "item"
-        item: "gtceu:gregsingularity_bloomery_casting_basin"
-      }]
-      rewards: [{
-        id: "4E188ACDA82C4D14"
-        type: "item"
-        item: "minecraft:clay_ball"
-        count: 3
-      }]
-    }
-    {
-      id: "4C519A11EA47D76A"
-      title: "Сборка шахтного горна"
-      description: ["Собери горн 3×4 высотой в пять блоков. Контроллер смотрит на чашу. Удерживай W на контроллере для послойного показа."]
-      x: 10.566d
-      y: -1.162d
-      shape: "circle"
-      size: 1.550d
-      dependencies: ["4865C2481A547F87","44E632567E0C43AF","4B37485643F4B01A","4E67249290D79101","406FCCBDC3668AE7","42461A09EFC7AF3E"]
-      tasks: [{
-        id: "4EA7F97C2F0493DB"
-        type: "item"
-        item: "gtceu:field_bloomery"
-      }]
-      rewards: [{
-        id: "4C898FB2B39E9C72"
-        type: "item"
-        item: "gtceu:gregsingularity_washed_fibre"
-        count: 3
-      }]
-    }
-    {
-      id: "427909B3358090BF"
-      title: "Втулка с футеровкой"
-      description: ["Ручная посадка керамики в медную ленту. На один привод пойдёт несколько втулок."]
-      x: 15.783d
-      y: 2.234d
-      shape: "circle"
-      size: 1.090d
-      dependencies: ["491D5107B7A6FFCD","4A969DC8CC61D772","4F6874E031173E06"]
-      tasks: [{
-        id: "41E6C51430CC71A4"
-        type: "item"
-        item: "gtceu:gregsingularity_shaft_bushing"
-      }]
-      rewards: [{
-        id: "4BAF6D68E6F9262E"
-        type: "item"
-        item: "gtceu:gregsingularity_wooden_peg"
-        count: 3
-      }]
-    }
-    {
-      id: "418189C36C86241C"
-      title: "Обод с опорами"
-      description: ["Собери обод из бронзовых пластин, соединений, втулок и шпинделя."]
-      x: 24.857d
-      y: -0.518d
-      shape: "circle"
-      size: 1.090d
-      dependencies: ["4A6B9BD3DB73CDD4","48F933CA7A837F03","493BCB782DD7F53E"]
-      tasks: [{
-        id: "49BBDB442001D280"
-        type: "item"
-        item: "gtceu:gregsingularity_gear_rim"
-      }]
-      rewards: [{
-        id: "4015FDEA66ED8F59"
-        type: "item"
-        item: "gtceu:gregsingularity_shaft_bushing"
-        count: 1
-      }]
-    }
-    {
-      id: "42A3C7AE08EAED9A"
-      title: "Реечное дно для промывки"
-      description: ["Скрепи четыре рейки шнуром и нагелем. Из двух секций соберёшь дно промывочного жёлоба."]
-      x: -15.103d
-      y: -4.216d
-      shape: "circle"
-      size: 1.090d
-      dependencies: ["4A88897457730988","4F6874E031173E06","44F44EB6168E16BC"]
-      tasks: [{
-        id: "46722FD3F90D7E5B"
-        type: "item"
-        item: "gtceu:gregsingularity_wheel_segment"
-        count: 2L
-      }]
-      rewards: [{
-        id: "49B102F23F1DB236"
-        type: "item"
-        item: "gtceu:gregsingularity_wooden_peg"
-        count: 3
-      }]
-    }
-    {
-      id: "4C867C6D96BA473A"
-      title: "Зубья для полотна"
-      description: ["Выкуй зубья на каменном молоте."]
-      x: 22.286d
-      y: -5.148d
-      shape: "circle"
-      size: 1.090d
-      dependencies: ["4F86238C829276F1","4650DF862BB30C74"]
-      tasks: [{
-        id: "410BDCC78A8CD117"
-        type: "item"
-        item: "gtceu:gregsingularity_saw_teeth"
-      }]
-      rewards: [{
-        id: "45F71E9499D012E8"
-        type: "item"
-        item: "gtceu:gregsingularity_copper_strap"
-        count: 1
-      }]
-    }
-    {
-      id: "4CA6ADB18CCFF965"
-      title: "Сборное полотно"
-      description: ["Шесть комплектов зубьев и крепёж собираются в полотно."]
-      x: 23.231d
-      y: 2.639d
-      shape: "circle"
-      size: 1.090d
-      dependencies: ["4C867C6D96BA473A"]
-      tasks: [{
-        id: "44B483EC5F4D9513"
-        type: "item"
-        item: "gtceu:gregsingularity_saw_blade"
-      }]
-      rewards: [{
-        id: "4E372E02819D7573"
-        type: "item"
-        item: "gtceu:gregsingularity_wooden_peg"
-        count: 3
-      }]
-    }
-    {
-      id: "4975F2C8A1CEDA75"
-      title: "Железный лист на подкладке"
-      description: ["На подкладке прокуй молотом два железных слитка в одну пластину GregTech."]
-      x: 23.231d
-      y: 4.514d
-      shape: "circle"
-      size: 1.090d
-      dependencies: ["469A55FCA93CAF3C","43C4612F0F6292A1"]
-      tasks: [{
-        id: "4AE9D6889ACEBC0B"
-        type: "item"
-        item: "gtceu:iron_plate"
-      }]
-      rewards: [{
-        id: "4E0C2A877EAFC2D3"
-        type: "item"
-        item: "minecraft:charcoal"
-        count: 3
-      }]
-    }
-    {
-      id: "4902DE3C92891C55"
-      title: "Железная кирка для глубокой добычи"
-      description: ["Собери кирку из трёх железных листов, двух заклёпок, рукояти и крепления. Возьми её к жиле редстоуна."]
-      x: 24.857d
-      y: -2.150d
-      shape: "circle"
-      size: 1.090d
-      dependencies: ["4975F2C8A1CEDA75","4650DF862BB30C74","468D4C1249381858","45D72E4E790DEE89"]
-      tasks: [{
-        id: "4357330B8C4B8B16"
-        type: "item"
-        item: "minecraft:iron_pickaxe"
-      }]
-      rewards: [{
-        id: "461972BB8568BC7B"
-        type: "item"
-        item: "minecraft:charcoal"
-        count: 3
-      }]
-    }
-    {
-      id: "4CA8AC099D33AB3B"
-      title: "Медная пластина вручную"
-      description: ["Положи два слитка меди на ковочную подкладку и раскатай молотом в одну пластину."]
-      x: 23.231d
-      y: -2.836d
-      shape: "circle"
-      size: 1.090d
-      dependencies: ["469A55FCA93CAF3C","4F970C29ED1DBD0D"]
-      tasks: [{
-        id: "400304C7EFFFE612"
-        type: "item"
-        item: "gtceu:copper_plate"
-      }]
-      rewards: [{
-        id: "45A9314AAD6577EB"
-        type: "item"
-        item: "gtceu:gregsingularity_rough_slat"
-        count: 3
-      }]
-    }
-    {
-      id: "45255327AE91F770"
-      title: "Тканая основа ремня"
-      description: ["Плетёные шнуры и крепления дают четыре основы для одного ремня."]
-      x: -16.729d
-      y: -2.061d
-      shape: "circle"
-      size: 1.090d
-      dependencies: ["45D72E4E790DEE89"]
-      tasks: [{
-        id: "43A2E8E20D95920A"
-        type: "item"
-        item: "gtceu:gregsingularity_woven_drive_belt"
-        count: 4L
-      }]
-      rewards: [{
-        id: "4D97158D05E37C62"
-        type: "item"
-        item: "gtceu:gregsingularity_plant_fibre"
-        count: 3
-      }]
-    }
-    {
-      id: "4295F7650B36960B"
-      title: "Первое оловянное сырьё"
-      description: ["Добывай олово, касситерит или касситеритовый песок. Одна порция сырья под молотом даёт одну порцию крупки."]
-      x: -2.778d
-      y: -6.910d
-      shape: "circle"
-      size: 1.090d
-      dependencies: ["4CD088474AE49C19","44DEA566E88B53D3"]
-      tasks: [{
-        id: "40F26296D746CF98"
-        type: "item"
-        item: "gtceu:gregsingularity_tin_grit"
-      }]
-      rewards: [{
-        id: "49A959901FDFD17A"
-        type: "item"
-        item: "gtceu:gregsingularity_rough_slat"
-        count: 3
-      }]
-    }
-    {
-      id: "4F8C9D44DA0E4DC9"
-      title: "Олово для бронзовой плавки"
-      description: ["Промой оловянную крупку. Для первой бронзовой шихты хватит одного концентрата."]
-      x: -0.473d
-      y: -4.689d
-      shape: "circle"
-      size: 1.090d
-      dependencies: ["482ACD7AFA0225CC","4295F7650B36960B"]
-      tasks: [{
-        id: "4837E96C371900E0"
-        type: "item"
-        item: "gtceu:gregsingularity_washed_tin_grit"
-      }]
-      rewards: [{
-        id: "45B2584BDF1B0D9A"
-        type: "item"
-        item: "gtceu:gregsingularity_rough_slat"
-        count: 3
-      }]
-    }
-    {
-      id: "472A53268625DCD7"
-      title: "Шихта для плавки олова"
-      description: ["На отдельную плавку олова идут две порции концентрата, две порции древесного угля и обожжённый тигель."]
-      x: 10.226d
-      y: 0.483d
-      shape: "circle"
-      size: 1.090d
-      dependencies: ["4F8C9D44DA0E4DC9","4F91B6A200BBB092","49F90E9F2AFFA0DD"]
-      tasks: [{
-        id: "465E189A7EAEA893"
-        type: "item"
-        item: "gtceu:gregsingularity_tin_charge"
-      }]
-      rewards: [{
-        id: "412F3FEFFD7A6179"
-        type: "item"
-        item: "gtceu:gregsingularity_rough_slat"
-        count: 3
-      }]
-    }
-    {
-      id: "43DD512594965578"
-      title: "Отдельная плавка олова"
-      description: ["Восстанови оловянную шихту в горне с двумя углями и рабочей изложницей."]
-      x: 11.852d
-      y: 3.119d
-      shape: "circle"
-      size: 1.090d
-      dependencies: ["4C519A11EA47D76A","472A53268625DCD7","4FD1E01A26A77D90"]
-      tasks: [{
-        id: "47F70EF12A2DAB6F"
-        type: "item"
-        item: "gtceu:tin_ingot"
-      }]
-      rewards: [{
-        id: "48BF432ECC70FEB8"
-        type: "item"
-        item: "gtceu:gregsingularity_wooden_peg"
-        count: 3
-      }]
-    }
-    {
-      id: "46891B6776223889"
-      title: "Медно-оловянная шихта"
-      description: ["Смешай две порции медного концентрата и одну оловянного в обожжённом тигле."]
-      x: 10.226d
-      y: 4.454d
-      shape: "circle"
-      size: 1.090d
-      dependencies: ["42D0986EF4F7C94E","41689E048458B753","4F8C9D44DA0E4DC9","4F91B6A200BBB092"]
-      tasks: [{
-        id: "4FD7BC336D1CDC46"
-        type: "item"
-        item: "gtceu:gregsingularity_bronze_charge"
-      }]
-      rewards: [{
-        id: "46B2812AD67D6DD7"
-        type: "item"
-        item: "gtceu:gregsingularity_wooden_peg"
-        count: 3
-      }]
-    }
-    {
-      id: "48D37EA483665B88"
-      title: "Первый слиток бронзы"
-      description: ["Переложи прокалённую шихту в горн с одной рабочей изложницей и двумя древесными углями. За 18 секунд выйдет слиток GregTech."]
-      x: 13.818d
-      y: 2.058d
-      shape: "circle"
-      size: 1.900d
-      dependencies: ["4D892CF91E87A0D8","4FD1E01A26A77D90"]
-      tasks: [{
-        id: "4855AF6218B6B815"
-        type: "item"
-        item: "gtceu:bronze_ingot"
-      }]
-      rewards: [{
-        id: "48705FC5C3084703"
-        type: "item"
-        item: "minecraft:charcoal"
-        count: 3
-      }]
-    }
-    {
-      id: "48F933CA7A837F03"
-      title: "Кованая бронзовая пластина"
-      description: ["Прокуй на многоразовой подкладке два бронзовых слитка. Паровой молот позже сократит расход вдвое."]
-      x: 23.231d
-      y: 1.057d
-      shape: "circle"
-      size: 1.090d
-      dependencies: ["48D37EA483665B88","469A55FCA93CAF3C"]
-      tasks: [{
-        id: "468A3E10152CF40F"
-        type: "item"
-        item: "gtceu:bronze_plate"
-      }]
-      rewards: [{
-        id: "48CFA6CF9E73DC76"
-        type: "item"
-        item: "gtceu:gregsingularity_copper_strap"
-        count: 1
-      }]
-    }
-    {
-      id: "490956E7FD293643"
-      title: "Заготовка котельного листа"
-      description: ["Уложи две бронзовые пластины на подкладку и прокуй молотом. Лист нужен трубным узлам и корпусам."]
-      x: 25.537d
-      y: 4.275d
-      shape: "circle"
-      size: 1.090d
-      dependencies: ["48F933CA7A837F03","469A55FCA93CAF3C"]
-      tasks: [{
-        id: "4931E9269AD36968"
-        type: "item"
-        item: "gtceu:gregsingularity_stamped_bronze_blank"
-      }]
-      rewards: [{
-        id: "4C403FA032FF1277"
-        type: "item"
-        item: "gtceu:gregsingularity_rough_slat"
-        count: 3
-      }]
-    }
-    {
-      id: "44B031D5213F50F8"
-      title: "Втулки на разводку валов"
-      description: ["Собери двенадцать футерованных втулок. Они пригодятся для дополнительных валов и корпуса пресса."]
-      x: 18.533d
-      y: 0.113d
-      shape: "circle"
-      size: 0.910d
-      dependencies: ["427909B3358090BF","4A6B9BD3DB73CDD4"]
-      optional: true
-      tasks: [{
-        id: "40DA2D93171D97E8"
-        type: "item"
-        item: "gtceu:gregsingularity_shaft_bushing"
-        count: 12L
-      }]
-      rewards: [{
-        id: "4EE63588B61540BB"
-        type: "item"
-        item: "gtceu:gregsingularity_wooden_peg"
-        count: 2
-      }]
-    }
-    {
-      id: "4680CA5094134780"
-      title: "Медные листы для контактов и кабелей"
-      description: ["Прокатай двенадцать медных листов. Раздели партию между контактами LV и следующим рядом кабельных заготовок."]
-      x: 25.537d
-      y: 0.848d
-      shape: "circle"
-      size: 0.910d
-      dependencies: ["4CA8AC099D33AB3B"]
-      optional: true
-      tasks: [{
-        id: "45117594A97DB68E"
-        type: "item"
-        item: "gtceu:copper_plate"
-        count: 12L
-      }]
-      rewards: [{
-        id: "44C0F69FB928502E"
-        type: "item"
-        item: "gtceu:gregsingularity_rough_slat"
-        count: 2
-      }]
-    }
-    {
-      id: "41804B297EB58381"
-      title: "Запасные полотна для лесопилки"
-      description: ["Собери два дополнительных полотна из зубьев, листов и заклёпки. Используй их для новых пил и камнереза."]
-      x: 25.537d
-      y: -4.283d
-      shape: "circle"
-      size: 0.910d
-      dependencies: ["4CA6ADB18CCFF965"]
-      optional: true
-      tasks: [{
-        id: "4973652D5B8B1628"
-        type: "item"
-        item: "gtceu:gregsingularity_saw_blade"
-        count: 2L
-      }]
-      rewards: [{
-        id: "4A9DD5C47A0FDEF2"
-        type: "item"
-        item: "gtceu:gregsingularity_rough_slat"
-        count: 2
-      }]
-    }
-    {
-      id: "433CEF2C9CCF4B87"
-      title: "Заготовки конвейерных ремней"
-      description: ["Сплети четыре основы ремня. Оставь заготовки рядом с валами для удлинения конвейеров."]
-      x: -15.783d
-      y: 6.676d
-      shape: "circle"
-      size: 0.910d
-      dependencies: ["45255327AE91F770"]
-      optional: true
-      tasks: [{
-        id: "4C35682E9F715A82"
-        type: "item"
-        item: "gtceu:gregsingularity_woven_drive_belt"
-        count: 4L
-      }]
-      rewards: [{
-        id: "4FA9FFF445ACBE6D"
-        type: "item"
-        item: "minecraft:gravel"
-        count: 2
-      }]
-    }
-    {
-      id: "4D0C07F1AC582F8B"
-      title: "Бронзовые листы под второй проход"
-      description: ["Отпрессуй десять листов бронзы. Следующим проходом превращай нужную часть партии в заготовки котельного цеха."]
-      x: 27.162d
-      y: 2.799d
-      shape: "circle"
-      size: 0.910d
-      dependencies: ["48F933CA7A837F03","490956E7FD293643"]
-      optional: true
-      tasks: [{
-        id: "4AD6E5F3F3C944FA"
-        type: "item"
-        item: "gtceu:bronze_plate"
-        count: 10L
-      }]
-      rewards: [{
-        id: "4B66718CD5A8F49F"
-        type: "item"
-        item: "minecraft:charcoal"
-        count: 2
-      }]
-    }
-    {
-      id: "482ACD7AFA0225CC"
-      title: "Промывочный жёлоб у воды"
-      description: ["Поставь жёлоб боком к источнику воды. ПКМ промывает одну крупку, Shift + ПКМ до восьми. Хвосты пригодятся в огнеупорах."]
-      x: -5.690d
-      y: -2.338d
-      shape: "circle"
-      size: 1.550d
-      dependencies: ["42A3C7AE08EAED9A","493BCB782DD7F53E","44F44EB6168E16BC"]
-      tasks: [{
-        id: "45A729DF1B45459F"
-        type: "item"
-        item: "gtceu:gregsingularity_ore_washing_trough"
-      }]
-      rewards: [{
-        id: "4DCEB5FA22BD35ED"
-        type: "item"
-        item: "gtceu:gregsingularity_rough_slat"
-        count: 3
-      }]
-    }
-    {
-      id: "4A6B9BD3DB73CDD4"
-      title: "Шпиндель на двух втулках"
-      description: ["Подгони рукоять и расклиненный шип. Две втулки будут опорами вала."]
-      x: 17.409d
-      y: 3.559d
-      shape: "circle"
-      size: 1.090d
-      dependencies: ["427909B3358090BF","48A2A3262AA37D5A","468D4C1249381858"]
-      tasks: [{
-        id: "4F84CD63AF08E2F9"
-        type: "item"
-        item: "gtceu:gregsingularity_turned_spindle"
-      }]
-      rewards: [{
-        id: "47C814528B7AA291"
-        type: "item"
-        item: "minecraft:charcoal"
-        count: 3
-      }]
-    }
-    {
-      id: "45C9218EEB66F981"
-      title: "Камень для бегуна"
-      description: ["Собери жернов на шпинделе. Он станет рабочей деталью паровой дробилки."]
-      x: 18.354d
-      y: 7.000d
-      shape: "circle"
-      size: 1.090d
-      dependencies: ["4A6B9BD3DB73CDD4","427909B3358090BF","406FCCBDC3668AE7"]
-      tasks: [{
-        id: "451EDB6BC0277DBA"
-        type: "item"
-        item: "gtceu:gregsingularity_grinding_runner"
-      }]
-      rewards: [{
-        id: "417041D3F7DCC37D"
-        type: "item"
-        item: "gtceu:gregsingularity_rough_slat"
-        count: 3
-      }]
-    }
-    {
-      id: "469A55FCA93CAF3C"
-      title: "Подкладка для ручной ковки"
-      description: ["Собери упор из камня, полос, футеровки и кованой заготовки. Подкладка остаётся в сетке при ручной ковке пластин."]
-      x: 21.606d
-      y: -0.386d
-      shape: "circle"
-      size: 1.090d
-      dependencies: ["4F86238C829276F1","491D5107B7A6FFCD","4A969DC8CC61D772","4CD088474AE49C19"]
-      tasks: [{
-        id: "4A4ACDF565CD4985"
-        type: "item"
-        item: "gtceu:gregsingularity_forging_saddle"
-      }]
-      rewards: [{
-        id: "4E518A0DB0FC5860"
-        type: "item"
-        item: "gtceu:gregsingularity_rough_slat"
-        count: 3
-      }]
-    }
-    {
-      id: "4A41009F7DE93092"
-      title: "Цилиндр ручного насоса"
-      description: ["Стяни медные пластины вокруг шпинделя и втулок. Цилиндр понадобится для насосных узлов."]
-      x: 24.857d
-      y: 5.697d
-      shape: "circle"
-      size: 0.910d
-      dependencies: ["4A6B9BD3DB73CDD4","4CA8AC099D33AB3B","427909B3358090BF"]
-      tasks: [{
-        id: "45D35419099DBDB6"
-        type: "item"
-        item: "gtceu:gregsingularity_hand_pump_barrel"
-      }]
-      rewards: [{
-        id: "487AB08C8063C000"
-        type: "item"
-        item: "gtceu:gregsingularity_shaft_bushing"
-        count: 1
-      }]
-    }
-    {
-      id: "4D892CF91E87A0D8"
-      title: "Прокалка бронзовой шихты"
-      description: ["Подай тигель с шихтой и одну порцию угля. В третий слот положи обычную или усиленную изложницу. Через десять секунд забери прокалённую шихту из правого выходного слота."]
-      x: 11.852d
-      y: -3.324d
-      shape: "circle"
-      size: 1.090d
-      dependencies: ["46891B6776223889","4C519A11EA47D76A","49F90E9F2AFFA0DD"]
-      tasks: [{
-        id: "4CD4F7E9F74D9CFF"
-        type: "item"
-        item: "gtceu:gregsingularity_roasted_alloy_feed"
-      }]
-      rewards: [{
-        id: "4F440FE536E8DCA8"
-        type: "item"
-        item: "minecraft:charcoal"
-        count: 3
-      }]
-    }
-    {
-      id: "4008F1BF994FA57A"
-      title: "Вторая полость изложницы"
-      description: ["Усиль обожжённую форму бронзовыми пластинами. С ней можно прокаливать шихту, а при отливке три угля и одна прокалённая шихта дадут два слитка. Для меди, железа, олова и золота оставь обычную изложницу."]
-      x: 24.857d
-      y: 2.402d
-      shape: "circle"
-      size: 0.910d
-      dependencies: ["48F933CA7A837F03","491D5107B7A6FFCD","4650DF862BB30C74","4FD1E01A26A77D90"]
-      optional: true
-      tasks: [{
-        id: "4CA6D0A5B25F9E25"
-        type: "item"
-        item: "gtceu:gregsingularity_bronze_mould_frame"
-      }]
-      rewards: [{
-        id: "4AC05F83C17EFAB3"
-        type: "item"
-        item: "gtceu:gregsingularity_iron_rivet"
-        count: 2
-      }]
+      id: "48E2C67CD23B90EC",
+      title: "Ручной разбор гравия",
+      description: ["{gs.q.c1e8d4e312a8d2}"],
+      x: -26.482,
+      y: -1.805,
+      shape: "circle",
+      size: 1.09,
+      tasks: [
+        {
+          id: "4E478691422BC7F7",
+          type: "item",
+          item: "minecraft:gravel",
+          count: 4
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 2,
+          id: "48542B1F9BE9ECBE"
+        }
+      ]
+    },
+    {
+      id: "4B20DED2EAABC731",
+      title: "Сортировка кремня",
+      description: ["{gs.q.099e9047d5761e}"],
+      x: -25.537,
+      y: 3.575,
+      shape: "circle",
+      size: 1.09,
+      dependencies: ["48E2C67CD23B90EC"],
+      tasks: [
+        {
+          id: "415E39BC957F1B56",
+          type: "item",
+          item: "minecraft:flint",
+          count: 2
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 2,
+          id: "406530045DE8CE13"
+        }
+      ]
+    },
+    {
+      id: "482E3615721F6FA1",
+      title: "Сухие ветви",
+      description: ["{gs.q.d231cbf1cb3233}"],
+      x: -26.482,
+      y: -0.25,
+      shape: "circle",
+      size: 1.09,
+      tasks: [
+        {
+          id: "4BFD45FDC59C703A",
+          type: "item",
+          item: "minecraft:stick",
+          count: 1
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 2,
+          id: "45F992E8D5510DFF"
+        }
+      ]
+    },
+    {
+      id: "40F255BBE540EBE8",
+      title: "Волокно с берега",
+      description: ["{gs.q.e2d04fee67221f}"],
+      x: -26.482,
+      y: 1.385,
+      shape: "circle",
+      size: 1.09,
+      tasks: [
+        {
+          id: "4A9008CA8FCEC803",
+          type: "item",
+          item: "gtceu:gregsingularity_plant_fibre",
+          count: 4
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 2,
+          id: "4F3A1A3F896702E4"
+        }
+      ]
+    },
+    {
+      id: "4DD5BD0433FCD2A5",
+      title: "Удар по ядрищу",
+      description: ["{gs.q.84569deb89174b}"],
+      x: -21.606,
+      y: 5.107,
+      shape: "circle",
+      size: 1.09,
+      dependencies: ["41D5FD6AEF129AB6"],
+      tasks: [
+        {
+          id: "48331B0256C31FFC",
+          type: "item",
+          item: "gtceu:gregsingularity_flint_shard"
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 2,
+          id: "4E133A7B888243F2"
+        }
+      ]
+    },
+    {
+      id: "435AD3172CD57ED7",
+      title: "Кремнёвый нож GregTech",
+      description: ["{gs.q.f79d43947f16f6}"],
+      x: -18.694,
+      y: 0,
+      shape: "circle",
+      size: 1.55,
+      dependencies: ["41F66A28E5BDAF87", "44F44EB6168E16BC", "482E3615721F6FA1"],
+      tasks: [
+        {
+          id: "4634637C21BD62D6",
+          type: "item",
+          item: "gtceu:flint_knife"
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 2,
+          id: "4BF6FD8F9737ED5D"
+        }
+      ]
+    },
+    {
+      id: "47A521E814192495",
+      title: "Вычесать волокно",
+      description: ["{gs.q.7b24aa98aceb8b}"],
+      x: -21.606,
+      y: -0.291,
+      shape: "circle",
+      size: 1.09,
+      dependencies: ["4A7E903063416278", "48E2C67CD23B90EC"],
+      tasks: [
+        {
+          id: "4B0E55C7508FD0B7",
+          type: "item",
+          item: "gtceu:gregsingularity_washed_fibre",
+          count: 4
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 2,
+          id: "453B4F1BEEBDAFBB"
+        }
+      ]
+    },
+    {
+      id: "44F44EB6168E16BC",
+      title: "Плетение шнура",
+      description: ["{gs.q.53a32fc220373e}"],
+      x: -19.98,
+      y: -1.196,
+      shape: "circle",
+      size: 1.09,
+      dependencies: ["47A521E814192495"],
+      tasks: [
+        {
+          id: "4A67CB0C7362080C",
+          type: "item",
+          item: "gtceu:gregsingularity_fibre_cord",
+          count: 1
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 2,
+          id: "46B6BD06B558D32E"
+        }
+      ]
+    },
+    {
+      id: "45D72E4E790DEE89",
+      title: "Вязка креплений",
+      description: ["{gs.q.d4b1b9ddfa5ffc}"],
+      x: -18.354,
+      y: -1.552,
+      shape: "circle",
+      size: 1.09,
+      dependencies: ["44F44EB6168E16BC"],
+      tasks: [
+        {
+          id: "454EDCEE0B9D313A",
+          type: "item",
+          item: "gtceu:gregsingularity_tool_binding"
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 2,
+          id: "4F529E9CC31B0DE8"
+        }
+      ]
+    },
+    {
+      id: "468D4C1249381858",
+      title: "Подгонка рукояти",
+      description: ["{gs.q.26584d7ca333dd}"],
+      x: -15.103,
+      y: 2.024,
+      shape: "circle",
+      size: 1.09,
+      dependencies: ["413B19371E52DA4F", "47A521E814192495"],
+      tasks: [
+        {
+          id: "4BB890A699E9BBA2",
+          type: "item",
+          item: "gtceu:gregsingularity_tool_handle"
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 2,
+          id: "428DCEAF7588C34C"
+        }
+      ]
+    },
+    {
+      id: "4A88897457730988",
+      title: "Щепные планки для настила",
+      description: ["{gs.q.18edd0a8728d6c}"],
+      x: -16.729,
+      y: 3.13,
+      shape: "circle",
+      size: 1.09,
+      dependencies: ["435AD3172CD57ED7"],
+      tasks: [
+        {
+          id: "4853CE142D46CAFB",
+          type: "item",
+          item: "gtceu:gregsingularity_rough_slat",
+          count: 3
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 2,
+          id: "46F555ECEDDB1D5A"
+        }
+      ]
+    },
+    {
+      id: "4F6874E031173E06",
+      title: "Нагели вместо гвоздей",
+      description: ["{gs.q.fee3b5b963845a}"],
+      x: -16.729,
+      y: 0.955,
+      shape: "circle",
+      size: 1.09,
+      dependencies: ["435AD3172CD57ED7"],
+      tasks: [
+        {
+          id: "41FB353A109ED553",
+          type: "item",
+          item: "gtceu:gregsingularity_wooden_peg",
+          count: 2
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 2,
+          id: "4569094A9E217C85"
+        }
+      ]
+    },
+    {
+      id: "44085C938170158D",
+      title: "Рама верстака",
+      description: ["{gs.q.ff018c324e6872}"],
+      x: -13.598,
+      y: -1.011,
+      shape: "circle",
+      size: 1.09,
+      dependencies: ["468D4C1249381858", "4F6874E031173E06", "45D72E4E790DEE89"],
+      tasks: [
+        {
+          id: "44827133410ED334",
+          type: "item",
+          item: "gtceu:gregsingularity_workbench_frame"
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 2,
+          id: "4BC8ED01DDCA7303"
+        }
+      ]
+    },
+    {
+      id: "4E460BDB3A690926",
+      title: "Настил верстака",
+      description: ["{gs.q.302bf74b037615}"],
+      x: -15.103,
+      y: 0.279,
+      shape: "circle",
+      size: 1.09,
+      dependencies: ["4A88897457730988", "45D72E4E790DEE89"],
+      tasks: [
+        {
+          id: "42D7CE1F98417DE3",
+          type: "item",
+          item: "gtceu:gregsingularity_workbench_top"
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 2,
+          id: "46FB4E3B8166A527"
+        }
+      ]
+    },
+    {
+      id: "44E5E24E52DC8208",
+      title: "Первый настоящий верстак",
+      description: ["{gs.q.ffcca2c5b53e3c}"],
+      x: -12.192,
+      y: 2.482,
+      shape: "circle",
+      size: 1.55,
+      dependencies: ["44085C938170158D", "4E460BDB3A690926", "48A2A3262AA37D5A", "45D72E4E790DEE89"],
+      tasks: [
+        {
+          id: "40122659DBC42234",
+          type: "item",
+          item: "minecraft:crafting_table"
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 2,
+          id: "4FE711763A570959"
+        }
+      ]
+    },
+    {
+      id: "42A319164F84D373",
+      title: "Широкая кромка топора",
+      description: ["{gs.q.d4e2908e69bfb1}"],
+      x: -10.906,
+      y: 1.06,
+      shape: "circle",
+      size: 1.09,
+      dependencies: ["44E5E24E52DC8208", "41F66A28E5BDAF87"],
+      tasks: [
+        {
+          id: "47D29C169546DFF6",
+          type: "item",
+          item: "gtceu:gregsingularity_axe_head"
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 2,
+          id: "4811AF725556E909"
+        }
+      ]
+    },
+    {
+      id: "48A8D65F2FC16415",
+      title: "Острие первой кирки",
+      description: ["{gs.q.4c714fe7276b4e}"],
+      x: -10.906,
+      y: -1.294,
+      shape: "circle",
+      size: 1.09,
+      dependencies: ["44E5E24E52DC8208", "41F66A28E5BDAF87"],
+      tasks: [
+        {
+          id: "475573B68388B0F1",
+          type: "item",
+          item: "gtceu:gregsingularity_pick_head"
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 2,
+          id: "47AE15447B10E40A"
+        }
+      ]
+    },
+    {
+      id: "469A83EB7EBD443A",
+      title: "Первый топор",
+      description: ["{gs.q.eee381e37f74d9}"],
+      x: -9.281,
+      y: 2.147,
+      shape: "circle",
+      size: 1.09,
+      dependencies: ["42A319164F84D373", "45D72E4E790DEE89", "468D4C1249381858"],
+      tasks: [
+        {
+          id: "4394510C8DD84FBE",
+          type: "item",
+          item: "gtceu:flint_axe"
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 2,
+          id: "48F851E8F04D5B53"
+        }
+      ]
+    },
+    {
+      id: "4606926DBDE39BB8",
+      title: "Первая кирка",
+      description: ["{gs.q.4c1b8b1d4b2c79}"],
+      x: -9.281,
+      y: 0.508,
+      shape: "circle",
+      size: 1.09,
+      dependencies: ["48A8D65F2FC16415", "45D72E4E790DEE89", "468D4C1249381858"],
+      tasks: [
+        {
+          id: "4708F09169F32EE7",
+          type: "item",
+          item: "gtceu:flint_pickaxe"
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 2,
+          id: "43221FCC7FE33195"
+        }
+      ]
+    },
+    {
+      id: "4CD088474AE49C19",
+      title: "Кремнёвый молот",
+      description: ["{gs.q.e55dfd90f2d67c}"],
+      x: -6.975,
+      y: 0.711,
+      shape: "circle",
+      size: 1.09,
+      dependencies: ["4606926DBDE39BB8", "468D4C1249381858"],
+      tasks: [
+        {
+          id: "426904C278E50161",
+          type: "item",
+          item: "gtceu:flint_hammer"
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 2,
+          id: "48702F2FA34D19E7"
+        }
+      ]
+    },
+    {
+      id: "4C7BAE0FB15D57DD",
+      title: "Огневое сверло",
+      description: ["{gs.q.70c3ebc9513558}"],
+      x: -10.906,
+      y: 5.181,
+      shape: "circle",
+      size: 1.09,
+      dependencies: ["44E5E24E52DC8208", "44F44EB6168E16BC", "468D4C1249381858", "4A88897457730988", "4F6874E031173E06"],
+      tasks: [
+        {
+          id: "4D638E14F5AF2A5B",
+          type: "item",
+          item: "gtceu:gregsingularity_fire_drill"
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 2,
+          id: "4DA018F408970397"
+        }
+      ]
+    },
+    {
+      id: "493BCB782DD7F53E",
+      title: "Столярная вязка",
+      description: ["{gs.q.65ada477f82857}"],
+      x: -7.655,
+      y: -4.113,
+      shape: "circle",
+      size: 1.09,
+      dependencies: ["469A83EB7EBD443A", "4F6874E031173E06"],
+      tasks: [
+        {
+          id: "4DEE4724C133E380",
+          type: "item",
+          item: "gtceu:gregsingularity_wooden_joint"
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 2,
+          id: "4C1FE26C0274BA9E"
+        }
+      ]
+    },
+    {
+      id: "4A09AF0ABA19165C",
+      title: "Сундук без клея",
+      description: ["{gs.q.0f583d1ddd8ea9}"],
+      x: -6.03,
+      y: -3.973,
+      shape: "circle",
+      size: 1.09,
+      dependencies: ["493BCB782DD7F53E"],
+      tasks: [
+        {
+          id: "4320A67CE51ADE7F",
+          type: "item",
+          item: "minecraft:chest"
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 2,
+          id: "4481193C53110824"
+        }
+      ]
+    },
+    {
+      id: "4C5EDD8F82704B98",
+      title: "Бочка на обвязке",
+      description: ["{gs.q.22cc49dd6fecc2}"],
+      x: -3.724,
+      y: 2.963,
+      shape: "circle",
+      size: 1.09,
+      dependencies: ["4A09AF0ABA19165C"],
+      tasks: [
+        {
+          id: "4CAF2CA02DE973EB",
+          type: "item",
+          item: "minecraft:barrel"
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 2,
+          id: "4D83F517FA9F6775"
+        }
+      ]
+    },
+    {
+      id: "4F7D5CE189689B06",
+      title: "Лестница к рудной жиле",
+      description: ["{gs.q.6260cfb3371e7d}"],
+      x: -15.103,
+      y: -2.377,
+      shape: "circle",
+      size: 1.09,
+      dependencies: ["4F6874E031173E06", "44F44EB6168E16BC"],
+      tasks: [
+        {
+          id: "45BA4B297781E0F8",
+          type: "item",
+          item: "minecraft:ladder",
+          count: 8
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 2,
+          id: "477F56DFCB227D43"
+        }
+      ]
+    },
+    {
+      id: "42C21930549F51D4",
+      title: "Костёр для обжига",
+      description: ["{gs.q.50085df9255dbe}"],
+      x: -6.975,
+      y: -0.916,
+      shape: "circle",
+      size: 1.09,
+      dependencies: ["469A83EB7EBD443A", "4C7BAE0FB15D57DD"],
+      tasks: [
+        {
+          id: "411B878F36D7B890",
+          type: "item",
+          item: "minecraft:campfire"
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 2,
+          id: "401407FF1026B476"
+        }
+      ]
+    },
+    {
+      id: "42A6109600EE0940",
+      title: "Волокно на растопку и обвязку",
+      description: ["{gs.q.2d39309b295184}"],
+      x: -17.144,
+      y: -0.556,
+      shape: "circle",
+      size: 0.91,
+      optional: true,
+      dependencies: ["40F255BBE540EBE8", "435AD3172CD57ED7"],
+      tasks: [
+        {
+          id: "41F54216DBD491FF",
+          type: "item",
+          item: "gtceu:gregsingularity_plant_fibre",
+          count: 12
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 2,
+          id: "41761335C4B8140C"
+        }
+      ]
+    },
+    {
+      id: "466A45812A562432",
+      title: "Гравий на три кремня",
+      description: ["{gs.q.dd4c237b0ad9e2}"],
+      x: -23.911,
+      y: 4.765,
+      shape: "circle",
+      size: 0.91,
+      optional: true,
+      dependencies: ["48E2C67CD23B90EC", "4B20DED2EAABC731"],
+      tasks: [
+        {
+          id: "472890B86681DA07",
+          type: "item",
+          item: "minecraft:gravel",
+          count: 12
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 2,
+          id: "43B5513AB0DB861E"
+        }
+      ]
+    },
+    {
+      id: "450581277314EBA7",
+      title: "Промытое волокно для шнуров",
+      description: ["{gs.q.2c92cd03a3bda6}"],
+      x: -19.034,
+      y: 4.216,
+      shape: "circle",
+      size: 0.91,
+      optional: true,
+      dependencies: ["47A521E814192495", "44F44EB6168E16BC"],
+      tasks: [
+        {
+          id: "4A52C1314F91AEB3",
+          type: "item",
+          item: "gtceu:gregsingularity_washed_fibre",
+          count: 16
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 2,
+          id: "489CDD76D35A21C5"
+        }
+      ]
+    },
+    {
+      id: "42446E81316E9872",
+      title: "Два запасных кремнёвых ножа",
+      description: ["{gs.q.d7bae6053c79ca}"],
+      x: -10.906,
+      y: -3.719,
+      shape: "circle",
+      size: 0.91,
+      optional: true,
+      dependencies: ["435AD3172CD57ED7", "44E5E24E52DC8208"],
+      tasks: [
+        {
+          id: "48E30C42C05DFD29",
+          type: "item",
+          item: "gtceu:flint_knife",
+          count: 3
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 2,
+          id: "461D48F0934D56FD"
+        }
+      ]
+    },
+    {
+      id: "4D8CA3BD8D5AB414",
+      title: "Нагели для столярного поста",
+      description: ["{gs.q.658275ffb8a134}"],
+      x: -6.03,
+      y: -7.592,
+      shape: "circle",
+      size: 0.91,
+      optional: true,
+      dependencies: ["4F6874E031173E06", "493BCB782DD7F53E"],
+      tasks: [
+        {
+          id: "423A080555805BC1",
+          type: "item",
+          item: "gtceu:gregsingularity_wooden_peg",
+          count: 16
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 2,
+          id: "4D29EB65F0642DC3"
+        }
+      ]
+    },
+    {
+      id: "48DB42526D304B21",
+      title: "Соединения для деревянной оснастки",
+      description: ["{gs.q.07e77abb6e9319}"],
+      x: -4.404,
+      y: -9.649,
+      shape: "circle",
+      size: 0.91,
+      optional: true,
+      dependencies: ["493BCB782DD7F53E", "4D8CA3BD8D5AB414"],
+      tasks: [
+        {
+          id: "419B4BCCF67D7A5F",
+          type: "item",
+          item: "gtceu:gregsingularity_wooden_joint",
+          count: 12
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 2,
+          id: "49452A944CCCDAD6"
+        }
+      ]
+    },
+    {
+      id: "42D4ED31B2F13D53",
+      title: "Крепления для сменных инструментов",
+      description: ["{gs.q.3208ac4e5bb237}"],
+      x: -7.655,
+      y: 3.903,
+      shape: "circle",
+      size: 0.91,
+      optional: true,
+      dependencies: ["45D72E4E790DEE89", "469A83EB7EBD443A", "4606926DBDE39BB8"],
+      tasks: [
+        {
+          id: "42B25DD8A7F31FD3",
+          type: "item",
+          item: "gtceu:gregsingularity_tool_binding",
+          count: 8
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 2,
+          id: "4C3A277645E461EF"
+        }
+      ]
+    },
+    {
+      id: "44D8067DAC9CEEEF",
+      title: "Рукояти на два комплекта инструмента",
+      description: ["{gs.q.4d670bcf546c46}"],
+      x: -6.03,
+      y: 4.951,
+      shape: "circle",
+      size: 0.91,
+      optional: true,
+      dependencies: ["468D4C1249381858", "4CD088474AE49C19"],
+      tasks: [
+        {
+          id: "4C47FCD0CF0AD1DE",
+          type: "item",
+          item: "gtceu:gregsingularity_tool_handle",
+          count: 6
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 2,
+          id: "4CA5840E1329007B"
+        }
+      ]
+    },
+    {
+      id: "43D5CB49D7716912",
+      title: "Сундуки у забоя и верстака",
+      description: ["{gs.q.22ec3262e5bc38}"],
+      x: -4.404,
+      y: 4.858,
+      shape: "circle",
+      size: 0.91,
+      optional: true,
+      dependencies: ["4A09AF0ABA19165C", "4F7D5CE189689B06"],
+      tasks: [
+        {
+          id: "441D97310B96D24A",
+          type: "item",
+          item: "minecraft:chest",
+          count: 3
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 2,
+          id: "41148C82187A76E8"
+        }
+      ]
+    },
+    {
+      id: "4DC8851E350F826D",
+      title: "Длинный спуск по лестницам",
+      description: ["{gs.q.6a5e40e5deb8d6}"],
+      x: -2.778,
+      y: -3.601,
+      shape: "circle",
+      size: 0.91,
+      optional: true,
+      dependencies: ["4F7D5CE189689B06", "44DEA566E88B53D3"],
+      tasks: [
+        {
+          id: "4BD7870E11C8C473",
+          type: "item",
+          item: "minecraft:ladder",
+          count: 24
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 2,
+          id: "43CE55125E84B58E"
+        }
+      ]
+    },
+    {
+      id: "49BB030F23339ABE",
+      title: "Костры под две партии обжига",
+      description: ["{gs.q.7ec7af13a4d4ae}"],
+      x: 2.098,
+      y: -6.655,
+      shape: "circle",
+      size: 0.91,
+      optional: true,
+      dependencies: ["42C21930549F51D4", "4D561E66A394757B"],
+      tasks: [
+        {
+          id: "4BD4D425B4336FA1",
+          type: "item",
+          item: "minecraft:campfire",
+          count: 2
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 2,
+          id: "477934B3BD2BB486"
+        }
+      ]
+    },
+    {
+      id: "41D5FD6AEF129AB6",
+      title: "Надрез на кремне",
+      description: ["{gs.q.0df0fa7efb3199}"],
+      x: -23.911,
+      y: 1.661,
+      shape: "circle",
+      size: 1.09,
+      dependencies: ["4B20DED2EAABC731", "48E2C67CD23B90EC"],
+      tasks: [
+        {
+          id: "4B347443001D4249",
+          type: "item",
+          item: "gtceu:gregsingularity_scored_flint_core"
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 2,
+          id: "43B89C72613C218B"
+        }
+      ]
+    },
+    {
+      id: "40F04D5C007A599A",
+      title: "Связка на вымочку",
+      description: ["{gs.q.2aac8214a7efd1}"],
+      x: -25.537,
+      y: -4.088,
+      shape: "circle",
+      size: 1.09,
+      dependencies: ["40F255BBE540EBE8"],
+      tasks: [
+        {
+          id: "488B5CCC058906F8",
+          type: "item",
+          item: "gtceu:gregsingularity_retting_bundle"
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 2,
+          id: "44733F9105C4D384"
+        }
+      ]
+    },
+    {
+      id: "4A7E903063416278",
+      title: "Вымоченные стебли",
+      description: ["{gs.q.6fc939e78ee12d}"],
+      x: -23.231,
+      y: -5.193,
+      shape: "circle",
+      size: 1.09,
+      dependencies: ["40F04D5C007A599A"],
+      tasks: [
+        {
+          id: "49A2CB22FBDD21EC",
+          type: "item",
+          item: "gtceu:gregsingularity_retted_bundle"
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 2,
+          id: "4ECD7B33C842B3F1"
+        }
+      ]
+    },
+    {
+      id: "41F66A28E5BDAF87",
+      title: "Кромка под песком",
+      description: ["{gs.q.799d36d3d71182}"],
+      x: -19.98,
+      y: 2.04,
+      shape: "circle",
+      size: 1.09,
+      dependencies: ["4DD5BD0433FCD2A5", "47A521E814192495"],
+      tasks: [
+        {
+          id: "4FC87CA5913805DE",
+          type: "item",
+          item: "gtceu:gregsingularity_lapped_edge"
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 2,
+          id: "461D470422BBCA2D"
+        }
+      ]
+    },
+    {
+      id: "413B19371E52DA4F",
+      title: "Зарубка под обвязку",
+      description: ["{gs.q.8f128aaa00340e}"],
+      x: -17.409,
+      y: -3.586,
+      shape: "circle",
+      size: 1.09,
+      dependencies: ["435AD3172CD57ED7", "482E3615721F6FA1"],
+      tasks: [
+        {
+          id: "49C40A5A7DFFDDF0",
+          type: "item",
+          item: "gtceu:gregsingularity_haft_blank"
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 2,
+          id: "40971F4B9A144C68"
+        }
+      ]
+    },
+    {
+      id: "48A2A3262AA37D5A",
+      title: "Расклиненный шип",
+      description: ["{gs.q.7b64b482158ba0}"],
+      x: -15.103,
+      y: 3.875,
+      shape: "circle",
+      size: 1.09,
+      dependencies: ["413B19371E52DA4F", "4A88897457730988", "4F6874E031173E06", "44F44EB6168E16BC"],
+      tasks: [
+        {
+          id: "435094CE5C62F11B",
+          type: "item",
+          item: "gtceu:gregsingularity_wedged_tenon"
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 2,
+          id: "4022E4096E7ED7AA"
+        }
+      ]
+    },
+    {
+      id: "4FD71992F8C53B7D",
+      title: "Береговая глина",
+      description: ["{gs.q.880b585ed0787b}"],
+      x: -6.975,
+      y: 7.654,
+      shape: "circle",
+      size: 1.09,
+      dependencies: ["4606926DBDE39BB8"],
+      tasks: [
+        {
+          id: "42716A0051F0557E",
+          type: "item",
+          item: "minecraft:clay_ball",
+          count: 16
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 2,
+          id: "44265D19DAB9331D"
+        }
+      ]
+    },
+    {
+      id: "48F79DB5C825B40D",
+      title: "Песчаный отощитель",
+      description: ["{gs.q.52d5a64abf5b72}"],
+      x: -5.35,
+      y: 0.693,
+      shape: "circle",
+      size: 1.09,
+      dependencies: ["4CD088474AE49C19"],
+      tasks: [
+        {
+          id: "4EBA726B65B55F8A",
+          type: "item",
+          item: "gtceu:gregsingularity_sand_temper",
+          count: 4
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 2,
+          id: "4898A17534D14474"
+        }
+      ]
+    },
+    {
+      id: "4D561E66A394757B",
+      title: "Сырая футеровка",
+      description: ["{gs.q.f263ec4143e42e}"],
+      x: 0.473,
+      y: 0.182,
+      shape: "circle",
+      size: 1.09,
+      dependencies: ["47FBC0ADC1036D17", "48F79DB5C825B40D", "47A521E814192495"],
+      tasks: [
+        {
+          id: "4BEFCCBC24AAF6BC",
+          type: "item",
+          item: "gtceu:gregsingularity_wet_lining",
+          count: 2
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 2,
+          id: "49A0D816BEC02A6B"
+        }
+      ]
+    },
+    {
+      id: "4A969DC8CC61D772",
+      title: "Обжиг футеровки на костре",
+      description: ["{gs.q.925f11f3ce58d3}"],
+      x: 2.778,
+      y: 1.825,
+      shape: "circle",
+      size: 1.09,
+      dependencies: ["4D561E66A394757B", "42C21930549F51D4"],
+      tasks: [
+        {
+          id: "49F401CFCF6D815D",
+          type: "item",
+          item: "gtceu:gregsingularity_fired_lining",
+          count: 2
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 2,
+          id: "4BAAABB4968B2023"
+        }
+      ]
+    },
+    {
+      id: "42461A09EFC7AF3E",
+      title: "Каменный колосник",
+      description: ["{gs.q.5cc54f7c061f87}"],
+      x: 3.724,
+      y: -0.042,
+      shape: "circle",
+      size: 1.09,
+      dependencies: ["4A969DC8CC61D772", "4CD088474AE49C19"],
+      tasks: [
+        {
+          id: "4C244DD079B325E1",
+          type: "item",
+          item: "gtceu:gregsingularity_kiln_grate"
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 2,
+          id: "4874A9AC0DE7A747"
+        }
+      ]
+    },
+    {
+      id: "406FCCBDC3668AE7",
+      title: "Футерованная печь",
+      description: ["{gs.q.a4df2e7d62904c}"],
+      x: 5.69,
+      y: 0.598,
+      shape: "circle",
+      size: 1.55,
+      dependencies: ["42461A09EFC7AF3E"],
+      tasks: [
+        {
+          id: "40932460D94CE2BB",
+          type: "item",
+          item: "minecraft:furnace"
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 2,
+          id: "4D1074AC717B2DF9"
+        }
+      ]
+    },
+    {
+      id: "49F90E9F2AFFA0DD",
+      title: "Углежжение",
+      description: ["{gs.q.0d683fdc8e7876}"],
+      x: -5.35,
+      y: -5.403,
+      shape: "circle",
+      size: 1.09,
+      dependencies: ["42C21930549F51D4"],
+      tasks: [
+        {
+          id: "4C56AF75A16C7016",
+          type: "item",
+          item: "minecraft:charcoal",
+          count: 8
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 2,
+          id: "4815A7531124AA84"
+        }
+      ]
+    },
+    {
+      id: "40E032B0E0192F8D",
+      title: "Мотыга для первого поля",
+      description: ["{gs.q.ab9406f1c72e1f}"],
+      x: -10.906,
+      y: 3.673,
+      shape: "circle",
+      size: 0.91,
+      optional: true,
+      dependencies: ["44E5E24E52DC8208", "4DD5BD0433FCD2A5", "468D4C1249381858", "4F6874E031173E06", "45D72E4E790DEE89"],
+      tasks: [
+        {
+          id: "4CCD982C38DD7107",
+          type: "item",
+          item: "gtceu:flint_hoe"
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 2,
+          id: "4F15601E2239F668"
+        }
+      ]
+    },
+    {
+      id: "43471160A705075D",
+      title: "Зерно на первую муку",
+      description: ["{gs.q.ed5df1cee10305}"],
+      x: -6.03,
+      y: 6.327,
+      shape: "circle",
+      size: 0.91,
+      optional: true,
+      dependencies: ["40E032B0E0192F8D", "4CD088474AE49C19", "42C21930549F51D4"],
+      tasks: [
+        {
+          id: "43FAC53858F58754",
+          type: "item",
+          item: "minecraft:wheat",
+          count: 6
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 2,
+          id: "4B43391BF488461A"
+        }
+      ]
+    },
+    {
+      id: "47BE4E43DFD6948E",
+      title: "Первый помол зерна",
+      description: ["{gs.q.c1b0b441cfca20}"],
+      x: -3.724,
+      y: -1.896,
+      shape: "circle",
+      size: 0.91,
+      optional: true,
+      dependencies: ["43471160A705075D"],
+      tasks: [
+        {
+          id: "4A9EBCB2611466B7",
+          type: "item",
+          item: "gtceu:gregsingularity_coarse_flour",
+          count: 2
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 2,
+          id: "4B294040925EC588"
+        }
+      ]
+    },
+    {
+      id: "429921730CAD8150",
+      title: "Замес на берегу",
+      description: ["{gs.q.49cce03c59cce9}"],
+      x: -2.098,
+      y: 7.781,
+      shape: "circle",
+      size: 0.91,
+      optional: true,
+      dependencies: ["47BE4E43DFD6948E"],
+      tasks: [
+        {
+          id: "4D46B15D3BCB3197",
+          type: "item",
+          item: "gtceu:gregsingularity_camp_dough",
+          count: 2
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 2,
+          id: "4B8EB1CDCD803716"
+        }
+      ]
+    },
+    {
+      id: "428EBE4E750FDD6E",
+      title: "Хлеб на костре",
+      description: ["{gs.q.4006b0bbf46b53}"],
+      x: -0.473,
+      y: 11.091,
+      shape: "circle",
+      size: 0.91,
+      optional: true,
+      dependencies: ["429921730CAD8150"],
+      tasks: [
+        {
+          id: "4AB012CD614BA8F0",
+          type: "item",
+          item: "minecraft:bread",
+          count: 2
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 2,
+          id: "4A02CFD03EAB7409"
+        }
+      ]
+    },
+    {
+      id: "44DEA566E88B53D3",
+      title: "Свет на забое",
+      description: ["{gs.q.13c56d700d4cb4}"],
+      x: -4.404,
+      y: -0.723,
+      shape: "circle",
+      size: 1.09,
+      dependencies: ["49F90E9F2AFFA0DD", "47A521E814192495"],
+      tasks: [
+        {
+          id: "49AB28EA30C7E58C",
+          type: "item",
+          item: "minecraft:torch",
+          count: 16
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 2,
+          id: "4A9E055E55E8B260"
+        }
+      ]
+    },
+    {
+      id: "42BA7213D0114741",
+      title: "Тигель перед обжигом",
+      description: ["{gs.q.ec9bd096e78278}"],
+      x: 6.975,
+      y: 3.186,
+      shape: "circle",
+      size: 1.09,
+      dependencies: ["47FBC0ADC1036D17", "48F79DB5C825B40D", "406FCCBDC3668AE7"],
+      tasks: [
+        {
+          id: "4165136FCD8A10C7",
+          type: "item",
+          item: "gtceu:gregsingularity_unfired_crucible"
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 2,
+          id: "4561BDF7708083CD"
+        }
+      ]
+    },
+    {
+      id: "4F91B6A200BBB092",
+      title: "Обожжённый тигель",
+      description: ["{gs.q.b47c0d3d93aa3d}"],
+      x: 9.281,
+      y: 3.166,
+      shape: "circle",
+      size: 1.09,
+      dependencies: ["42BA7213D0114741"],
+      tasks: [
+        {
+          id: "4A6447836D440DAD",
+          type: "item",
+          item: "gtceu:gregsingularity_fired_crucible"
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 2,
+          id: "4EB163FAD48DBA79"
+        }
+      ]
+    },
+    {
+      id: "4772B3A38BB6B7AD",
+      title: "Медь под молотом",
+      description: ["{gs.q.765d22f9f71e5b}"],
+      x: -2.163,
+      y: -1.666,
+      shape: "circle",
+      size: 1.09,
+      dependencies: ["4CD088474AE49C19", "44DEA566E88B53D3"],
+      tasks: [
+        {
+          id: "4DB2184B3B7FB4CC",
+          type: "item",
+          item: "gtceu:gregsingularity_copper_grit"
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 2,
+          id: "4CED25F27272C6BC"
+        }
+      ]
+    },
+    {
+      id: "41689E048458B753",
+      title: "Первые зёрна меди",
+      description: ["{gs.q.d7b1bce32b1566}"],
+      x: -0.473,
+      y: -1.547,
+      shape: "circle",
+      size: 1.09,
+      dependencies: ["482ACD7AFA0225CC", "4772B3A38BB6B7AD"],
+      tasks: [
+        {
+          id: "4BADE1FC36E4E4C1",
+          type: "item",
+          item: "gtceu:gregsingularity_washed_copper_grit"
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 2,
+          id: "4C237550B59D8D2B"
+        }
+      ]
+    },
+    {
+      id: "48755B9C008253F9",
+      title: "Склад хвостов",
+      description: ["{gs.q.ed1540cff05911}"],
+      x: 1.153,
+      y: -5.448,
+      shape: "circle",
+      size: 1.09,
+      dependencies: ["41689E048458B753"],
+      tasks: [
+        {
+          id: "4642B78D2C1158A5",
+          type: "item",
+          item: "gtceu:gregsingularity_ore_tailings",
+          count: 8
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 2,
+          id: "4BF6ED5E6147D639"
+        }
+      ]
+    },
+    {
+      id: "4B77FB5B85B13193",
+      title: "Загрузка медной шихты",
+      description: ["{gs.q.5973488c6cd6d7}"],
+      x: 10.226,
+      y: -3.719,
+      shape: "circle",
+      size: 1.09,
+      dependencies: ["41689E048458B753", "4F91B6A200BBB092", "49F90E9F2AFFA0DD"],
+      tasks: [
+        {
+          id: "4551677F1CCA4004",
+          type: "item",
+          item: "gtceu:gregsingularity_copper_charge"
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 2,
+          id: "49A92E71F19F611F"
+        }
+      ]
+    },
+    {
+      id: "4F970C29ED1DBD0D",
+      title: "Отдельная плавка меди",
+      description: ["{gs.q.cf08a764627ce5}"],
+      x: 12.532,
+      y: -4.713,
+      shape: "circle",
+      size: 1.09,
+      dependencies: ["4C519A11EA47D76A", "4B77FB5B85B13193", "4FD1E01A26A77D90"],
+      tasks: [
+        {
+          id: "423F1B6EAA1061AC",
+          type: "item",
+          item: "minecraft:copper_ingot"
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 2,
+          id: "468C754F06015060"
+        }
+      ]
+    },
+    {
+      id: "491D5107B7A6FFCD",
+      title: "Медная лента",
+      description: ["{gs.q.4de16a9b04aa79}"],
+      x: 14.158,
+      y: 0.155,
+      shape: "circle",
+      size: 1.09,
+      dependencies: ["4F970C29ED1DBD0D", "4CD088474AE49C19"],
+      tasks: [
+        {
+          id: "4A562A9203AD3BEB",
+          type: "item",
+          item: "gtceu:gregsingularity_copper_strap"
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 2,
+          id: "4F7326CBCFFF9F1E"
+        }
+      ]
+    },
+    {
+      id: "49A6215F6D9779DE",
+      title: "Медная кирка",
+      description: ["{gs.q.0eaa99a707d712}"],
+      x: 15.103,
+      y: 5.45,
+      shape: "circle",
+      size: 0.91,
+      optional: true,
+      dependencies: ["491D5107B7A6FFCD", "468D4C1249381858", "45D72E4E790DEE89"],
+      tasks: [
+        {
+          id: "4B47D6540AFA7F35",
+          type: "item",
+          item: "gtceu:gregsingularity_copper_pickaxe"
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 2,
+          id: "496D8F3703DC01BA"
+        }
+      ]
+    },
+    {
+      id: "4DEF74EBC1142323",
+      title: "Медный топор",
+      description: ["{gs.q.36cdec8f654dee}"],
+      x: 15.103,
+      y: 6.977,
+      shape: "circle",
+      size: 0.91,
+      optional: true,
+      dependencies: ["491D5107B7A6FFCD", "468D4C1249381858", "45D72E4E790DEE89"],
+      tasks: [
+        {
+          id: "4E2171F68BCE335F",
+          type: "item",
+          item: "gtceu:gregsingularity_copper_axe"
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 2,
+          id: "4F7765D5E66B1928"
+        }
+      ]
+    },
+    {
+      id: "4E58173EFAB34587",
+      title: "Медный меч",
+      description: ["{gs.q.52eac6e873c086}"],
+      x: 15.103,
+      y: -4.314,
+      shape: "circle",
+      size: 0.91,
+      optional: true,
+      dependencies: ["491D5107B7A6FFCD", "468D4C1249381858", "45D72E4E790DEE89"],
+      tasks: [
+        {
+          id: "499160655FF52639",
+          type: "item",
+          item: "gtceu:gregsingularity_copper_sword"
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 2,
+          id: "4A7175C48CEC73C0"
+        }
+      ]
+    },
+    {
+      id: "48D3A2FD3BEB3A7B",
+      title: "Медная мотыга",
+      description: ["{gs.q.28a45176aa5ce7}"],
+      x: 15.103,
+      y: 8.601,
+      shape: "circle",
+      size: 0.91,
+      optional: true,
+      dependencies: ["491D5107B7A6FFCD", "468D4C1249381858", "45D72E4E790DEE89"],
+      tasks: [
+        {
+          id: "4E6FBAA47F5EDF77",
+          type: "item",
+          item: "gtceu:gregsingularity_copper_hoe"
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 2,
+          id: "4BD20FE59F03F550"
+        }
+      ]
+    },
+    {
+      id: "4AD97253EED77884",
+      title: "Медная лопата",
+      description: ["{gs.q.8d14f200b0eac5}"],
+      x: 15.103,
+      y: -6.109,
+      shape: "circle",
+      size: 0.91,
+      optional: true,
+      dependencies: ["491D5107B7A6FFCD", "468D4C1249381858", "45D72E4E790DEE89"],
+      tasks: [
+        {
+          id: "4B2C37A21D6C86F3",
+          type: "item",
+          item: "gtceu:gregsingularity_copper_shovel"
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 2,
+          id: "48B6BE419628114F"
+        }
+      ]
+    },
+    {
+      id: "4A76CE357623CA6A",
+      title: "Медный шахтёрский молот",
+      description: ["{gs.q.d435c143d99a2e}"],
+      x: 15.103,
+      y: -2.474,
+      shape: "circle",
+      size: 0.91,
+      optional: true,
+      dependencies: ["491D5107B7A6FFCD", "468D4C1249381858", "45D72E4E790DEE89"],
+      tasks: [
+        {
+          id: "4ADCD005888FC118",
+          type: "item",
+          item: "gtceu:gregsingularity_copper_mining_hammer"
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 2,
+          id: "4A6BEFA763EF90DB"
+        }
+      ]
+    },
+    {
+      id: "4D0B250682216FA6",
+      title: "Дробление железа",
+      description: ["{gs.q.fe19de81cc7d8a}"],
+      x: -2.778,
+      y: -5.132,
+      shape: "circle",
+      size: 1.09,
+      dependencies: ["4CD088474AE49C19", "44DEA566E88B53D3"],
+      tasks: [
+        {
+          id: "4F86BDD0D80AD14C",
+          type: "item",
+          item: "gtceu:gregsingularity_iron_grit"
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 2,
+          id: "4D0E1986AE0A1676"
+        }
+      ]
+    },
+    {
+      id: "4D89158C3E05A1AF",
+      title: "Железо после промывки",
+      description: ["{gs.q.4ed21262225f25}"],
+      x: -0.473,
+      y: 1.529,
+      shape: "circle",
+      size: 1.09,
+      dependencies: ["482ACD7AFA0225CC", "4D0B250682216FA6"],
+      tasks: [
+        {
+          id: "43BCB26697110DA4",
+          type: "item",
+          item: "gtceu:gregsingularity_washed_iron_grit"
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 2,
+          id: "4B72807C0D3664CA"
+        }
+      ]
+    },
+    {
+      id: "4DA08EC148756311",
+      title: "Загрузка железной шихты",
+      description: ["{gs.q.66f1d0a9688e9f}"],
+      x: 15.103,
+      y: 3.669,
+      shape: "circle",
+      size: 1.09,
+      dependencies: ["4D89158C3E05A1AF", "4F91B6A200BBB092", "49F90E9F2AFFA0DD"],
+      tasks: [
+        {
+          id: "4EFC159DE3AAE5F0",
+          type: "item",
+          item: "gtceu:gregsingularity_iron_charge"
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 2,
+          id: "48F64177760C56D2"
+        }
+      ]
+    },
+    {
+      id: "4883609C0C4D3B4D",
+      title: "Крица из полевого горна",
+      description: ["{gs.q.d3ce44d4845a47}"],
+      x: 16.729,
+      y: -0.146,
+      shape: "circle",
+      size: 1.09,
+      dependencies: ["4C519A11EA47D76A", "4DA08EC148756311", "4FD1E01A26A77D90"],
+      tasks: [
+        {
+          id: "499200B2F678E1E9",
+          type: "item",
+          item: "gtceu:gregsingularity_iron_bloom"
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 2,
+          id: "4EB86C61CB4D7DEC"
+        }
+      ]
+    },
+    {
+      id: "43C4612F0F6292A1",
+      title: "Ковка железа",
+      description: ["{gs.q.a7e47dec5f9c97}"],
+      x: 19.034,
+      y: 1.763,
+      shape: "circle",
+      size: 1.09,
+      dependencies: ["4883609C0C4D3B4D"],
+      tasks: [
+        {
+          id: "4FD446A71925F8C4",
+          type: "item",
+          item: "minecraft:iron_ingot"
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 2,
+          id: "4B9116F9B223DB5F"
+        }
+      ]
+    },
+    {
+      id: "4650DF862BB30C74",
+      title: "Ручные заклёпки",
+      description: ["{gs.q.6e578a650941d9}"],
+      x: 20.66,
+      y: 0.918,
+      shape: "circle",
+      size: 1.09,
+      dependencies: ["43C4612F0F6292A1"],
+      tasks: [
+        {
+          id: "4C4C53A1F41C5511",
+          type: "item",
+          item: "gtceu:gregsingularity_iron_rivet",
+          count: 2
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 2,
+          id: "47D4C8676E8BA294"
+        }
+      ]
+    },
+    {
+      id: "4F86238C829276F1",
+      title: "Пластина под молотом",
+      description: ["{gs.q.881a9790f24528}"],
+      x: 20.063,
+      y: -5.593,
+      shape: "circle",
+      size: 1.09,
+      dependencies: ["43C4612F0F6292A1"],
+      tasks: [
+        {
+          id: "4A31C9A34FA7CB39",
+          type: "item",
+          item: "gtceu:gregsingularity_hand_forged_plate"
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 2,
+          id: "43FC5C2478387DAB"
+        }
+      ]
+    },
+    {
+      id: "4B60FDD8C3547550",
+      title: "Шарнир для створок",
+      description: ["{gs.q.230fb2fcb510e4}"],
+      x: 21.606,
+      y: -3.407,
+      shape: "circle",
+      size: 1.09,
+      dependencies: ["4F86238C829276F1", "4650DF862BB30C74", "491D5107B7A6FFCD"],
+      tasks: [
+        {
+          id: "4649AFC918FA1796",
+          type: "item",
+          item: "gtceu:gregsingularity_iron_hinge"
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 2,
+          id: "47DA312E3AC606C3"
+        }
+      ]
+    },
+    {
+      id: "43F73BA603870F07",
+      title: "Золото в магнетитовой жиле",
+      description: ["{gs.q.bb0c36d2a3e769}"],
+      x: -2.098,
+      y: 0.427,
+      shape: "circle",
+      size: 0.91,
+      optional: true,
+      dependencies: ["4CD088474AE49C19", "44DEA566E88B53D3"],
+      tasks: [
+        {
+          id: "44697E11B83CE130",
+          type: "item",
+          item: "gtceu:gregsingularity_gold_grit"
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 2,
+          id: "4C2B208567AB91B4"
+        }
+      ]
+    },
+    {
+      id: "4ADFA5E49F791B08",
+      title: "Тяжёлый золотой остаток",
+      description: ["{gs.q.c6253e9e2ed0bc}"],
+      x: -0.473,
+      y: -3.111,
+      shape: "circle",
+      size: 0.91,
+      optional: true,
+      dependencies: ["482ACD7AFA0225CC", "43F73BA603870F07"],
+      tasks: [
+        {
+          id: "4C8DD2C4AB37EAA8",
+          type: "item",
+          item: "gtceu:gregsingularity_washed_gold_grit",
+          count: 3
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 2,
+          id: "4C8569BD092437D6"
+        }
+      ]
+    },
+    {
+      id: "46B7350592B17877",
+      title: "Золотая шихта",
+      description: ["{gs.q.e855ef7b528638}"],
+      x: 10.226,
+      y: 1.978,
+      shape: "circle",
+      size: 0.91,
+      optional: true,
+      dependencies: ["4ADFA5E49F791B08", "4F91B6A200BBB092"],
+      tasks: [
+        {
+          id: "468DCE8A6DBD570E",
+          type: "item",
+          item: "gtceu:gregsingularity_gold_charge"
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 2,
+          id: "40058ECBFE64FB47"
+        }
+      ]
+    },
+    {
+      id: "42F0238A60452AA4",
+      title: "Отливка золота",
+      description: ["{gs.q.634feb85c38cac}"],
+      x: 12.284,
+      y: -0.455,
+      shape: "circle",
+      size: 0.91,
+      optional: true,
+      dependencies: ["4C519A11EA47D76A", "46B7350592B17877", "4FD1E01A26A77D90"],
+      tasks: [
+        {
+          id: "4240DB5DD24BF175",
+          type: "item",
+          item: "minecraft:gold_ingot"
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 2,
+          id: "4BE09E82C18DAC5A"
+        }
+      ]
+    },
+    {
+      id: "44B1CC4455433EFD",
+      title: "Глина на партию тиглей",
+      description: ["{gs.q.4f876fc4a8c3ae}"],
+      x: 8.601,
+      y: -1.343,
+      shape: "circle",
+      size: 0.91,
+      optional: true,
+      dependencies: ["4FD71992F8C53B7D", "42BA7213D0114741"],
+      tasks: [
+        {
+          id: "4E8B9A7F4FE9BF53",
+          type: "item",
+          item: "minecraft:clay_ball",
+          count: 32
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 2,
+          id: "46A9F96378A13FDF"
+        }
+      ]
+    },
+    {
+      id: "40709A14C06A2D5A",
+      title: "Отощитель для печной оснастки",
+      description: ["{gs.q.5aaaa60e6507ed}"],
+      x: 5.35,
+      y: 4.604,
+      shape: "circle",
+      size: 0.91,
+      optional: true,
+      dependencies: ["48F79DB5C825B40D", "42461A09EFC7AF3E"],
+      tasks: [
+        {
+          id: "4CCAB5EB9F55E441",
+          type: "item",
+          item: "gtceu:gregsingularity_sand_temper",
+          count: 12
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 2,
+          id: "44D070216038414B"
+        }
+      ]
+    },
+    {
+      id: "474A572C8FC723D8",
+      title: "Обожжённые вкладыши для ремонта",
+      description: ["{gs.q.2b0bfb09a3588f}"],
+      x: 6.975,
+      y: 6.354,
+      shape: "circle",
+      size: 0.91,
+      optional: true,
+      dependencies: ["4A969DC8CC61D772", "406FCCBDC3668AE7"],
+      tasks: [
+        {
+          id: "4EC9F8D56109B91F",
+          type: "item",
+          item: "gtceu:gregsingularity_fired_lining",
+          count: 8
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 2,
+          id: "4B70C100E55CE26D"
+        }
+      ]
+    },
+    {
+      id: "4064C3BCA0E201D0",
+      title: "Тигли под шесть ручных плавок",
+      description: ["{gs.q.8016d93a86caad}"],
+      x: 16.729,
+      y: -1.892,
+      shape: "circle",
+      size: 0.91,
+      optional: true,
+      dependencies: ["4F91B6A200BBB092", "4B77FB5B85B13193", "4DA08EC148756311"],
+      tasks: [
+        {
+          id: "43A5FF100BC7AF22",
+          type: "item",
+          item: "gtceu:gregsingularity_fired_crucible",
+          count: 6
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 2,
+          id: "42032B453BF266B7"
+        }
+      ]
+    },
+    {
+      id: "40B14F684A305378",
+      title: "Древесный уголь для шихты и печи",
+      description: ["{gs.q.82756a64a8a27b}"],
+      x: 13.478,
+      y: 3.962,
+      shape: "circle",
+      size: 0.91,
+      optional: true,
+      dependencies: ["49F90E9F2AFFA0DD", "4F970C29ED1DBD0D"],
+      tasks: [
+        {
+          id: "441C04044AB7F6AB",
+          type: "item",
+          item: "minecraft:charcoal",
+          count: 32
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 2,
+          id: "4B8DD549D088723E"
+        }
+      ]
+    },
+    {
+      id: "4EC650742980202D",
+      title: "Концентрат на пять медных плавок",
+      description: ["{gs.q.937403b384b043}"],
+      x: 12.113,
+      y: -1.921,
+      shape: "circle",
+      size: 0.91,
+      optional: true,
+      dependencies: ["41689E048458B753", "4B77FB5B85B13193"],
+      tasks: [
+        {
+          id: "4F66A7C21C9BC527",
+          type: "item",
+          item: "gtceu:gregsingularity_washed_copper_grit",
+          count: 10
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 2,
+          id: "46F9883E264CAB76"
+        }
+      ]
+    },
+    {
+      id: "4989FA82BE9BBF8D",
+      title: "Партия железных криц под молот",
+      description: ["{gs.q.70108ed7695638}"],
+      x: 19.98,
+      y: -2.297,
+      shape: "circle",
+      size: 0.91,
+      optional: true,
+      dependencies: ["4883609C0C4D3B4D", "43C4612F0F6292A1"],
+      tasks: [
+        {
+          id: "4C79627C89678C97",
+          type: "item",
+          item: "gtceu:gregsingularity_iron_bloom",
+          count: 4
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 2,
+          id: "44AA00C271A25626"
+        }
+      ]
+    },
+    {
+      id: "4236558E0C959DD2",
+      title: "Грубые листы для зубьев пилы",
+      description: ["{gs.q.c51df88264cd46}"],
+      x: 23.231,
+      y: -8.539,
+      shape: "circle",
+      size: 0.91,
+      optional: true,
+      dependencies: ["4F86238C829276F1", "4C867C6D96BA473A"],
+      tasks: [
+        {
+          id: "491567A7A13CB32F",
+          type: "item",
+          item: "gtceu:gregsingularity_hand_forged_plate",
+          count: 6
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 2,
+          id: "4255A0B4EC351F67"
+        }
+      ]
+    },
+    {
+      id: "471D9BBD22EBD8D8",
+      title: "Запас железных заклёпок",
+      description: ["{gs.q.5033a97351099e}"],
+      x: 23.231,
+      y: -1.201,
+      shape: "circle",
+      size: 0.91,
+      optional: true,
+      dependencies: ["4650DF862BB30C74", "4B60FDD8C3547550"],
+      tasks: [
+        {
+          id: "47B83C0C176A40F8",
+          type: "item",
+          item: "gtceu:gregsingularity_iron_rivet",
+          count: 12
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 2,
+          id: "4B59063D4DF9AA44"
+        }
+      ]
+    },
+    {
+      id: "42B7165513418E0A",
+      title: "Кованые ленты для печных узлов",
+      description: ["{gs.q.718b28fb63ac8c}"],
+      x: 17.409,
+      y: 5.375,
+      shape: "circle",
+      size: 0.91,
+      optional: true,
+      dependencies: ["491D5107B7A6FFCD", "4DA08EC148756311", "427909B3358090BF"],
+      tasks: [
+        {
+          id: "49593F27D6483BAE",
+          type: "item",
+          item: "gtceu:gregsingularity_copper_strap",
+          count: 8
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 2,
+          id: "437B429D81176112"
+        }
+      ]
+    },
+    {
+      id: "41EEF99E3DB32CC9",
+      title: "Золото для точёных контактов",
+      description: ["{gs.q.e88f7af823a735}"],
+      x: 13.478,
+      y: -8.081,
+      shape: "circle",
+      size: 0.91,
+      optional: true,
+      dependencies: ["42F0238A60452AA4"],
+      tasks: [
+        {
+          id: "49CDF0AFDE6446B9",
+          type: "item",
+          item: "minecraft:gold_ingot",
+          count: 4
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 2,
+          id: "4310C129048E06BD"
+        }
+      ]
+    },
+    {
+      id: "486E81E7FEAF809D",
+      title: "Отмучивание глины",
+      description: ["{gs.q.ad666bdec0c13b}"],
+      x: -5.35,
+      y: 3.613,
+      shape: "circle",
+      size: 1.09,
+      dependencies: ["4FD71992F8C53B7D"],
+      tasks: [
+        {
+          id: "4F09BFB1E3DED9DF",
+          type: "item",
+          item: "gtceu:gregsingularity_clay_slip_cake",
+          count: 2
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 2,
+          id: "41C3380B6F6D0766"
+        }
+      ]
+    },
+    {
+      id: "4FD3C364ACEF40D7",
+      title: "Черепок для шамота",
+      description: ["{gs.q.8878f177a7b7e9}"],
+      x: -3.724,
+      y: 1.313,
+      shape: "circle",
+      size: 1.09,
+      dependencies: ["486E81E7FEAF809D", "42C21930549F51D4"],
+      tasks: [
+        {
+          id: "4A6D34E3B1B7EB92",
+          type: "item",
+          item: "gtceu:gregsingularity_kiln_biscuit"
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 2,
+          id: "4A18876AEF8881C9"
+        }
+      ]
+    },
+    {
+      id: "42D0986EF4F7C94E",
+      title: "Зерно шамота",
+      description: ["{gs.q.7644ac016fdf1a}"],
+      x: -2.098,
+      y: 4.795,
+      shape: "circle",
+      size: 1.09,
+      dependencies: ["4FD3C364ACEF40D7", "4CD088474AE49C19"],
+      tasks: [
+        {
+          id: "4593D41DA7B27E55",
+          type: "item",
+          item: "gtceu:gregsingularity_chamotte",
+          count: 2
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 2,
+          id: "498D8526DB18A191"
+        }
+      ]
+    },
+    {
+      id: "47FBC0ADC1036D17",
+      title: "Набивка огнеупора",
+      description: ["{gs.q.267754e8380fe8}"],
+      x: -0.473,
+      y: 3.485,
+      shape: "circle",
+      size: 1.09,
+      dependencies: ["42D0986EF4F7C94E", "48F79DB5C825B40D", "486E81E7FEAF809D"],
+      tasks: [
+        {
+          id: "4BE81FD7D607F295",
+          type: "item",
+          item: "gtceu:gregsingularity_ramming_mix",
+          count: 3
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 2,
+          id: "4C5BB29F8C82B758"
+        }
+      ]
+    },
+    {
+      id: "489C435767950A4A",
+      title: "Канал для дутья",
+      description: ["{gs.q.089051ccc15335}"],
+      x: 1.153,
+      y: 4.779,
+      shape: "circle",
+      size: 1.09,
+      dependencies: ["47FBC0ADC1036D17", "4F6874E031173E06"],
+      tasks: [
+        {
+          id: "4DC17BF4CD2217DE",
+          type: "item",
+          item: "gtceu:gregsingularity_green_tuyere"
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 2,
+          id: "49CEB0192BCE325D"
+        }
+      ]
+    },
+    {
+      id: "4BFC2689B5584A03",
+      title: "Обжиг фурмы",
+      description: ["{gs.q.c7ad4837658847}"],
+      x: 6.975,
+      y: -1.851,
+      shape: "circle",
+      size: 1.09,
+      dependencies: ["489C435767950A4A", "406FCCBDC3668AE7"],
+      tasks: [
+        {
+          id: "4C2ED1B61EFDBA7E",
+          type: "item",
+          item: "gtceu:gregsingularity_fired_tuyere"
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 2,
+          id: "435D3FB7B583C4D7"
+        }
+      ]
+    },
+    {
+      id: "444779701F1F7683",
+      title: "Отпечаток под слиток",
+      description: ["{gs.q.da08ad13f027aa}"],
+      x: 1.153,
+      y: -1.31,
+      shape: "circle",
+      size: 1.09,
+      dependencies: ["47FBC0ADC1036D17", "4FD3C364ACEF40D7"],
+      tasks: [
+        {
+          id: "49C41A982D2629C0",
+          type: "item",
+          item: "gtceu:gregsingularity_green_ingot_mould"
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 2,
+          id: "4E57C7F9C5BDCB27"
+        }
+      ]
+    },
+    {
+      id: "4FD1E01A26A77D90",
+      title: "Две изложницы",
+      description: ["{gs.q.cea4fc968c09ef}"],
+      x: 7.655,
+      y: -0.128,
+      shape: "circle",
+      size: 1.09,
+      dependencies: ["444779701F1F7683", "406FCCBDC3668AE7"],
+      tasks: [
+        {
+          id: "4D2FFA77CBBA1062",
+          type: "item",
+          item: "gtceu:gregsingularity_ingot_mould",
+          count: 2
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 2,
+          id: "47193E482924A427"
+        }
+      ]
+    },
+    {
+      id: "4E67249290D79101",
+      title: "Мехи у топки",
+      description: ["{gs.q.b07bd80ffcd686}"],
+      x: -6.03,
+      y: 2.09,
+      shape: "circle",
+      size: 1.09,
+      dependencies: ["493BCB782DD7F53E", "45D72E4E790DEE89", "4A88897457730988", "44F44EB6168E16BC"],
+      tasks: [
+        {
+          id: "47BB1BCCFFCAB9A1",
+          type: "item",
+          item: "gtceu:gregsingularity_hearth_bellows"
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 2,
+          id: "4D54DF143E1056A7"
+        }
+      ]
+    },
+    {
+      id: "43B6BE56116512A7",
+      title: "Огнеупорная кладка горна",
+      description: ["{gs.q.156b30913bac5a}"],
+      x: 6.975,
+      y: -3.567,
+      shape: "circle",
+      size: 1.09,
+      dependencies: ["4A969DC8CC61D772", "406FCCBDC3668AE7"],
+      tasks: [
+        {
+          id: "4265F8F6C0DA4D90",
+          type: "item",
+          item: "gtceu:gregsingularity_bloomery_masonry",
+          count: 15
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 2,
+          id: "48500DE685ED97DA"
+        }
+      ]
+    },
+    {
+      id: "4865C2481A547F87",
+      title: "Переход на узкую шахту",
+      description: ["{gs.q.d0a422fb793954}"],
+      x: 8.601,
+      y: -5.349,
+      shape: "circle",
+      size: 1.09,
+      dependencies: ["43B6BE56116512A7", "4BFC2689B5584A03"],
+      tasks: [
+        {
+          id: "446B785323859FA2",
+          type: "item",
+          item: "gtceu:gregsingularity_bloomery_shoulder"
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 2,
+          id: "4447DC74201A2D2E"
+        }
+      ]
+    },
+    {
+      id: "44E632567E0C43AF",
+      title: "Верхний венец",
+      description: ["{gs.q.e1006cec889c9a}"],
+      x: 8.601,
+      y: 1.549,
+      shape: "circle",
+      size: 1.09,
+      dependencies: ["43B6BE56116512A7", "42D0986EF4F7C94E", "4FD3C364ACEF40D7"],
+      tasks: [
+        {
+          id: "44D0F0BC1BAFC0D1",
+          type: "item",
+          item: "gtceu:gregsingularity_bloomery_stack"
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 2,
+          id: "49CD7C1271007E5B"
+        }
+      ]
+    },
+    {
+      id: "4B37485643F4B01A",
+      title: "Чаша у выпускного носка",
+      description: ["{gs.q.51221b9bf020c1}"],
+      x: 8.601,
+      y: -7.011,
+      shape: "circle",
+      size: 1.09,
+      dependencies: ["43B6BE56116512A7", "4FD1E01A26A77D90"],
+      tasks: [
+        {
+          id: "457013FA74DCE6DA",
+          type: "item",
+          item: "gtceu:gregsingularity_bloomery_casting_basin"
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 2,
+          id: "4E188ACDA82C4D14"
+        }
+      ]
+    },
+    {
+      id: "4C519A11EA47D76A",
+      title: "Сборка шахтного горна",
+      description: ["{gs.q.10b6ccf8719620}"],
+      x: 10.566,
+      y: -1.162,
+      shape: "circle",
+      size: 1.55,
+      dependencies: ["4865C2481A547F87", "44E632567E0C43AF", "4B37485643F4B01A", "4E67249290D79101", "406FCCBDC3668AE7", "42461A09EFC7AF3E"],
+      tasks: [
+        {
+          id: "4EA7F97C2F0493DB",
+          type: "item",
+          item: "gtceu:field_bloomery"
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 2,
+          id: "4C898FB2B39E9C72"
+        }
+      ]
+    },
+    {
+      id: "427909B3358090BF",
+      title: "Медная втулка вала",
+      description: ["{gs.q.8c178339052e8c}"],
+      x: 15.783,
+      y: 2.234,
+      shape: "circle",
+      size: 1.09,
+      dependencies: ["491D5107B7A6FFCD"],
+      tasks: [
+        {
+          id: "41E6C51430CC71A4",
+          type: "item",
+          item: "gtceu:gregsingularity_shaft_bushing"
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 2,
+          id: "4BAF6D68E6F9262E"
+        }
+      ]
+    },
+    {
+      id: "418189C36C86241C",
+      title: "Обод с опорами",
+      description: ["{gs.q.6310e903a7ba6c}"],
+      x: 24.857,
+      y: -0.518,
+      shape: "circle",
+      size: 1.09,
+      dependencies: ["4A6B9BD3DB73CDD4", "48F933CA7A837F03", "493BCB782DD7F53E"],
+      tasks: [
+        {
+          id: "49BBDB442001D280",
+          type: "item",
+          item: "gtceu:gregsingularity_gear_rim"
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 2,
+          id: "4015FDEA66ED8F59"
+        }
+      ]
+    },
+    {
+      id: "42A3C7AE08EAED9A",
+      title: "Реечное дно для промывки",
+      description: ["{gs.q.c4df514e278b8b}"],
+      x: -15.103,
+      y: -4.216,
+      shape: "circle",
+      size: 1.09,
+      dependencies: ["4A88897457730988", "4F6874E031173E06", "44F44EB6168E16BC"],
+      tasks: [
+        {
+          id: "46722FD3F90D7E5B",
+          type: "item",
+          item: "gtceu:gregsingularity_wheel_segment",
+          count: 2
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 2,
+          id: "49B102F23F1DB236"
+        }
+      ]
+    },
+    {
+      id: "4C867C6D96BA473A",
+      title: "Зубья для полотна",
+      description: ["{gs.q.6e6482135e4dfc}"],
+      x: 22.286,
+      y: -5.148,
+      shape: "circle",
+      size: 1.09,
+      dependencies: ["4F86238C829276F1", "4650DF862BB30C74"],
+      tasks: [
+        {
+          id: "410BDCC78A8CD117",
+          type: "item",
+          item: "gtceu:gregsingularity_saw_teeth"
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 2,
+          id: "45F71E9499D012E8"
+        }
+      ]
+    },
+    {
+      id: "4CA6ADB18CCFF965",
+      title: "Сборное полотно",
+      description: ["{gs.q.9109b8dd8d9578}"],
+      x: 23.231,
+      y: 2.639,
+      shape: "circle",
+      size: 1.09,
+      dependencies: ["4C867C6D96BA473A"],
+      tasks: [
+        {
+          id: "44B483EC5F4D9513",
+          type: "item",
+          item: "gtceu:gregsingularity_saw_blade"
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 2,
+          id: "4E372E02819D7573"
+        }
+      ]
+    },
+    {
+      id: "4975F2C8A1CEDA75",
+      title: "Железный лист на подкладке",
+      description: ["{gs.q.fe65bd151bcd8d}"],
+      x: 23.231,
+      y: 4.514,
+      shape: "circle",
+      size: 1.09,
+      dependencies: ["469A55FCA93CAF3C", "43C4612F0F6292A1"],
+      tasks: [
+        {
+          id: "4AE9D6889ACEBC0B",
+          type: "item",
+          item: "gtceu:iron_plate"
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 2,
+          id: "4E0C2A877EAFC2D3"
+        }
+      ]
+    },
+    {
+      id: "4902DE3C92891C55",
+      title: "Железная кирка для глубокой добычи",
+      description: ["{gs.q.f61d7161f578c1}"],
+      x: 24.857,
+      y: -2.15,
+      shape: "circle",
+      size: 1.09,
+      dependencies: ["4975F2C8A1CEDA75", "4650DF862BB30C74", "468D4C1249381858", "45D72E4E790DEE89"],
+      tasks: [
+        {
+          id: "4357330B8C4B8B16",
+          type: "item",
+          item: "gtceu:iron_pickaxe"
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 2,
+          id: "461972BB8568BC7B"
+        }
+      ]
+    },
+    {
+      id: "4CA8AC099D33AB3B",
+      title: "Медная пластина вручную",
+      description: ["{gs.q.fa87f2bd570c09}"],
+      x: 23.231,
+      y: -2.836,
+      shape: "circle",
+      size: 1.09,
+      dependencies: ["469A55FCA93CAF3C", "4F970C29ED1DBD0D"],
+      tasks: [
+        {
+          id: "400304C7EFFFE612",
+          type: "item",
+          item: "gtceu:copper_plate"
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 2,
+          id: "45A9314AAD6577EB"
+        }
+      ]
+    },
+    {
+      id: "45255327AE91F770",
+      title: "Тканая основа ремня",
+      description: ["{gs.q.bc4040280c3f5f}"],
+      x: -16.729,
+      y: -2.061,
+      shape: "circle",
+      size: 1.09,
+      dependencies: ["45D72E4E790DEE89"],
+      tasks: [
+        {
+          id: "43A2E8E20D95920A",
+          type: "item",
+          item: "gtceu:gregsingularity_woven_drive_belt",
+          count: 4
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 2,
+          id: "4D97158D05E37C62"
+        }
+      ]
+    },
+    {
+      id: "4295F7650B36960B",
+      title: "Первое оловянное сырьё",
+      description: ["{gs.q.5d9421f7432bce}"],
+      x: -2.778,
+      y: -6.91,
+      shape: "circle",
+      size: 1.09,
+      dependencies: ["4CD088474AE49C19", "44DEA566E88B53D3"],
+      tasks: [
+        {
+          id: "40F26296D746CF98",
+          type: "item",
+          item: "gtceu:gregsingularity_tin_grit"
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 2,
+          id: "49A959901FDFD17A"
+        }
+      ]
+    },
+    {
+      id: "4F8C9D44DA0E4DC9",
+      title: "Олово для бронзовой плавки",
+      description: ["{gs.q.385069268462bf}"],
+      x: -0.473,
+      y: -4.689,
+      shape: "circle",
+      size: 1.09,
+      dependencies: ["482ACD7AFA0225CC", "4295F7650B36960B"],
+      tasks: [
+        {
+          id: "4837E96C371900E0",
+          type: "item",
+          item: "gtceu:gregsingularity_washed_tin_grit"
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 2,
+          id: "45B2584BDF1B0D9A"
+        }
+      ]
+    },
+    {
+      id: "472A53268625DCD7",
+      title: "Шихта для плавки олова",
+      description: ["{gs.q.fdb7781ed7df68}"],
+      x: 10.226,
+      y: 0.483,
+      shape: "circle",
+      size: 1.09,
+      dependencies: ["4F8C9D44DA0E4DC9", "4F91B6A200BBB092", "49F90E9F2AFFA0DD"],
+      tasks: [
+        {
+          id: "465E189A7EAEA893",
+          type: "item",
+          item: "gtceu:gregsingularity_tin_charge"
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 2,
+          id: "412F3FEFFD7A6179"
+        }
+      ]
+    },
+    {
+      id: "43DD512594965578",
+      title: "Отдельная плавка олова",
+      description: ["{gs.q.d65142232726e6}"],
+      x: 11.852,
+      y: 3.119,
+      shape: "circle",
+      size: 1.09,
+      dependencies: ["4C519A11EA47D76A", "472A53268625DCD7", "4FD1E01A26A77D90"],
+      tasks: [
+        {
+          id: "47F70EF12A2DAB6F",
+          type: "item",
+          item: "gtceu:tin_ingot"
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 2,
+          id: "48BF432ECC70FEB8"
+        }
+      ]
+    },
+    {
+      id: "46891B6776223889",
+      title: "Медно-оловянная шихта",
+      description: ["{gs.q.5b8b8a24a5ae4a}"],
+      x: 10.226,
+      y: 4.454,
+      shape: "circle",
+      size: 1.09,
+      dependencies: ["42D0986EF4F7C94E", "41689E048458B753", "4F8C9D44DA0E4DC9", "4F91B6A200BBB092"],
+      tasks: [
+        {
+          id: "4FD7BC336D1CDC46",
+          type: "item",
+          item: "gtceu:gregsingularity_bronze_charge"
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 2,
+          id: "46B2812AD67D6DD7"
+        }
+      ]
+    },
+    {
+      id: "48D37EA483665B88",
+      title: "Первый слиток бронзы",
+      description: ["{gs.q.9a93b6ce4a3da1}"],
+      x: 13.818,
+      y: 2.058,
+      shape: "circle",
+      size: 1.9,
+      dependencies: ["4D892CF91E87A0D8", "4FD1E01A26A77D90"],
+      tasks: [
+        {
+          id: "4855AF6218B6B815",
+          type: "item",
+          item: "gtceu:bronze_ingot"
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 2,
+          id: "48705FC5C3084703"
+        }
+      ]
+    },
+    {
+      id: "48F933CA7A837F03",
+      title: "Кованая бронзовая пластина",
+      description: ["{gs.q.f7d242106d4cac}"],
+      x: 23.231,
+      y: 1.057,
+      shape: "circle",
+      size: 1.09,
+      dependencies: ["48D37EA483665B88", "469A55FCA93CAF3C"],
+      tasks: [
+        {
+          id: "468A3E10152CF40F",
+          type: "item",
+          item: "gtceu:bronze_plate"
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 2,
+          id: "48CFA6CF9E73DC76"
+        }
+      ]
+    },
+    {
+      id: "490956E7FD293643",
+      title: "Заготовка котельного листа",
+      description: ["{gs.q.2f0ccdf7da63db}"],
+      x: 25.537,
+      y: 4.275,
+      shape: "circle",
+      size: 1.09,
+      dependencies: ["48F933CA7A837F03", "469A55FCA93CAF3C"],
+      tasks: [
+        {
+          id: "4931E9269AD36968",
+          type: "item",
+          item: "gtceu:gregsingularity_stamped_bronze_blank"
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 2,
+          id: "4C403FA032FF1277"
+        }
+      ]
+    },
+    {
+      id: "44B031D5213F50F8",
+      title: "Втулки на разводку валов",
+      description: ["{gs.q.c4a43f9d4878cc}"],
+      x: 18.533,
+      y: 0.113,
+      shape: "circle",
+      size: 0.91,
+      optional: true,
+      dependencies: ["427909B3358090BF", "4A6B9BD3DB73CDD4"],
+      tasks: [
+        {
+          id: "40DA2D93171D97E8",
+          type: "item",
+          item: "gtceu:gregsingularity_shaft_bushing",
+          count: 12
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 2,
+          id: "4EE63588B61540BB"
+        }
+      ]
+    },
+    {
+      id: "4680CA5094134780",
+      title: "Медные листы для контактов и кабелей",
+      description: ["{gs.q.1eddaf7b92a7b7}"],
+      x: 25.537,
+      y: 0.848,
+      shape: "circle",
+      size: 0.91,
+      optional: true,
+      dependencies: ["4CA8AC099D33AB3B"],
+      tasks: [
+        {
+          id: "45117594A97DB68E",
+          type: "item",
+          item: "gtceu:copper_plate",
+          count: 12
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 2,
+          id: "44C0F69FB928502E"
+        }
+      ]
+    },
+    {
+      id: "41804B297EB58381",
+      title: "Запасные полотна для лесопилки",
+      description: ["{gs.q.2ae3eb344aa42a}"],
+      x: 25.537,
+      y: -4.283,
+      shape: "circle",
+      size: 0.91,
+      optional: true,
+      dependencies: ["4CA6ADB18CCFF965"],
+      tasks: [
+        {
+          id: "4973652D5B8B1628",
+          type: "item",
+          item: "gtceu:gregsingularity_saw_blade",
+          count: 2
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 2,
+          id: "4A9DD5C47A0FDEF2"
+        }
+      ]
+    },
+    {
+      id: "433CEF2C9CCF4B87",
+      title: "Заготовки конвейерных ремней",
+      description: ["{gs.q.4ff7408f92195f}"],
+      x: -15.783,
+      y: 6.676,
+      shape: "circle",
+      size: 0.91,
+      optional: true,
+      dependencies: ["45255327AE91F770"],
+      tasks: [
+        {
+          id: "4C35682E9F715A82",
+          type: "item",
+          item: "gtceu:gregsingularity_woven_drive_belt",
+          count: 4
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 2,
+          id: "4FA9FFF445ACBE6D"
+        }
+      ]
+    },
+    {
+      id: "4D0C07F1AC582F8B",
+      title: "Бронзовые листы под второй проход",
+      description: ["{gs.q.31d428187c349f}"],
+      x: 27.162,
+      y: 2.799,
+      shape: "circle",
+      size: 0.91,
+      optional: true,
+      dependencies: ["48F933CA7A837F03", "490956E7FD293643"],
+      tasks: [
+        {
+          id: "4AD6E5F3F3C944FA",
+          type: "item",
+          item: "gtceu:bronze_plate",
+          count: 10
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 2,
+          id: "4B66718CD5A8F49F"
+        }
+      ]
+    },
+    {
+      id: "482ACD7AFA0225CC",
+      title: "Промывочный жёлоб у воды",
+      description: ["{gs.q.af076d856dcf73}"],
+      x: -5.69,
+      y: -2.338,
+      shape: "circle",
+      size: 1.55,
+      dependencies: ["42A3C7AE08EAED9A", "493BCB782DD7F53E", "44F44EB6168E16BC"],
+      tasks: [
+        {
+          id: "45A729DF1B45459F",
+          type: "item",
+          item: "gtceu:gregsingularity_ore_washing_trough"
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 2,
+          id: "4DCEB5FA22BD35ED"
+        }
+      ]
+    },
+    {
+      id: "4A6B9BD3DB73CDD4",
+      title: "Шпиндель на двух втулках",
+      description: ["{gs.q.a237b35f7c7162}"],
+      x: 17.409,
+      y: 3.559,
+      shape: "circle",
+      size: 1.09,
+      dependencies: ["427909B3358090BF", "48A2A3262AA37D5A", "468D4C1249381858"],
+      tasks: [
+        {
+          id: "4F84CD63AF08E2F9",
+          type: "item",
+          item: "gtceu:gregsingularity_turned_spindle"
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 2,
+          id: "47C814528B7AA291"
+        }
+      ]
+    },
+    {
+      id: "45C9218EEB66F981",
+      title: "Камень для бегуна",
+      description: ["{gs.q.46f9df6e717886}"],
+      x: 18.354,
+      y: 7,
+      shape: "circle",
+      size: 1.09,
+      dependencies: ["4A6B9BD3DB73CDD4", "427909B3358090BF", "406FCCBDC3668AE7"],
+      tasks: [
+        {
+          id: "451EDB6BC0277DBA",
+          type: "item",
+          item: "gtceu:gregsingularity_grinding_runner"
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 2,
+          id: "417041D3F7DCC37D"
+        }
+      ]
+    },
+    {
+      id: "469A55FCA93CAF3C",
+      title: "Подкладка для ручной ковки",
+      description: ["{gs.q.40696acfb53e08}"],
+      x: 21.606,
+      y: -0.386,
+      shape: "circle",
+      size: 1.09,
+      dependencies: ["4F86238C829276F1", "491D5107B7A6FFCD", "4A969DC8CC61D772", "4CD088474AE49C19"],
+      tasks: [
+        {
+          id: "4A4ACDF565CD4985",
+          type: "item",
+          item: "gtceu:gregsingularity_forging_saddle"
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 2,
+          id: "4E518A0DB0FC5860"
+        }
+      ]
+    },
+    {
+      id: "4A41009F7DE93092",
+      title: "Цилиндр ручного насоса",
+      description: ["{gs.q.1ba7baf7c427d4}"],
+      x: 24.857,
+      y: 5.697,
+      shape: "circle",
+      size: 0.91,
+      dependencies: ["4A6B9BD3DB73CDD4", "4CA8AC099D33AB3B", "427909B3358090BF"],
+      tasks: [
+        {
+          id: "45D35419099DBDB6",
+          type: "item",
+          item: "gtceu:gregsingularity_hand_pump_barrel"
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 2,
+          id: "487AB08C8063C000"
+        }
+      ]
+    },
+    {
+      id: "4D892CF91E87A0D8",
+      title: "Прокалка бронзовой шихты",
+      description: ["{gs.q.d199543d3b9563}"],
+      x: 11.852,
+      y: -3.324,
+      shape: "circle",
+      size: 1.09,
+      dependencies: ["46891B6776223889", "4C519A11EA47D76A", "49F90E9F2AFFA0DD"],
+      tasks: [
+        {
+          id: "4CD4F7E9F74D9CFF",
+          type: "item",
+          item: "gtceu:gregsingularity_roasted_alloy_feed"
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 2,
+          id: "4F440FE536E8DCA8"
+        }
+      ]
+    },
+    {
+      id: "4008F1BF994FA57A",
+      title: "Вторая полость изложницы",
+      description: ["{gs.q.02a05cb5b1f159}"],
+      x: 24.857,
+      y: 2.402,
+      shape: "circle",
+      size: 0.91,
+      optional: true,
+      dependencies: ["48F933CA7A837F03", "491D5107B7A6FFCD", "4650DF862BB30C74", "4FD1E01A26A77D90"],
+      tasks: [
+        {
+          id: "4CA6D0A5B25F9E25",
+          type: "item",
+          item: "gtceu:gregsingularity_bronze_mould_frame"
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 2,
+          id: "4AC05F83C17EFAB3"
+        }
+      ]
+    },
+    {
+      id: "44140E9BE976F7AA",
+      title: "Верстак со складом",
+      description: ["{gs.q.3c47bbca167ed5}"],
+      x: -10.542,
+      y: 2.482,
+      shape: "circle",
+      size: 1,
+      optional: true,
+      dependencies: ["44E5E24E52DC8208"],
+      tasks: [
+        {
+          type: "item",
+          item: "craftingstation:crafting_station",
+          count: 1,
+          id: "4192008110FE5047"
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 2,
+          id: "4413A3E7BBFEF5EE"
+        }
+      ]
+    },
+    {
+      id: "47C60DF5559F4309",
+      title: "Порядок в сетке",
+      description: ["{gs.q.d389ba7fd478a4}"],
+      x: -9.199,
+      y: 3.441,
+      shape: "circle",
+      size: 1,
+      optional: true,
+      dependencies: ["44140E9BE976F7AA"],
+      tasks: [
+        {
+          type: "checkmark",
+          id: "4BF23C521507D7AC"
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 2,
+          id: "4A6A9C8FC66BAD3D"
+        }
+      ]
+    },
+    {
+      id: "42D2FA02617F8F51",
+      title: "Поиск по сундукам",
+      description: ["{gs.q.b2819bd28ca039}"],
+      x: -13.842,
+      y: 2.482,
+      shape: "circle",
+      size: 1,
+      optional: true,
+      dependencies: ["44E5E24E52DC8208"],
+      tasks: [
+        {
+          type: "checkmark",
+          id: "4CB8F09E7B6F9D9A"
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 2,
+          id: "4EA8AE771AA1B864"
+        }
+      ]
+    },
+    {
+      id: "4B1E0E7FA4CF3EF1",
+      title: "Заказ снабжения Начало",
+      description: ["{gs.q.ff7e75f7d6503d}"],
+      x: -13.303,
+      y: 4.381,
+      shape: "circle",
+      size: 1,
+      optional: true,
+      dependencies: ["44E5E24E52DC8208", "4D615F0A712CEC5D"],
+      can_repeat: true,
+      repeat_cooldown: 300,
+      tasks: [
+        {
+          type: "item",
+          item: "minecraft:stick",
+          count: 96,
+          consume_items: true,
+          id: "4B149F9CABE3338E"
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 3,
+          id: "46FC11FCFFEEA579",
+          team_reward: true
+        }
+      ]
     }
   ]
 }

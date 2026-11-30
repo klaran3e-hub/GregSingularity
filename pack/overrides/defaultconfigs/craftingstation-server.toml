@@ -1,0 +1,3 @@
+[general]
+	"display side inventories in crafting grid" = true
+	"use whitelist for detecting storage blocks" = true

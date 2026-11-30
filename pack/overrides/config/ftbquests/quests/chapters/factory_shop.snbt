@@ -1,0 +1,6130 @@
+{
+  filename: "factory_shop",
+  title: "Заводской магазин",
+  icon: "gtceu:gregsingularity_factory_token",
+  id: "46E29B0CC207335F",
+  order_index: 22,
+  group: "4B3A7DE788D29CA5",
+  default_hide_dependency_lines: true,
+  quests: [
+    {
+      id: "4D615F0A712CEC5D",
+      title: "Заводская касса",
+      description: ["{gs.q.82a914e32c4184}"],
+      x: -2.5,
+      y: 0,
+      shape: "circle",
+      size: 1.25,
+      optional: true,
+      icon: "gtceu:gregsingularity_factory_token",
+      tasks: [
+        {
+          type: "checkmark",
+          id: "494D4A9127BE6E6B"
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 5,
+          id: "4CC7C958D1855112"
+        }
+      ]
+    },
+    {
+      id: "43F88AB66CAED996",
+      title: "Снабжение Начало",
+      description: ["{gs.q.be8e6f450988b6}"],
+      x: 0,
+      y: -30.5,
+      shape: "circle",
+      size: 1,
+      optional: true,
+      icon: "minecraft:crafting_table",
+      dependencies: ["4D615F0A712CEC5D", "44E5E24E52DC8208"],
+      tasks: [
+        {
+          type: "checkmark",
+          id: "461B01312680FA54"
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 5,
+          id: "4AC6062EDE7A37DB"
+        }
+      ]
+    },
+    {
+      id: "406CA0BD4A84AA69",
+      title: "Хлеб ×4",
+      description: ["{gs.q.22799c610852c1}"],
+      x: 2.2,
+      y: -30.5,
+      shape: "circle",
+      size: 1,
+      optional: true,
+      icon: "minecraft:bread",
+      dependencies: ["43F88AB66CAED996"],
+      can_repeat: true,
+      repeat_cooldown: 10,
+      tasks: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 4,
+          consume_items: true,
+          id: "4AD01121E742A229"
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "minecraft:bread",
+          count: 4,
+          id: "43114879D79FE0F3",
+          team_reward: true
+        }
+      ]
+    },
+    {
+      id: "4D0B5EF6FE6C26E1",
+      title: "Верёвка ×8",
+      description: ["{gs.q.e8d1adfabc895e}"],
+      x: 4.050000000000001,
+      y: -30.5,
+      shape: "circle",
+      size: 1,
+      optional: true,
+      icon: "minecraft:string",
+      dependencies: ["43F88AB66CAED996"],
+      can_repeat: true,
+      repeat_cooldown: 10,
+      tasks: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 6,
+          consume_items: true,
+          id: "4EB331BCFF7BC6BE"
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "minecraft:string",
+          count: 8,
+          id: "42C999E332717C2D",
+          team_reward: true
+        }
+      ]
+    },
+    {
+      id: "472EDBC38068DAF6",
+      title: "Факелы ×16",
+      description: ["{gs.q.e8d1adfabc895e}"],
+      x: 5.9,
+      y: -30.5,
+      shape: "circle",
+      size: 1,
+      optional: true,
+      icon: "minecraft:torch",
+      dependencies: ["43F88AB66CAED996"],
+      can_repeat: true,
+      repeat_cooldown: 10,
+      tasks: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 6,
+          consume_items: true,
+          id: "4BF1F8A296E20E7C"
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "minecraft:torch",
+          count: 16,
+          id: "4798BB330169B518",
+          team_reward: true
+        }
+      ]
+    },
+    {
+      id: "4B2F8569138771C1",
+      title: "Кожаный запас ×4",
+      description: ["{gs.q.959314728d6d2a}"],
+      x: 7.750000000000001,
+      y: -30.5,
+      shape: "circle",
+      size: 1,
+      optional: true,
+      icon: "minecraft:leather",
+      dependencies: ["43F88AB66CAED996"],
+      can_repeat: true,
+      repeat_cooldown: 10,
+      tasks: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 9,
+          consume_items: true,
+          id: "404BCBE7885C3D3A"
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "minecraft:leather",
+          count: 4,
+          id: "44E46727BB79FBFC",
+          team_reward: true
+        }
+      ]
+    },
+    {
+      id: "4BE7466DEB8843B1",
+      title: "Стеклянные бутылки ×6",
+      description: ["{gs.q.29bd8b50e6c5d5}"],
+      x: 9.600000000000001,
+      y: -30.5,
+      shape: "circle",
+      size: 1,
+      optional: true,
+      icon: "minecraft:glass_bottle",
+      dependencies: ["43F88AB66CAED996"],
+      can_repeat: true,
+      repeat_cooldown: 10,
+      tasks: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 7,
+          consume_items: true,
+          id: "427322FCA07BF739"
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "minecraft:glass_bottle",
+          count: 6,
+          id: "41689F76FD7788DA",
+          team_reward: true
+        }
+      ]
+    },
+    {
+      id: "41D305C7536F201C",
+      title: "Печёный картофель ×8",
+      description: ["{gs.q.e8d1adfabc895e}"],
+      x: 2.2,
+      y: -28.85,
+      shape: "circle",
+      size: 1,
+      optional: true,
+      icon: "minecraft:baked_potato",
+      dependencies: ["43F88AB66CAED996"],
+      can_repeat: true,
+      repeat_cooldown: 10,
+      tasks: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 6,
+          consume_items: true,
+          id: "4AC794BA33EEB602"
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "minecraft:baked_potato",
+          count: 8,
+          id: "4A23D656C7771613",
+          team_reward: true
+        }
+      ]
+    },
+    {
+      id: "4E991518B4614788",
+      title: "Морковь ×6",
+      description: ["{gs.q.e8d1adfabc895e}"],
+      x: 4.050000000000001,
+      y: -28.85,
+      shape: "circle",
+      size: 1,
+      optional: true,
+      icon: "minecraft:carrot",
+      dependencies: ["43F88AB66CAED996"],
+      can_repeat: true,
+      repeat_cooldown: 10,
+      tasks: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 6,
+          consume_items: true,
+          id: "42FAF0AAD7856BFD"
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "minecraft:carrot",
+          count: 6,
+          id: "45A3E3B9921027F8",
+          team_reward: true
+        }
+      ]
+    },
+    {
+      id: "4D6B9E8AB3D293B3",
+      title: "Яблоки ×6",
+      description: ["{gs.q.29bd8b50e6c5d5}"],
+      x: 5.9,
+      y: -28.85,
+      shape: "circle",
+      size: 1,
+      optional: true,
+      icon: "minecraft:apple",
+      dependencies: ["43F88AB66CAED996"],
+      can_repeat: true,
+      repeat_cooldown: 10,
+      tasks: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 7,
+          consume_items: true,
+          id: "4D6CB438A4AEBD2D"
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "minecraft:apple",
+          count: 6,
+          id: "4FCAB39CC1D61240",
+          team_reward: true
+        }
+      ]
+    },
+    {
+      id: "49AF0527CC930B61",
+      title: "Перья ×8",
+      description: ["{gs.q.e8d1adfabc895e}"],
+      x: 7.750000000000001,
+      y: -28.85,
+      shape: "circle",
+      size: 1,
+      optional: true,
+      icon: "minecraft:feather",
+      dependencies: ["43F88AB66CAED996"],
+      can_repeat: true,
+      repeat_cooldown: 10,
+      tasks: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 6,
+          consume_items: true,
+          id: "47F4CDCAE6078A39"
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "minecraft:feather",
+          count: 8,
+          id: "4A67349461F615C7",
+          team_reward: true
+        }
+      ]
+    },
+    {
+      id: "443C73BEA026BCD7",
+      title: "Бумага ×12",
+      description: ["{gs.q.29bd8b50e6c5d5}"],
+      x: 9.600000000000001,
+      y: -28.85,
+      shape: "circle",
+      size: 1,
+      optional: true,
+      icon: "minecraft:paper",
+      dependencies: ["43F88AB66CAED996"],
+      can_repeat: true,
+      repeat_cooldown: 10,
+      tasks: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 7,
+          consume_items: true,
+          id: "4F026BD86AE3AA0F"
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "minecraft:paper",
+          count: 12,
+          id: "456C9E4B2C4296F5",
+          team_reward: true
+        }
+      ]
+    },
+    {
+      id: "422BC30AC1F7E6B9",
+      title: "Лестницы ×16",
+      description: ["{gs.q.29bd8b50e6c5d5}"],
+      x: 2.2,
+      y: -27.2,
+      shape: "circle",
+      size: 1,
+      optional: true,
+      icon: "minecraft:ladder",
+      dependencies: ["43F88AB66CAED996"],
+      can_repeat: true,
+      repeat_cooldown: 10,
+      tasks: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 7,
+          consume_items: true,
+          id: "4F496ADE0789F922"
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "minecraft:ladder",
+          count: 16,
+          id: "4969A7F6FCDBD8DD",
+          team_reward: true
+        }
+      ]
+    },
+    {
+      id: "4F0A5C2A04D88F73",
+      title: "Дубовые заборы ×16",
+      description: ["{gs.q.fe89c4840f5bf0}"],
+      x: 4.050000000000001,
+      y: -27.2,
+      shape: "circle",
+      size: 1,
+      optional: true,
+      icon: "minecraft:oak_fence",
+      dependencies: ["43F88AB66CAED996"],
+      can_repeat: true,
+      repeat_cooldown: 10,
+      tasks: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 8,
+          consume_items: true,
+          id: "4788AD78B91C8392"
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "minecraft:oak_fence",
+          count: 16,
+          id: "46AB2CF8CF718F58",
+          team_reward: true
+        }
+      ]
+    },
+    {
+      id: "4E5B492CB8AEEFE9",
+      title: "Белая шерсть ×8",
+      description: ["{gs.q.fe89c4840f5bf0}"],
+      x: 5.9,
+      y: -27.2,
+      shape: "circle",
+      size: 1,
+      optional: true,
+      icon: "minecraft:white_wool",
+      dependencies: ["43F88AB66CAED996"],
+      can_repeat: true,
+      repeat_cooldown: 10,
+      tasks: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 8,
+          consume_items: true,
+          id: "47E593BE8809488E"
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "minecraft:white_wool",
+          count: 8,
+          id: "4E0C9E1B3DB8BD97",
+          team_reward: true
+        }
+      ]
+    },
+    {
+      id: "45139FCA763F2575",
+      title: "Глиняные комки ×8",
+      description: ["{gs.q.29bd8b50e6c5d5}"],
+      x: 7.750000000000001,
+      y: -27.2,
+      shape: "circle",
+      size: 1,
+      optional: true,
+      icon: "minecraft:clay_ball",
+      dependencies: ["43F88AB66CAED996"],
+      can_repeat: true,
+      repeat_cooldown: 10,
+      tasks: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 7,
+          consume_items: true,
+          id: "49CA95968E20E5E4"
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "minecraft:clay_ball",
+          count: 8,
+          id: "4E9D6DCADA6C4286",
+          team_reward: true
+        }
+      ]
+    },
+    {
+      id: "43BEF0FAA27C747C",
+      title: "Гравий ×24",
+      description: ["{gs.q.29bd8b50e6c5d5}"],
+      x: 9.600000000000001,
+      y: -27.2,
+      shape: "circle",
+      size: 1,
+      optional: true,
+      icon: "minecraft:gravel",
+      dependencies: ["43F88AB66CAED996"],
+      can_repeat: true,
+      repeat_cooldown: 10,
+      tasks: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 7,
+          consume_items: true,
+          id: "423A03273E22FC14"
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "minecraft:gravel",
+          count: 24,
+          id: "4F7F82521B697B10",
+          team_reward: true
+        }
+      ]
+    },
+    {
+      id: "4AA40E9198CDBB89",
+      title: "Снабжение Паровой век",
+      description: ["{gs.q.be8e6f450988b6}"],
+      x: 0,
+      y: -24.4,
+      shape: "circle",
+      size: 1,
+      optional: true,
+      icon: "gtceu:lp_steam_solid_boiler",
+      dependencies: ["4D615F0A712CEC5D", "466EAC305CCCFB8C"],
+      tasks: [
+        {
+          type: "checkmark",
+          id: "499C2F15C3B57A27"
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 5,
+          id: "49FACBFA915DFDDE"
+        }
+      ]
+    },
+    {
+      id: "4D2401C6DCA1C85D",
+      title: "Бронзовые трубы ×8",
+      description: ["{gs.q.959314728d6d2a}"],
+      x: 2.2,
+      y: -24.4,
+      shape: "circle",
+      size: 1,
+      optional: true,
+      icon: "gtceu:bronze_normal_fluid_pipe",
+      dependencies: ["4AA40E9198CDBB89"],
+      can_repeat: true,
+      repeat_cooldown: 10,
+      tasks: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 9,
+          consume_items: true,
+          id: "418A6CBED7FA5BCD"
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:bronze_normal_fluid_pipe",
+          count: 8,
+          id: "40725EA79F8684B5",
+          team_reward: true
+        }
+      ]
+    },
+    {
+      id: "4C44B36717F36501",
+      title: "Бронзовые кольца ×12",
+      description: ["{gs.q.46f1e10efdbc46}"],
+      x: 4.050000000000001,
+      y: -24.4,
+      shape: "circle",
+      size: 1,
+      optional: true,
+      icon: "gtceu:bronze_ring",
+      dependencies: ["4AA40E9198CDBB89"],
+      can_repeat: true,
+      repeat_cooldown: 10,
+      tasks: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 10,
+          consume_items: true,
+          id: "4F9D1297CBCDD5E7"
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:bronze_ring",
+          count: 12,
+          id: "473EAB17498225D0",
+          team_reward: true
+        }
+      ]
+    },
+    {
+      id: "45A476101DC5ABD9",
+      title: "Бронзовые пластины ×6",
+      description: ["{gs.q.384eddd96bb8e0}"],
+      x: 5.9,
+      y: -24.4,
+      shape: "circle",
+      size: 1,
+      optional: true,
+      icon: "gtceu:bronze_plate",
+      dependencies: ["4AA40E9198CDBB89"],
+      can_repeat: true,
+      repeat_cooldown: 10,
+      tasks: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 12,
+          consume_items: true,
+          id: "4B268E4413596993"
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:bronze_plate",
+          count: 6,
+          id: "416B99F8999E93E6",
+          team_reward: true
+        }
+      ]
+    },
+    {
+      id: "4312F61646F88F62",
+      title: "Крепёж для первых корпусов ×12",
+      description: ["{gs.q.959314728d6d2a}"],
+      x: 7.750000000000001,
+      y: -24.4,
+      shape: "circle",
+      size: 1,
+      optional: true,
+      icon: "gtceu:bronze_screw",
+      dependencies: ["4AA40E9198CDBB89"],
+      can_repeat: true,
+      repeat_cooldown: 10,
+      tasks: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 9,
+          consume_items: true,
+          id: "4BE62A1A247938E4"
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:bronze_screw",
+          count: 12,
+          id: "441E56BFE4FD9E85",
+          team_reward: true
+        }
+      ]
+    },
+    {
+      id: "41548C75F16C674A",
+      title: "Медная фольга для проводки ×10",
+      description: ["{gs.q.384eddd96bb8e0}"],
+      x: 9.600000000000001,
+      y: -24.4,
+      shape: "circle",
+      size: 1,
+      optional: true,
+      icon: "gtceu:copper_foil",
+      dependencies: ["4AA40E9198CDBB89"],
+      can_repeat: true,
+      repeat_cooldown: 10,
+      tasks: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 12,
+          consume_items: true,
+          id: "44B5CA460344A72F"
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:copper_foil",
+          count: 10,
+          id: "4D60A51C9D4FC8F7",
+          team_reward: true
+        }
+      ]
+    },
+    {
+      id: "4061B0F623FD7D11",
+      title: "Бронзовые болты ×16",
+      description: ["{gs.q.46f1e10efdbc46}"],
+      x: 2.2,
+      y: -22.75,
+      shape: "circle",
+      size: 1,
+      optional: true,
+      icon: "gtceu:bronze_bolt",
+      dependencies: ["4AA40E9198CDBB89"],
+      can_repeat: true,
+      repeat_cooldown: 10,
+      tasks: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 10,
+          consume_items: true,
+          id: "45C242878CB16FD6"
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:bronze_bolt",
+          count: 16,
+          id: "43BAC4F818369408",
+          team_reward: true
+        }
+      ]
+    },
+    {
+      id: "4CAFBAC754B2C2B7",
+      title: "Бронзовые прутки ×10",
+      description: ["{gs.q.45da3944cc6d60}"],
+      x: 4.050000000000001,
+      y: -22.75,
+      shape: "circle",
+      size: 1,
+      optional: true,
+      icon: "gtceu:bronze_rod",
+      dependencies: ["4AA40E9198CDBB89"],
+      can_repeat: true,
+      repeat_cooldown: 10,
+      tasks: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 11,
+          consume_items: true,
+          id: "4E20F5A2C582CF1F"
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:bronze_rod",
+          count: 10,
+          id: "471E6782FF9ABFB3",
+          team_reward: true
+        }
+      ]
+    },
+    {
+      id: "4CB12BF898172FE9",
+      title: "Малые бронзовые трубы ×12",
+      description: ["{gs.q.46f1e10efdbc46}"],
+      x: 5.9,
+      y: -22.75,
+      shape: "circle",
+      size: 1,
+      optional: true,
+      icon: "gtceu:bronze_small_fluid_pipe",
+      dependencies: ["4AA40E9198CDBB89"],
+      can_repeat: true,
+      repeat_cooldown: 10,
+      tasks: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 10,
+          consume_items: true,
+          id: "459E8597E4285674"
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:bronze_small_fluid_pipe",
+          count: 12,
+          id: "4CDC8A0DEF1A4463",
+          team_reward: true
+        }
+      ]
+    },
+    {
+      id: "4A239E188E2863BD",
+      title: "Медные кольца ×12",
+      description: ["{gs.q.959314728d6d2a}"],
+      x: 7.750000000000001,
+      y: -22.75,
+      shape: "circle",
+      size: 1,
+      optional: true,
+      icon: "gtceu:copper_ring",
+      dependencies: ["4AA40E9198CDBB89"],
+      can_repeat: true,
+      repeat_cooldown: 10,
+      tasks: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 9,
+          consume_items: true,
+          id: "4E1A098A41CC0FEC"
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:copper_ring",
+          count: 12,
+          id: "4EBEE3F7A8A9453B",
+          team_reward: true
+        }
+      ]
+    },
+    {
+      id: "49BAC90B848ABA89",
+      title: "Медные винты ×16",
+      description: ["{gs.q.46f1e10efdbc46}"],
+      x: 9.600000000000001,
+      y: -22.75,
+      shape: "circle",
+      size: 1,
+      optional: true,
+      icon: "gtceu:copper_screw",
+      dependencies: ["4AA40E9198CDBB89"],
+      can_repeat: true,
+      repeat_cooldown: 10,
+      tasks: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 10,
+          consume_items: true,
+          id: "4A42CD223735E82D"
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:copper_screw",
+          count: 16,
+          id: "47C3CEF8FEC3C1B7",
+          team_reward: true
+        }
+      ]
+    },
+    {
+      id: "4B0F69975A3279FE",
+      title: "Оловянные пластинки ×8",
+      description: ["{gs.q.384eddd96bb8e0}"],
+      x: 2.2,
+      y: -21.099999999999998,
+      shape: "circle",
+      size: 1,
+      optional: true,
+      icon: "gtceu:tin_plate",
+      dependencies: ["4AA40E9198CDBB89"],
+      can_repeat: true,
+      repeat_cooldown: 10,
+      tasks: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 12,
+          consume_items: true,
+          id: "4D8836CB686056CF"
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:tin_plate",
+          count: 8,
+          id: "4B880EED0D91AC9C",
+          team_reward: true
+        }
+      ]
+    },
+    {
+      id: "4EF9544FB0AA1116",
+      title: "Двойные бронзовые пластины ×4",
+      description: ["{gs.q.a0c4a28dd0aa27}"],
+      x: 4.050000000000001,
+      y: -21.099999999999998,
+      shape: "circle",
+      size: 1,
+      optional: true,
+      icon: "gtceu:double_bronze_plate",
+      dependencies: ["4AA40E9198CDBB89"],
+      can_repeat: true,
+      repeat_cooldown: 10,
+      tasks: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 13,
+          consume_items: true,
+          id: "4D3CFA14C0B26B08"
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:double_bronze_plate",
+          count: 4,
+          id: "48F4822FC7B31B70",
+          team_reward: true
+        }
+      ]
+    },
+    {
+      id: "4B168B915B48A8B4",
+      title: "Кирпичи ×16",
+      description: ["{gs.q.959314728d6d2a}"],
+      x: 5.9,
+      y: -21.099999999999998,
+      shape: "circle",
+      size: 1,
+      optional: true,
+      icon: "minecraft:brick",
+      dependencies: ["4AA40E9198CDBB89"],
+      can_repeat: true,
+      repeat_cooldown: 10,
+      tasks: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 9,
+          consume_items: true,
+          id: "41981641D0B75268"
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "minecraft:brick",
+          count: 16,
+          id: "42B92CE5E80C96C7",
+          team_reward: true
+        }
+      ]
+    },
+    {
+      id: "4B50CD246465DD03",
+      title: "Стекло ×16",
+      description: ["{gs.q.959314728d6d2a}"],
+      x: 7.750000000000001,
+      y: -21.099999999999998,
+      shape: "circle",
+      size: 1,
+      optional: true,
+      icon: "minecraft:glass",
+      dependencies: ["4AA40E9198CDBB89"],
+      can_repeat: true,
+      repeat_cooldown: 10,
+      tasks: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 9,
+          consume_items: true,
+          id: "4159BB6B1261C1DE"
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "minecraft:glass",
+          count: 16,
+          id: "40E5E96D8EE7529B",
+          team_reward: true
+        }
+      ]
+    },
+    {
+      id: "4632F8B5AE21ED9D",
+      title: "Рельсы для стройки ×16",
+      description: ["{gs.q.46f1e10efdbc46}"],
+      x: 9.600000000000001,
+      y: -21.099999999999998,
+      shape: "circle",
+      size: 1,
+      optional: true,
+      icon: "minecraft:rail",
+      dependencies: ["4AA40E9198CDBB89"],
+      can_repeat: true,
+      repeat_cooldown: 10,
+      tasks: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 10,
+          consume_items: true,
+          id: "490306B9273F8EE1"
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "minecraft:rail",
+          count: 16,
+          id: "4E09AECE5F4DCD76",
+          team_reward: true
+        }
+      ]
+    },
+    {
+      id: "4BFB8E38A7047EA9",
+      title: "Снабжение LV",
+      description: ["{gs.q.be8e6f450988b6}"],
+      x: 0,
+      y: -18.299999999999997,
+      shape: "circle",
+      size: 1,
+      optional: true,
+      icon: "gtceu:lv_machine_hull",
+      dependencies: ["4D615F0A712CEC5D", "426E0E49436D4534"],
+      tasks: [
+        {
+          type: "checkmark",
+          id: "4DCE173164B0553B"
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 5,
+          id: "4CCAFDB1224D3B2D"
+        }
+      ]
+    },
+    {
+      id: "46A03FF96EE38C52",
+      title: "Оловянный кабель ×12",
+      description: ["{gs.q.094348f670d1cc}"],
+      x: 2.2,
+      y: -18.299999999999997,
+      shape: "circle",
+      size: 1,
+      optional: true,
+      icon: "gtceu:tin_single_cable",
+      dependencies: ["4BFB8E38A7047EA9"],
+      can_repeat: true,
+      repeat_cooldown: 10,
+      tasks: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 14,
+          consume_items: true,
+          id: "48A866CCA8BB6659"
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:tin_single_cable",
+          count: 12,
+          id: "4CCBA38B4E7C7FB7",
+          team_reward: true
+        }
+      ]
+    },
+    {
+      id: "419D0A1C709ED552",
+      title: "Стальные крепления ×16",
+      description: ["{gs.q.094348f670d1cc}"],
+      x: 4.050000000000001,
+      y: -18.299999999999997,
+      shape: "circle",
+      size: 1,
+      optional: true,
+      icon: "gtceu:steel_bolt",
+      dependencies: ["4BFB8E38A7047EA9"],
+      can_repeat: true,
+      repeat_cooldown: 10,
+      tasks: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 14,
+          consume_items: true,
+          id: "44D6FBEF266ED31F"
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:steel_bolt",
+          count: 16,
+          id: "42C1C1380ED1807D",
+          team_reward: true
+        }
+      ]
+    },
+    {
+      id: "45E1FA95F8FE6801",
+      title: "Уплотнения для насосов ×12",
+      description: ["{gs.q.8f99abdc0944ba}"],
+      x: 5.9,
+      y: -18.299999999999997,
+      shape: "circle",
+      size: 1,
+      optional: true,
+      icon: "gtceu:rubber_ring",
+      dependencies: ["4BFB8E38A7047EA9"],
+      can_repeat: true,
+      repeat_cooldown: 10,
+      tasks: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 15,
+          consume_items: true,
+          id: "4929BADB74F6BB80"
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:rubber_ring",
+          count: 12,
+          id: "4579E596FEA4C04D",
+          team_reward: true
+        }
+      ]
+    },
+    {
+      id: "4B6B88BF30AFCBF4",
+      title: "Стальные трубы ×8",
+      description: ["{gs.q.d16db42a547993}"],
+      x: 7.750000000000001,
+      y: -18.299999999999997,
+      shape: "circle",
+      size: 1,
+      optional: true,
+      icon: "gtceu:steel_normal_fluid_pipe",
+      dependencies: ["4BFB8E38A7047EA9"],
+      can_repeat: true,
+      repeat_cooldown: 10,
+      tasks: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 18,
+          consume_items: true,
+          id: "462161C86238CCB4"
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:steel_normal_fluid_pipe",
+          count: 8,
+          id: "477B3C7294F00187",
+          team_reward: true
+        }
+      ]
+    },
+    {
+      id: "4E3D99D3BE84E162",
+      title: "Стальные стержни ×10",
+      description: ["{gs.q.7560821a88b151}"],
+      x: 9.600000000000001,
+      y: -18.299999999999997,
+      shape: "circle",
+      size: 1,
+      optional: true,
+      icon: "gtceu:steel_rod",
+      dependencies: ["4BFB8E38A7047EA9"],
+      can_repeat: true,
+      repeat_cooldown: 10,
+      tasks: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 19,
+          consume_items: true,
+          id: "412990EE2DBE379D"
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:steel_rod",
+          count: 10,
+          id: "45B748295DAF6679",
+          team_reward: true
+        }
+      ]
+    },
+    {
+      id: "4F1E471105F9454F",
+      title: "Стальные кольца ×12",
+      description: ["{gs.q.8f99abdc0944ba}"],
+      x: 2.2,
+      y: -16.65,
+      shape: "circle",
+      size: 1,
+      optional: true,
+      icon: "gtceu:steel_ring",
+      dependencies: ["4BFB8E38A7047EA9"],
+      can_repeat: true,
+      repeat_cooldown: 10,
+      tasks: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 15,
+          consume_items: true,
+          id: "4D6AA9E806114943"
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:steel_ring",
+          count: 12,
+          id: "4ABF8FE25CC62BFA",
+          team_reward: true
+        }
+      ]
+    },
+    {
+      id: "4E7E4774A9DC90C4",
+      title: "Стальные винты ×16",
+      description: ["{gs.q.8f99abdc0944ba}"],
+      x: 4.050000000000001,
+      y: -16.65,
+      shape: "circle",
+      size: 1,
+      optional: true,
+      icon: "gtceu:steel_screw",
+      dependencies: ["4BFB8E38A7047EA9"],
+      can_repeat: true,
+      repeat_cooldown: 10,
+      tasks: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 15,
+          consume_items: true,
+          id: "40B776DF8E6AFCE8"
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:steel_screw",
+          count: 16,
+          id: "466CB80517217413",
+          team_reward: true
+        }
+      ]
+    },
+    {
+      id: "40053811A44CC5E1",
+      title: "Стальные пластины ×8",
+      description: ["{gs.q.7560821a88b151}"],
+      x: 5.9,
+      y: -16.65,
+      shape: "circle",
+      size: 1,
+      optional: true,
+      icon: "gtceu:steel_plate",
+      dependencies: ["4BFB8E38A7047EA9"],
+      can_repeat: true,
+      repeat_cooldown: 10,
+      tasks: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 19,
+          consume_items: true,
+          id: "4E33C5A44A3C1496"
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:steel_plate",
+          count: 8,
+          id: "4B76B2C5A953368E",
+          team_reward: true
+        }
+      ]
+    },
+    {
+      id: "4D52A1B90D9F1A4C",
+      title: "Малые стальные трубы ×12",
+      description: ["{gs.q.586634b7fe8381}"],
+      x: 7.750000000000001,
+      y: -16.65,
+      shape: "circle",
+      size: 1,
+      optional: true,
+      icon: "gtceu:steel_small_fluid_pipe",
+      dependencies: ["4BFB8E38A7047EA9"],
+      can_repeat: true,
+      repeat_cooldown: 10,
+      tasks: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 17,
+          consume_items: true,
+          id: "473BA1AEE76FC858"
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:steel_small_fluid_pipe",
+          count: 12,
+          id: "421915B0A6611BA8",
+          team_reward: true
+        }
+      ]
+    },
+    {
+      id: "46C67CB031360472",
+      title: "Резиновые листы ×8",
+      description: ["{gs.q.7560821a88b151}"],
+      x: 9.600000000000001,
+      y: -16.65,
+      shape: "circle",
+      size: 1,
+      optional: true,
+      icon: "gtceu:rubber_plate",
+      dependencies: ["4BFB8E38A7047EA9"],
+      can_repeat: true,
+      repeat_cooldown: 10,
+      tasks: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 19,
+          consume_items: true,
+          id: "4159272504F3A8CC"
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:rubber_plate",
+          count: 8,
+          id: "4B841AEF4136FB90",
+          team_reward: true
+        }
+      ]
+    },
+    {
+      id: "4BB38CF2B884E397",
+      title: "Резиновая фольга ×16",
+      description: ["{gs.q.a0c4a28dd0aa27}"],
+      x: 2.2,
+      y: -14.999999999999996,
+      shape: "circle",
+      size: 1,
+      optional: true,
+      icon: "gtceu:rubber_foil",
+      dependencies: ["4BFB8E38A7047EA9"],
+      can_repeat: true,
+      repeat_cooldown: 10,
+      tasks: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 13,
+          consume_items: true,
+          id: "45BAD2E3ADE5073E"
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:rubber_foil",
+          count: 16,
+          id: "43C077451CEEB499",
+          team_reward: true
+        }
+      ]
+    },
+    {
+      id: "48D68DFBEED6584C",
+      title: "Оловянная фольга ×16",
+      description: ["{gs.q.a0c4a28dd0aa27}"],
+      x: 4.050000000000001,
+      y: -14.999999999999996,
+      shape: "circle",
+      size: 1,
+      optional: true,
+      icon: "gtceu:tin_foil",
+      dependencies: ["4BFB8E38A7047EA9"],
+      can_repeat: true,
+      repeat_cooldown: 10,
+      tasks: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 13,
+          consume_items: true,
+          id: "4FCAC75CBCE5F1F5"
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:tin_foil",
+          count: 16,
+          id: "4B2E48B8FAFD947B",
+          team_reward: true
+        }
+      ]
+    },
+    {
+      id: "49A7A01B6AC6FA00",
+      title: "Медные пластины ×8",
+      description: ["{gs.q.8f99abdc0944ba}"],
+      x: 5.9,
+      y: -14.999999999999996,
+      shape: "circle",
+      size: 1,
+      optional: true,
+      icon: "gtceu:copper_plate",
+      dependencies: ["4BFB8E38A7047EA9"],
+      can_repeat: true,
+      repeat_cooldown: 10,
+      tasks: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 15,
+          consume_items: true,
+          id: "42CFED2C3337DF19"
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:copper_plate",
+          count: 8,
+          id: "499B90B8D78355F3",
+          team_reward: true
+        }
+      ]
+    },
+    {
+      id: "46DBCC7DA6A558D8",
+      title: "Медные прутки ×12",
+      description: ["{gs.q.094348f670d1cc}"],
+      x: 7.750000000000001,
+      y: -14.999999999999996,
+      shape: "circle",
+      size: 1,
+      optional: true,
+      icon: "gtceu:copper_rod",
+      dependencies: ["4BFB8E38A7047EA9"],
+      can_repeat: true,
+      repeat_cooldown: 10,
+      tasks: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 14,
+          consume_items: true,
+          id: "4E15CB9CE948CEAC"
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:copper_rod",
+          count: 12,
+          id: "4DDE0A39FA936A19",
+          team_reward: true
+        }
+      ]
+    },
+    {
+      id: "47830856147422A5",
+      title: "Стеклянные панели ×24",
+      description: ["{gs.q.45da3944cc6d60}"],
+      x: 9.600000000000001,
+      y: -14.999999999999996,
+      shape: "circle",
+      size: 1,
+      optional: true,
+      icon: "minecraft:glass_pane",
+      dependencies: ["4BFB8E38A7047EA9"],
+      can_repeat: true,
+      repeat_cooldown: 10,
+      tasks: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 11,
+          consume_items: true,
+          id: "4E0762F9D3EC116D"
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "minecraft:glass_pane",
+          count: 24,
+          id: "445AD04B43DF7412",
+          team_reward: true
+        }
+      ]
+    },
+    {
+      id: "4D0D66CB8D9FA94C",
+      title: "Снабжение MV",
+      description: ["{gs.q.be8e6f450988b6}"],
+      x: 0,
+      y: -12.2,
+      shape: "circle",
+      size: 1,
+      optional: true,
+      icon: "gtceu:mv_machine_hull",
+      dependencies: ["4D615F0A712CEC5D", "48DEA8258F3F763B"],
+      tasks: [
+        {
+          type: "checkmark",
+          id: "46FC9DC46F196E2D"
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 5,
+          id: "4A062D614D146E47"
+        }
+      ]
+    },
+    {
+      id: "44620B07ADF456FC",
+      title: "Медный кабель ×16",
+      description: ["{gs.q.7560821a88b151}"],
+      x: 2.2,
+      y: -12.2,
+      shape: "circle",
+      size: 1,
+      optional: true,
+      icon: "gtceu:copper_single_cable",
+      dependencies: ["4D0D66CB8D9FA94C"],
+      can_repeat: true,
+      repeat_cooldown: 10,
+      tasks: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 19,
+          consume_items: true,
+          id: "4C3CFFEA3169708D"
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:copper_single_cable",
+          count: 16,
+          id: "42BD854F3FCFAB52",
+          team_reward: true
+        }
+      ]
+    },
+    {
+      id: "42A1CDEDA310CE2C",
+      title: "Алюминиевый крепёж ×16",
+      description: ["{gs.q.d78a59beccc287}"],
+      x: 4.050000000000001,
+      y: -12.2,
+      shape: "circle",
+      size: 1,
+      optional: true,
+      icon: "gtceu:aluminium_screw",
+      dependencies: ["4D0D66CB8D9FA94C"],
+      can_repeat: true,
+      repeat_cooldown: 10,
+      tasks: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 20,
+          consume_items: true,
+          id: "419E69F94F11A4FE"
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:aluminium_screw",
+          count: 16,
+          id: "4472D76EE777BAE2",
+          team_reward: true
+        }
+      ]
+    },
+    {
+      id: "4374E9F72542EE7E",
+      title: "Листы полиэтилена ×8",
+      description: ["{gs.q.4630cf46b058f8}"],
+      x: 5.9,
+      y: -12.2,
+      shape: "circle",
+      size: 1,
+      optional: true,
+      icon: "gtceu:polyethylene_plate",
+      dependencies: ["4D0D66CB8D9FA94C"],
+      can_repeat: true,
+      repeat_cooldown: 10,
+      tasks: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 22,
+          consume_items: true,
+          id: "42270BE1C1203030"
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:polyethylene_plate",
+          count: 8,
+          id: "4068FFE473EBF14B",
+          team_reward: true
+        }
+      ]
+    },
+    {
+      id: "4FF82A7ABA104435",
+      title: "Алюминиевые рамы ×6",
+      description: ["{gs.q.6228f1c6a391b6}"],
+      x: 7.750000000000001,
+      y: -12.2,
+      shape: "circle",
+      size: 1,
+      optional: true,
+      icon: "gtceu:aluminium_frame",
+      dependencies: ["4D0D66CB8D9FA94C"],
+      can_repeat: true,
+      repeat_cooldown: 10,
+      tasks: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 25,
+          consume_items: true,
+          id: "4DF1BACDEE9F2D49"
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:aluminium_frame",
+          count: 6,
+          id: "45CA7A9F58EEDA06",
+          team_reward: true
+        }
+      ]
+    },
+    {
+      id: "43D5CFF1EB62AEDA",
+      title: "Чистый кварц для сети ×12",
+      description: ["{gs.q.d5b4dc3a510d28}"],
+      x: 9.600000000000001,
+      y: -12.2,
+      shape: "circle",
+      size: 1,
+      optional: true,
+      icon: "ae2:quartz_fiber",
+      dependencies: ["4D0D66CB8D9FA94C"],
+      can_repeat: true,
+      repeat_cooldown: 10,
+      tasks: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 24,
+          consume_items: true,
+          id: "425081D5CA667B5F"
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "ae2:quartz_fiber",
+          count: 12,
+          id: "480C4EE8C9FA693D",
+          team_reward: true
+        }
+      ]
+    },
+    {
+      id: "4B4A99313F02D6AC",
+      title: "Алюминиевые пластины ×8",
+      description: ["{gs.q.b0fb311aa559b9}"],
+      x: 2.2,
+      y: -10.549999999999999,
+      shape: "circle",
+      size: 1,
+      optional: true,
+      icon: "gtceu:aluminium_plate",
+      dependencies: ["4D0D66CB8D9FA94C"],
+      can_repeat: true,
+      repeat_cooldown: 10,
+      tasks: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 23,
+          consume_items: true,
+          id: "43C5027C33BEAD63"
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:aluminium_plate",
+          count: 8,
+          id: "45055176FE6B79AA",
+          team_reward: true
+        }
+      ]
+    },
+    {
+      id: "483618C768D128A4",
+      title: "Алюминиевые прутки ×10",
+      description: ["{gs.q.d78a59beccc287}"],
+      x: 4.050000000000001,
+      y: -10.549999999999999,
+      shape: "circle",
+      size: 1,
+      optional: true,
+      icon: "gtceu:aluminium_rod",
+      dependencies: ["4D0D66CB8D9FA94C"],
+      can_repeat: true,
+      repeat_cooldown: 10,
+      tasks: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 20,
+          consume_items: true,
+          id: "424C1ABD61D94A22"
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:aluminium_rod",
+          count: 10,
+          id: "479E45980DD5ADFD",
+          team_reward: true
+        }
+      ]
+    },
+    {
+      id: "44908F9B68280E07",
+      title: "Алюминиевые кольца ×12",
+      description: ["{gs.q.d78a59beccc287}"],
+      x: 5.9,
+      y: -10.549999999999999,
+      shape: "circle",
+      size: 1,
+      optional: true,
+      icon: "gtceu:aluminium_ring",
+      dependencies: ["4D0D66CB8D9FA94C"],
+      can_repeat: true,
+      repeat_cooldown: 10,
+      tasks: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 20,
+          consume_items: true,
+          id: "4AFD35FCEDDB748B"
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:aluminium_ring",
+          count: 12,
+          id: "40B3F9EBEF325BD9",
+          team_reward: true
+        }
+      ]
+    },
+    {
+      id: "47254AB1150DB50C",
+      title: "Алюминиевые болты ×16",
+      description: ["{gs.q.7560821a88b151}"],
+      x: 7.750000000000001,
+      y: -10.549999999999999,
+      shape: "circle",
+      size: 1,
+      optional: true,
+      icon: "gtceu:aluminium_bolt",
+      dependencies: ["4D0D66CB8D9FA94C"],
+      can_repeat: true,
+      repeat_cooldown: 10,
+      tasks: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 19,
+          consume_items: true,
+          id: "4A413593B350B855"
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:aluminium_bolt",
+          count: 16,
+          id: "4F957AA4C18CD035",
+          team_reward: true
+        }
+      ]
+    },
+    {
+      id: "4519E5D81A199F67",
+      title: "Алюминиевые трубы ×8",
+      description: ["{gs.q.b0fb311aa559b9}"],
+      x: 9.600000000000001,
+      y: -10.549999999999999,
+      shape: "circle",
+      size: 1,
+      optional: true,
+      icon: "gtceu:aluminium_normal_fluid_pipe",
+      dependencies: ["4D0D66CB8D9FA94C"],
+      can_repeat: true,
+      repeat_cooldown: 10,
+      tasks: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 23,
+          consume_items: true,
+          id: "411F5167ACD5E41B"
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:aluminium_normal_fluid_pipe",
+          count: 8,
+          id: "4158BB78967FDB7E",
+          team_reward: true
+        }
+      ]
+    },
+    {
+      id: "44A7A6667CF492CB",
+      title: "Малые полиэтиленовые трубы ×12",
+      description: ["{gs.q.a064fab88b5ae0}"],
+      x: 2.2,
+      y: -8.899999999999999,
+      shape: "circle",
+      size: 1,
+      optional: true,
+      icon: "gtceu:polyethylene_small_fluid_pipe",
+      dependencies: ["4D0D66CB8D9FA94C"],
+      can_repeat: true,
+      repeat_cooldown: 10,
+      tasks: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 21,
+          consume_items: true,
+          id: "4C3304ADE3300F2C"
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:polyethylene_small_fluid_pipe",
+          count: 12,
+          id: "42EF42FC9C53A69E",
+          team_reward: true
+        }
+      ]
+    },
+    {
+      id: "4A985A4AEA3A80FA",
+      title: "Красная пыль ×24",
+      description: ["{gs.q.d16db42a547993}"],
+      x: 4.050000000000001,
+      y: -8.899999999999999,
+      shape: "circle",
+      size: 1,
+      optional: true,
+      icon: "minecraft:redstone",
+      dependencies: ["4D0D66CB8D9FA94C"],
+      can_repeat: true,
+      repeat_cooldown: 10,
+      tasks: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 18,
+          consume_items: true,
+          id: "40F533DE496C1025"
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "minecraft:redstone",
+          count: 24,
+          id: "429B9955989DC6ED",
+          team_reward: true
+        }
+      ]
+    },
+    {
+      id: "4CA20F11902306E6",
+      title: "Оптический кабель ME ×12",
+      description: ["{gs.q.d5b4dc3a510d28}"],
+      x: 5.9,
+      y: -8.899999999999999,
+      shape: "circle",
+      size: 1,
+      optional: true,
+      icon: "ae2:fluix_glass_cable",
+      dependencies: ["4D0D66CB8D9FA94C"],
+      can_repeat: true,
+      repeat_cooldown: 10,
+      tasks: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 24,
+          consume_items: true,
+          id: "4C1B066B48EBF1B1"
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "ae2:fluix_glass_cable",
+          count: 12,
+          id: "4906F27B59CBAC40",
+          team_reward: true
+        }
+      ]
+    },
+    {
+      id: "4D447F83A476435C",
+      title: "Редстоун-факелы ×12",
+      description: ["{gs.q.1c63aa4a41a45e}"],
+      x: 7.750000000000001,
+      y: -8.899999999999999,
+      shape: "circle",
+      size: 1,
+      optional: true,
+      icon: "minecraft:redstone_torch",
+      dependencies: ["4D0D66CB8D9FA94C"],
+      can_repeat: true,
+      repeat_cooldown: 10,
+      tasks: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 16,
+          consume_items: true,
+          id: "43A3D78282D3767B"
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "minecraft:redstone_torch",
+          count: 12,
+          id: "46170C744270D2D0",
+          team_reward: true
+        }
+      ]
+    },
+    {
+      id: "465AB8524DB3F8F8",
+      title: "Стекло для электроники ×12",
+      description: ["{gs.q.a064fab88b5ae0}"],
+      x: 9.600000000000001,
+      y: -8.899999999999999,
+      shape: "circle",
+      size: 1,
+      optional: true,
+      icon: "ae2:quartz_glass",
+      dependencies: ["4D0D66CB8D9FA94C"],
+      can_repeat: true,
+      repeat_cooldown: 10,
+      tasks: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 21,
+          consume_items: true,
+          id: "4EDF476CA96EF6AE"
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "ae2:quartz_glass",
+          count: 12,
+          id: "4155B465526C2714",
+          team_reward: true
+        }
+      ]
+    },
+    {
+      id: "4589712D07C19AF8",
+      title: "Снабжение HV",
+      description: ["{gs.q.be8e6f450988b6}"],
+      x: 0,
+      y: -6.1,
+      shape: "circle",
+      size: 1,
+      optional: true,
+      icon: "gtceu:hv_machine_hull",
+      dependencies: ["4D615F0A712CEC5D", "41FB2523B261274D"],
+      tasks: [
+        {
+          type: "checkmark",
+          id: "4D6D3782CD418088"
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 5,
+          id: "426D1959EC9F15B2"
+        }
+      ]
+    },
+    {
+      id: "4E4A7EF40A8EF1E6",
+      title: "Трубопровод из нержавейки ×10",
+      description: ["{gs.q.d5b4dc3a510d28}"],
+      x: 2.2,
+      y: -6.1,
+      shape: "circle",
+      size: 1,
+      optional: true,
+      icon: "gtceu:stainless_steel_normal_fluid_pipe",
+      dependencies: ["4589712D07C19AF8"],
+      can_repeat: true,
+      repeat_cooldown: 10,
+      tasks: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 24,
+          consume_items: true,
+          id: "4616BB41911DF0C0"
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:stainless_steel_normal_fluid_pipe",
+          count: 10,
+          id: "444AF9F152B04DCD",
+          team_reward: true
+        }
+      ]
+    },
+    {
+      id: "462F16872D5A005B",
+      title: "Болты из нержавейки ×16",
+      description: ["{gs.q.4630cf46b058f8}"],
+      x: 4.050000000000001,
+      y: -6.1,
+      shape: "circle",
+      size: 1,
+      optional: true,
+      icon: "gtceu:stainless_steel_bolt",
+      dependencies: ["4589712D07C19AF8"],
+      can_repeat: true,
+      repeat_cooldown: 10,
+      tasks: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 22,
+          consume_items: true,
+          id: "45B996FE46360EB0"
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:stainless_steel_bolt",
+          count: 16,
+          id: "4961C7CC676ECD1A",
+          team_reward: true
+        }
+      ]
+    },
+    {
+      id: "4263941822A971BB",
+      title: "Нержавеющие листы ×8",
+      description: ["{gs.q.d909cafeb7951a}"],
+      x: 5.9,
+      y: -6.1,
+      shape: "circle",
+      size: 1,
+      optional: true,
+      icon: "gtceu:stainless_steel_plate",
+      dependencies: ["4589712D07C19AF8"],
+      can_repeat: true,
+      repeat_cooldown: 10,
+      tasks: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 32,
+          consume_items: true,
+          id: "4C36711A00E65746"
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:stainless_steel_plate",
+          count: 8,
+          id: "4EEBE6EF6A09223C",
+          team_reward: true
+        }
+      ]
+    },
+    {
+      id: "41C91DD300CDA420",
+      title: "Золотой кабель ×16",
+      description: ["{gs.q.b55f13a8584ac3}"],
+      x: 7.750000000000001,
+      y: -6.1,
+      shape: "circle",
+      size: 1,
+      optional: true,
+      icon: "gtceu:gold_single_cable",
+      dependencies: ["4589712D07C19AF8"],
+      can_repeat: true,
+      repeat_cooldown: 10,
+      tasks: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 27,
+          consume_items: true,
+          id: "41630D7E36724618"
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:gold_single_cable",
+          count: 16,
+          id: "406BE20738B3DA4A",
+          team_reward: true
+        }
+      ]
+    },
+    {
+      id: "49552DAAE22B576B",
+      title: "Канталовая проволока ×10",
+      description: ["{gs.q.dc3b77a7db858c}"],
+      x: 9.600000000000001,
+      y: -6.1,
+      shape: "circle",
+      size: 1,
+      optional: true,
+      icon: "gtceu:kanthal_single_wire",
+      dependencies: ["4589712D07C19AF8"],
+      can_repeat: true,
+      repeat_cooldown: 10,
+      tasks: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 33,
+          consume_items: true,
+          id: "466A61BB16FF17A1"
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:kanthal_single_wire",
+          count: 10,
+          id: "4F2698CFFB28292F",
+          team_reward: true
+        }
+      ]
+    },
+    {
+      id: "42A13C86CDDDBD40",
+      title: "Нержавеющие рамы ×6",
+      description: ["{gs.q.8713d8127f49db}"],
+      x: 2.2,
+      y: -4.449999999999999,
+      shape: "circle",
+      size: 1,
+      optional: true,
+      icon: "gtceu:stainless_steel_frame",
+      dependencies: ["4589712D07C19AF8"],
+      can_repeat: true,
+      repeat_cooldown: 10,
+      tasks: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 31,
+          consume_items: true,
+          id: "4B6384F6CD4AB766"
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:stainless_steel_frame",
+          count: 6,
+          id: "4F6BE9B156854F89",
+          team_reward: true
+        }
+      ]
+    },
+    {
+      id: "40558DAD0979EF91",
+      title: "Нержавеющие прутки ×10",
+      description: ["{gs.q.d5b4dc3a510d28}"],
+      x: 4.050000000000001,
+      y: -4.449999999999999,
+      shape: "circle",
+      size: 1,
+      optional: true,
+      icon: "gtceu:stainless_steel_rod",
+      dependencies: ["4589712D07C19AF8"],
+      can_repeat: true,
+      repeat_cooldown: 10,
+      tasks: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 24,
+          consume_items: true,
+          id: "40CEE48E12F809BA"
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:stainless_steel_rod",
+          count: 10,
+          id: "4C5D59E330D3CEF5",
+          team_reward: true
+        }
+      ]
+    },
+    {
+      id: "46C9FDB5636CFADC",
+      title: "Нержавеющие винты ×16",
+      description: ["{gs.q.b0fb311aa559b9}"],
+      x: 5.9,
+      y: -4.449999999999999,
+      shape: "circle",
+      size: 1,
+      optional: true,
+      icon: "gtceu:stainless_steel_screw",
+      dependencies: ["4589712D07C19AF8"],
+      can_repeat: true,
+      repeat_cooldown: 10,
+      tasks: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 23,
+          consume_items: true,
+          id: "45C8CE7807010865"
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:stainless_steel_screw",
+          count: 16,
+          id: "49F1AD317490EF7C",
+          team_reward: true
+        }
+      ]
+    },
+    {
+      id: "4435C968B083A688",
+      title: "Нержавеющие кольца ×12",
+      description: ["{gs.q.b0fb311aa559b9}"],
+      x: 7.750000000000001,
+      y: -4.449999999999999,
+      shape: "circle",
+      size: 1,
+      optional: true,
+      icon: "gtceu:stainless_steel_ring",
+      dependencies: ["4589712D07C19AF8"],
+      can_repeat: true,
+      repeat_cooldown: 10,
+      tasks: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 23,
+          consume_items: true,
+          id: "4977D8257C4ACA73"
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:stainless_steel_ring",
+          count: 12,
+          id: "4E8B9DBD4F6C51D9",
+          team_reward: true
+        }
+      ]
+    },
+    {
+      id: "4FB8F27BD0D4A02F",
+      title: "Малые нержавеющие трубы ×12",
+      description: ["{gs.q.d5b4dc3a510d28}"],
+      x: 9.600000000000001,
+      y: -4.449999999999999,
+      shape: "circle",
+      size: 1,
+      optional: true,
+      icon: "gtceu:stainless_steel_small_fluid_pipe",
+      dependencies: ["4589712D07C19AF8"],
+      can_repeat: true,
+      repeat_cooldown: 10,
+      tasks: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 24,
+          consume_items: true,
+          id: "4DB782E270AB3BEF"
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:stainless_steel_small_fluid_pipe",
+          count: 12,
+          id: "4835D2E8B4DCB9A5",
+          team_reward: true
+        }
+      ]
+    },
+    {
+      id: "4788937A68F4E13F",
+      title: "Канталовые прутки ×12",
+      description: ["{gs.q.ce183a5f82f6e9}"],
+      x: 2.2,
+      y: -2.8,
+      shape: "circle",
+      size: 1,
+      optional: true,
+      icon: "gtceu:kanthal_rod",
+      dependencies: ["4589712D07C19AF8"],
+      can_repeat: true,
+      repeat_cooldown: 10,
+      tasks: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 30,
+          consume_items: true,
+          id: "42E4CB9655A11292"
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:kanthal_rod",
+          count: 12,
+          id: "48530604E57B8795",
+          team_reward: true
+        }
+      ]
+    },
+    {
+      id: "4A7B4430E5A1AC57",
+      title: "Золотая фольга ×12",
+      description: ["{gs.q.6228f1c6a391b6}"],
+      x: 4.050000000000001,
+      y: -2.8,
+      shape: "circle",
+      size: 1,
+      optional: true,
+      icon: "gtceu:gold_foil",
+      dependencies: ["4589712D07C19AF8"],
+      can_repeat: true,
+      repeat_cooldown: 10,
+      tasks: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 25,
+          consume_items: true,
+          id: "4A01C6116001C734"
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:gold_foil",
+          count: 12,
+          id: "47BC835FF6CA5EA4",
+          team_reward: true
+        }
+      ]
+    },
+    {
+      id: "4FC3F2D66162153E",
+      title: "Цветной кабель ME ×16",
+      description: ["{gs.q.ce183a5f82f6e9}"],
+      x: 5.9,
+      y: -2.8,
+      shape: "circle",
+      size: 1,
+      optional: true,
+      icon: "ae2:fluix_covered_cable",
+      dependencies: ["4589712D07C19AF8"],
+      can_repeat: true,
+      repeat_cooldown: 10,
+      tasks: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 30,
+          consume_items: true,
+          id: "4E5EA37D0DD53E1F"
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "ae2:fluix_covered_cable",
+          count: 16,
+          id: "4960B769547C3A09",
+          team_reward: true
+        }
+      ]
+    },
+    {
+      id: "4C5802199E1AD525",
+      title: "Нержавеющие двойные пластины ×4",
+      description: ["{gs.q.ce183a5f82f6e9}"],
+      x: 7.750000000000001,
+      y: -2.8,
+      shape: "circle",
+      size: 1,
+      optional: true,
+      icon: "gtceu:double_stainless_steel_plate",
+      dependencies: ["4589712D07C19AF8"],
+      can_repeat: true,
+      repeat_cooldown: 10,
+      tasks: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 30,
+          consume_items: true,
+          id: "4E62D59833EFAAF6"
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:double_stainless_steel_plate",
+          count: 4,
+          id: "4368483B5FE5FB1C",
+          team_reward: true
+        }
+      ]
+    },
+    {
+      id: "4BF3F463C641C3A6",
+      title: "Золотые прутки ×12",
+      description: ["{gs.q.6228f1c6a391b6}"],
+      x: 9.600000000000001,
+      y: -2.8,
+      shape: "circle",
+      size: 1,
+      optional: true,
+      icon: "gtceu:gold_rod",
+      dependencies: ["4589712D07C19AF8"],
+      can_repeat: true,
+      repeat_cooldown: 10,
+      tasks: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 25,
+          consume_items: true,
+          id: "40470EF3CFC6A7FF"
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:gold_rod",
+          count: 12,
+          id: "48C1585A07B3528C",
+          team_reward: true
+        }
+      ]
+    },
+    {
+      id: "4C86E12B677A0D4E",
+      title: "Снабжение EV",
+      description: ["{gs.q.be8e6f450988b6}"],
+      x: 0,
+      y: 0,
+      shape: "circle",
+      size: 1,
+      optional: true,
+      icon: "gtceu:ev_machine_hull",
+      dependencies: ["4D615F0A712CEC5D", "44FDAF8E36B87398"],
+      tasks: [
+        {
+          type: "checkmark",
+          id: "4E79DBB0330E44E2"
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 5,
+          id: "4C8FCE4D6C23B1AF"
+        }
+      ]
+    },
+    {
+      id: "40C94DFDC2E3A0D9",
+      title: "Титановые кольца ×12",
+      description: ["{gs.q.ce183a5f82f6e9}"],
+      x: 2.2,
+      y: 0,
+      shape: "circle",
+      size: 1,
+      optional: true,
+      icon: "gtceu:titanium_ring",
+      dependencies: ["4C86E12B677A0D4E"],
+      can_repeat: true,
+      repeat_cooldown: 10,
+      tasks: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 30,
+          consume_items: true,
+          id: "42F8E16C9AF01093"
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:titanium_ring",
+          count: 12,
+          id: "48038A9D59964E4A",
+          team_reward: true
+        }
+      ]
+    },
+    {
+      id: "4FDC29281C02F153",
+      title: "Титановые болты ×16",
+      description: ["{gs.q.8713d8127f49db}"],
+      x: 4.050000000000001,
+      y: 0,
+      shape: "circle",
+      size: 1,
+      optional: true,
+      icon: "gtceu:titanium_bolt",
+      dependencies: ["4C86E12B677A0D4E"],
+      can_repeat: true,
+      repeat_cooldown: 10,
+      tasks: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 31,
+          consume_items: true,
+          id: "412161EA5C6F7F86"
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:titanium_bolt",
+          count: 16,
+          id: "4CFF6352AC17E654",
+          team_reward: true
+        }
+      ]
+    },
+    {
+      id: "40EF46AB424E757D",
+      title: "Титановые трубопроводы ×10",
+      description: ["{gs.q.df158419bf6feb}"],
+      x: 5.9,
+      y: 0,
+      shape: "circle",
+      size: 1,
+      optional: true,
+      icon: "gtceu:titanium_normal_fluid_pipe",
+      dependencies: ["4C86E12B677A0D4E"],
+      can_repeat: true,
+      repeat_cooldown: 10,
+      tasks: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 36,
+          consume_items: true,
+          id: "46FAA0579C473A4C"
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:titanium_normal_fluid_pipe",
+          count: 10,
+          id: "4A7BC6CC735AD1D0",
+          team_reward: true
+        }
+      ]
+    },
+    {
+      id: "4AC94C77A58B2541",
+      title: "Листы титана ×8",
+      description: ["{gs.q.a6a1a4dd724f73}"],
+      x: 7.750000000000001,
+      y: 0,
+      shape: "circle",
+      size: 1,
+      optional: true,
+      icon: "gtceu:titanium_plate",
+      dependencies: ["4C86E12B677A0D4E"],
+      can_repeat: true,
+      repeat_cooldown: 10,
+      tasks: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 41,
+          consume_items: true,
+          id: "418314A439263439"
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:titanium_plate",
+          count: 8,
+          id: "498C49F8C30E5D1D",
+          team_reward: true
+        }
+      ]
+    },
+    {
+      id: "4562A657C385E232",
+      title: "Литая проводка EV ×16",
+      description: ["{gs.q.a5d7a1f47f3262}"],
+      x: 9.600000000000001,
+      y: 0,
+      shape: "circle",
+      size: 1,
+      optional: true,
+      icon: "gtceu:aluminium_single_cable",
+      dependencies: ["4C86E12B677A0D4E"],
+      can_repeat: true,
+      repeat_cooldown: 10,
+      tasks: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 35,
+          consume_items: true,
+          id: "4220A9B475FC028D"
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:aluminium_single_cable",
+          count: 16,
+          id: "4683A263DA2E7551",
+          team_reward: true
+        }
+      ]
+    },
+    {
+      id: "401CD536BBAD4D5D",
+      title: "Титановые рамы ×6",
+      description: ["{gs.q.a6a1a4dd724f73}"],
+      x: 2.2,
+      y: 1.65,
+      shape: "circle",
+      size: 1,
+      optional: true,
+      icon: "gtceu:titanium_frame",
+      dependencies: ["4C86E12B677A0D4E"],
+      can_repeat: true,
+      repeat_cooldown: 10,
+      tasks: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 41,
+          consume_items: true,
+          id: "4509B745A46B0018"
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:titanium_frame",
+          count: 6,
+          id: "4BA19C081ED82795",
+          team_reward: true
+        }
+      ]
+    },
+    {
+      id: "40AF9DC7D1041435",
+      title: "Титановые винты ×16",
+      description: ["{gs.q.d909cafeb7951a}"],
+      x: 4.050000000000001,
+      y: 1.65,
+      shape: "circle",
+      size: 1,
+      optional: true,
+      icon: "gtceu:titanium_screw",
+      dependencies: ["4C86E12B677A0D4E"],
+      can_repeat: true,
+      repeat_cooldown: 10,
+      tasks: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 32,
+          consume_items: true,
+          id: "40F05E4AD5FFD9AE"
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:titanium_screw",
+          count: 16,
+          id: "41D01B5478D51954",
+          team_reward: true
+        }
+      ]
+    },
+    {
+      id: "4596ECD651A6B555",
+      title: "Большие титановые трубы ×8",
+      description: ["{gs.q.dc3b77a7db858c}"],
+      x: 5.9,
+      y: 1.65,
+      shape: "circle",
+      size: 1,
+      optional: true,
+      icon: "gtceu:titanium_large_fluid_pipe",
+      dependencies: ["4C86E12B677A0D4E"],
+      can_repeat: true,
+      repeat_cooldown: 10,
+      tasks: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 33,
+          consume_items: true,
+          id: "40F323D20AF1D908"
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:titanium_large_fluid_pipe",
+          count: 8,
+          id: "49ADA6905507FD3D",
+          team_reward: true
+        }
+      ]
+    },
+    {
+      id: "48B060A8CB070EF0",
+      title: "Двойные титановые пластины ×4",
+      description: ["{gs.q.47f72d40d1ce33}"],
+      x: 7.750000000000001,
+      y: 1.65,
+      shape: "circle",
+      size: 1,
+      optional: true,
+      icon: "gtceu:double_titanium_plate",
+      dependencies: ["4C86E12B677A0D4E"],
+      can_repeat: true,
+      repeat_cooldown: 10,
+      tasks: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 39,
+          consume_items: true,
+          id: "47FD85151CCC678A"
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:double_titanium_plate",
+          count: 4,
+          id: "403DAE45A7E9DEF6",
+          team_reward: true
+        }
+      ]
+    },
+    {
+      id: "4AF875AEF3BB33DB",
+      title: "Малые титановые трубы ×12",
+      description: ["{gs.q.e9d9fec6f2025f}"],
+      x: 9.600000000000001,
+      y: 1.65,
+      shape: "circle",
+      size: 1,
+      optional: true,
+      icon: "gtceu:titanium_small_fluid_pipe",
+      dependencies: ["4C86E12B677A0D4E"],
+      can_repeat: true,
+      repeat_cooldown: 10,
+      tasks: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 34,
+          consume_items: true,
+          id: "4A8F3679638B288F"
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:titanium_small_fluid_pipe",
+          count: 12,
+          id: "4EBAABA782458560",
+          team_reward: true
+        }
+      ]
+    },
+    {
+      id: "4B05A2B19CB6F2F0",
+      title: "Стальные рамы ×10",
+      description: ["{gs.q.ce183a5f82f6e9}"],
+      x: 2.2,
+      y: 3.3,
+      shape: "circle",
+      size: 1,
+      optional: true,
+      icon: "gtceu:steel_frame",
+      dependencies: ["4C86E12B677A0D4E"],
+      can_repeat: true,
+      repeat_cooldown: 10,
+      tasks: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 30,
+          consume_items: true,
+          id: "48A220A5C72517EE"
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:steel_frame",
+          count: 10,
+          id: "4B6BE87C5CC992B4",
+          team_reward: true
+        }
+      ]
+    },
+    {
+      id: "40885C9F40F0FC46",
+      title: "Алюминиевая фольга ×24",
+      description: ["{gs.q.b55f13a8584ac3}"],
+      x: 4.050000000000001,
+      y: 3.3,
+      shape: "circle",
+      size: 1,
+      optional: true,
+      icon: "gtceu:aluminium_foil",
+      dependencies: ["4C86E12B677A0D4E"],
+      can_repeat: true,
+      repeat_cooldown: 10,
+      tasks: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 27,
+          consume_items: true,
+          id: "456EB3A684414874"
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:aluminium_foil",
+          count: 24,
+          id: "45CE86B1CA2BFAF9",
+          team_reward: true
+        }
+      ]
+    },
+    {
+      id: "46B80CE265CFBCB2",
+      title: "Изолированный медный кабель ×4 ×8",
+      description: ["{gs.q.df158419bf6feb}"],
+      x: 5.9,
+      y: 3.3,
+      shape: "circle",
+      size: 1,
+      optional: true,
+      icon: "gtceu:copper_quadruple_cable",
+      dependencies: ["4C86E12B677A0D4E"],
+      can_repeat: true,
+      repeat_cooldown: 10,
+      tasks: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 36,
+          consume_items: true,
+          id: "435EFB350B1F870F"
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:copper_quadruple_cable",
+          count: 8,
+          id: "47ECCC5EFC699497",
+          team_reward: true
+        }
+      ]
+    },
+    {
+      id: "4238F374E2889CA0",
+      title: "Оптическое волокно ME ×24",
+      description: ["{gs.q.ce183a5f82f6e9}"],
+      x: 7.750000000000001,
+      y: 3.3,
+      shape: "circle",
+      size: 1,
+      optional: true,
+      icon: "ae2:quartz_fiber",
+      dependencies: ["4C86E12B677A0D4E"],
+      can_repeat: true,
+      repeat_cooldown: 10,
+      tasks: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 30,
+          consume_items: true,
+          id: "4E10A28B49821E24"
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "ae2:quartz_fiber",
+          count: 24,
+          id: "480A05413B5CCE57",
+          team_reward: true
+        }
+      ]
+    },
+    {
+      id: "4D2259EB58A11C7D",
+      title: "Плотное стекло ME ×12",
+      description: ["{gs.q.a5d7a1f47f3262}"],
+      x: 9.600000000000001,
+      y: 3.3,
+      shape: "circle",
+      size: 1,
+      optional: true,
+      icon: "ae2:quartz_vibrant_glass",
+      dependencies: ["4C86E12B677A0D4E"],
+      can_repeat: true,
+      repeat_cooldown: 10,
+      tasks: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 35,
+          consume_items: true,
+          id: "4F1C44020E7F0D34"
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "ae2:quartz_vibrant_glass",
+          count: 12,
+          id: "40CFE3D207106601",
+          team_reward: true
+        }
+      ]
+    },
+    {
+      id: "41C7DF1AC3B8DF7B",
+      title: "Снабжение IV",
+      description: ["{gs.q.be8e6f450988b6}"],
+      x: 0,
+      y: 6.1,
+      shape: "circle",
+      size: 1,
+      optional: true,
+      icon: "gtceu:iv_machine_hull",
+      dependencies: ["4D615F0A712CEC5D", "4B2F01C443C485F4"],
+      tasks: [
+        {
+          type: "checkmark",
+          id: "4A6A0D9D1DBA8184"
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 5,
+          id: "4A820408F3C15375"
+        }
+      ]
+    },
+    {
+      id: "4F2F8E140AEA2FD2",
+      title: "Болты из вольфрамовой стали ×16",
+      description: ["{gs.q.df158419bf6feb}"],
+      x: 2.2,
+      y: 6.1,
+      shape: "circle",
+      size: 1,
+      optional: true,
+      icon: "gtceu:tungsten_steel_bolt",
+      dependencies: ["41C7DF1AC3B8DF7B"],
+      can_repeat: true,
+      repeat_cooldown: 10,
+      tasks: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 36,
+          consume_items: true,
+          id: "424A73CACB0ED246"
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:tungsten_steel_bolt",
+          count: 16,
+          id: "4D2EA1E1C1CF2404",
+          team_reward: true
+        }
+      ]
+    },
+    {
+      id: "496F2E897FC23803",
+      title: "Рамы из вольфрамовой стали ×6",
+      description: ["{gs.q.eb536b89ffbffe}"],
+      x: 4.050000000000001,
+      y: 6.1,
+      shape: "circle",
+      size: 1,
+      optional: true,
+      icon: "gtceu:tungsten_steel_frame",
+      dependencies: ["41C7DF1AC3B8DF7B"],
+      can_repeat: true,
+      repeat_cooldown: 10,
+      tasks: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 44,
+          consume_items: true,
+          id: "4763CF681748FC9F"
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:tungsten_steel_frame",
+          count: 6,
+          id: "416CDD39E7AB4BFD",
+          team_reward: true
+        }
+      ]
+    },
+    {
+      id: "4E8F20E991E08B9F",
+      title: "Листы вольфрамовой стали ×8",
+      description: ["{gs.q.150cb0b588c83d}"],
+      x: 5.9,
+      y: 6.1,
+      shape: "circle",
+      size: 1,
+      optional: true,
+      icon: "gtceu:tungsten_steel_plate",
+      dependencies: ["41C7DF1AC3B8DF7B"],
+      can_repeat: true,
+      repeat_cooldown: 10,
+      tasks: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 48,
+          consume_items: true,
+          id: "4092C52EEE8DA3D5"
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:tungsten_steel_plate",
+          count: 8,
+          id: "43DF9EB1C2766452",
+          team_reward: true
+        }
+      ]
+    },
+    {
+      id: "4CEB300B7AEF5F1A",
+      title: "Герметичная труба IV ×10",
+      description: ["{gs.q.575a8cee0393c8}"],
+      x: 7.750000000000001,
+      y: 6.1,
+      shape: "circle",
+      size: 1,
+      optional: true,
+      icon: "gtceu:tungsten_steel_normal_fluid_pipe",
+      dependencies: ["41C7DF1AC3B8DF7B"],
+      can_repeat: true,
+      repeat_cooldown: 10,
+      tasks: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 45,
+          consume_items: true,
+          id: "4EBCAEEAE2B71EA7"
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:tungsten_steel_normal_fluid_pipe",
+          count: 10,
+          id: "401529A35567932B",
+          team_reward: true
+        }
+      ]
+    },
+    {
+      id: "4E091F5774CF4067",
+      title: "Платиновая проводка ×12",
+      description: ["{gs.q.77fcb4960db794}"],
+      x: 9.600000000000001,
+      y: 6.1,
+      shape: "circle",
+      size: 1,
+      optional: true,
+      icon: "gtceu:platinum_single_wire",
+      dependencies: ["41C7DF1AC3B8DF7B"],
+      can_repeat: true,
+      repeat_cooldown: 10,
+      tasks: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 40,
+          consume_items: true,
+          id: "4EE6659D101D18FC"
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:platinum_single_wire",
+          count: 12,
+          id: "471ED1380A95E7DE",
+          team_reward: true
+        }
+      ]
+    },
+    {
+      id: "4F6D389C95BF1BAC",
+      title: "Вольфрамостальные прутки ×10",
+      description: ["{gs.q.366f6ffc129952}"],
+      x: 2.2,
+      y: 7.75,
+      shape: "circle",
+      size: 1,
+      optional: true,
+      icon: "gtceu:tungsten_steel_rod",
+      dependencies: ["41C7DF1AC3B8DF7B"],
+      can_repeat: true,
+      repeat_cooldown: 10,
+      tasks: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 37,
+          consume_items: true,
+          id: "4C8564340307C495"
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:tungsten_steel_rod",
+          count: 10,
+          id: "4F5FEFE33F255ED2",
+          team_reward: true
+        }
+      ]
+    },
+    {
+      id: "46C997E2988082D4",
+      title: "Вольфрамостальные винты ×16",
+      description: ["{gs.q.366f6ffc129952}"],
+      x: 4.050000000000001,
+      y: 7.75,
+      shape: "circle",
+      size: 1,
+      optional: true,
+      icon: "gtceu:tungsten_steel_screw",
+      dependencies: ["41C7DF1AC3B8DF7B"],
+      can_repeat: true,
+      repeat_cooldown: 10,
+      tasks: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 37,
+          consume_items: true,
+          id: "434F5CAC231643D1"
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:tungsten_steel_screw",
+          count: 16,
+          id: "47E9AE58E843B13B",
+          team_reward: true
+        }
+      ]
+    },
+    {
+      id: "422217C38BB97450",
+      title: "Вольфрамостальные кольца ×12",
+      description: ["{gs.q.cfc19fec60e12b}"],
+      x: 5.9,
+      y: 7.75,
+      shape: "circle",
+      size: 1,
+      optional: true,
+      icon: "gtceu:tungsten_steel_ring",
+      dependencies: ["41C7DF1AC3B8DF7B"],
+      can_repeat: true,
+      repeat_cooldown: 10,
+      tasks: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 38,
+          consume_items: true,
+          id: "4B1887F61D5B8D4A"
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:tungsten_steel_ring",
+          count: 12,
+          id: "4A503733C7BECA6E",
+          team_reward: true
+        }
+      ]
+    },
+    {
+      id: "4834AA18B213712F",
+      title: "Двойные вольфрамостальные пластины ×4",
+      description: ["{gs.q.c4d5f309c44fbf}"],
+      x: 7.750000000000001,
+      y: 7.75,
+      shape: "circle",
+      size: 1,
+      optional: true,
+      icon: "gtceu:double_tungsten_steel_plate",
+      dependencies: ["41C7DF1AC3B8DF7B"],
+      can_repeat: true,
+      repeat_cooldown: 10,
+      tasks: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 46,
+          consume_items: true,
+          id: "4B8F6BC272A570E7"
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:double_tungsten_steel_plate",
+          count: 4,
+          id: "490DE9492EEDDC8F",
+          team_reward: true
+        }
+      ]
+    },
+    {
+      id: "4E689654620612AA",
+      title: "Малые трубы из вольфрамовой стали ×12",
+      description: ["{gs.q.77fcb4960db794}"],
+      x: 9.600000000000001,
+      y: 7.75,
+      shape: "circle",
+      size: 1,
+      optional: true,
+      icon: "gtceu:tungsten_steel_small_fluid_pipe",
+      dependencies: ["41C7DF1AC3B8DF7B"],
+      can_repeat: true,
+      repeat_cooldown: 10,
+      tasks: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 40,
+          consume_items: true,
+          id: "4EE25BAA8C961E71"
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:tungsten_steel_small_fluid_pipe",
+          count: 12,
+          id: "4C3D731D26A14545",
+          team_reward: true
+        }
+      ]
+    },
+    {
+      id: "49FF21C8A35CD950",
+      title: "Платиновая фольга ×12",
+      description: ["{gs.q.a6a1a4dd724f73}"],
+      x: 2.2,
+      y: 9.399999999999999,
+      shape: "circle",
+      size: 1,
+      optional: true,
+      icon: "gtceu:platinum_foil",
+      dependencies: ["41C7DF1AC3B8DF7B"],
+      can_repeat: true,
+      repeat_cooldown: 10,
+      tasks: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 41,
+          consume_items: true,
+          id: "4B746C724CB65B14"
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:platinum_foil",
+          count: 12,
+          id: "4B47A2B20E023380",
+          team_reward: true
+        }
+      ]
+    },
+    {
+      id: "4AFCBAC32BA4A535",
+      title: "Плотные кабели ME ×8",
+      description: ["{gs.q.1913461f74b494}"],
+      x: 4.050000000000001,
+      y: 9.399999999999999,
+      shape: "circle",
+      size: 1,
+      optional: true,
+      icon: "ae2:fluix_covered_dense_cable",
+      dependencies: ["41C7DF1AC3B8DF7B"],
+      can_repeat: true,
+      repeat_cooldown: 10,
+      tasks: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 43,
+          consume_items: true,
+          id: "4957DAC2EDEF78CE"
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "ae2:fluix_covered_dense_cable",
+          count: 8,
+          id: "48FEED0E77EB6B0F",
+          team_reward: true
+        }
+      ]
+    },
+    {
+      id: "4F9610D17F337BD2",
+      title: "Плотные кварцевые блоки ×12",
+      description: ["{gs.q.a5d7a1f47f3262}"],
+      x: 5.9,
+      y: 9.399999999999999,
+      shape: "circle",
+      size: 1,
+      optional: true,
+      icon: "ae2:quartz_block",
+      dependencies: ["41C7DF1AC3B8DF7B"],
+      can_repeat: true,
+      repeat_cooldown: 10,
+      tasks: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 35,
+          consume_items: true,
+          id: "4655EF48C0AEA75A"
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "ae2:quartz_block",
+          count: 12,
+          id: "4985924E313913AB",
+          team_reward: true
+        }
+      ]
+    },
+    {
+      id: "4CEE345CEA4AEAF6",
+      title: "Титановый крепёж ×24",
+      description: ["{gs.q.8713d8127f49db}"],
+      x: 7.750000000000001,
+      y: 9.399999999999999,
+      shape: "circle",
+      size: 1,
+      optional: true,
+      icon: "gtceu:titanium_bolt",
+      dependencies: ["41C7DF1AC3B8DF7B"],
+      can_repeat: true,
+      repeat_cooldown: 10,
+      tasks: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 31,
+          consume_items: true,
+          id: "49543F587B547EBA"
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:titanium_bolt",
+          count: 24,
+          id: "4C99BACF81B00684",
+          team_reward: true
+        }
+      ]
+    },
+    {
+      id: "4C4FAEAF445C9AE0",
+      title: "Титановые трубопроводы ×16",
+      description: ["{gs.q.df158419bf6feb}"],
+      x: 9.600000000000001,
+      y: 9.399999999999999,
+      shape: "circle",
+      size: 1,
+      optional: true,
+      icon: "gtceu:titanium_normal_fluid_pipe",
+      dependencies: ["41C7DF1AC3B8DF7B"],
+      can_repeat: true,
+      repeat_cooldown: 10,
+      tasks: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 36,
+          consume_items: true,
+          id: "4BDCE8186E856154"
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:titanium_normal_fluid_pipe",
+          count: 16,
+          id: "434B1E0FD4DD0AB4",
+          team_reward: true
+        }
+      ]
+    },
+    {
+      id: "42CA24F9E0252959",
+      title: "Снабжение LuV",
+      description: ["{gs.q.be8e6f450988b6}"],
+      x: 0,
+      y: 12.2,
+      shape: "circle",
+      size: 1,
+      optional: true,
+      icon: "gtceu:luv_machine_hull",
+      dependencies: ["4D615F0A712CEC5D", "4D8B18D88F28756F"],
+      tasks: [
+        {
+          type: "checkmark",
+          id: "4243C520A32327D9"
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 5,
+          id: "4A4EB93BE24BFD93"
+        }
+      ]
+    },
+    {
+      id: "45BE73AB13AFB7BA",
+      title: "Болты LuV ×16",
+      description: ["{gs.q.1beb813840e018}"],
+      x: 2.2,
+      y: 12.2,
+      shape: "circle",
+      size: 1,
+      optional: true,
+      icon: "gtceu:rhodium_plated_palladium_bolt",
+      dependencies: ["42CA24F9E0252959"],
+      can_repeat: true,
+      repeat_cooldown: 10,
+      tasks: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 42,
+          consume_items: true,
+          id: "4864DC0FD02257B9"
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:rhodium_plated_palladium_bolt",
+          count: 16,
+          id: "45C324A29B2817CA",
+          team_reward: true
+        }
+      ]
+    },
+    {
+      id: "4E3128A863DA1483",
+      title: "Листы для корпусов LuV ×8",
+      description: ["{gs.q.7b80e6bdcbc39d}"],
+      x: 4.050000000000001,
+      y: 12.2,
+      shape: "circle",
+      size: 1,
+      optional: true,
+      icon: "gtceu:rhodium_plated_palladium_plate",
+      dependencies: ["42CA24F9E0252959"],
+      can_repeat: true,
+      repeat_cooldown: 10,
+      tasks: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 53,
+          consume_items: true,
+          id: "40A49B52CA0C3A4F"
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:rhodium_plated_palladium_plate",
+          count: 8,
+          id: "42314DCA5C36F5A9",
+          team_reward: true
+        }
+      ]
+    },
+    {
+      id: "4EACA0216996B958",
+      title: "Винты для машин LuV ×12",
+      description: ["{gs.q.fa5abd78786623}"],
+      x: 5.9,
+      y: 12.2,
+      shape: "circle",
+      size: 1,
+      optional: true,
+      icon: "gtceu:rhodium_plated_palladium_screw",
+      dependencies: ["42CA24F9E0252959"],
+      can_repeat: true,
+      repeat_cooldown: 10,
+      tasks: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 49,
+          consume_items: true,
+          id: "4069B333FB45311E"
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:rhodium_plated_palladium_screw",
+          count: 12,
+          id: "4D7194E83B9478FA",
+          team_reward: true
+        }
+      ]
+    },
+    {
+      id: "4E05CD10E37AC9A7",
+      title: "Плотные фторопластовые листы ×12",
+      description: ["{gs.q.eb536b89ffbffe}"],
+      x: 7.750000000000001,
+      y: 12.2,
+      shape: "circle",
+      size: 1,
+      optional: true,
+      icon: "gtceu:polytetrafluoroethylene_plate",
+      dependencies: ["42CA24F9E0252959"],
+      can_repeat: true,
+      repeat_cooldown: 10,
+      tasks: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 44,
+          consume_items: true,
+          id: "41AA74B3864247ED"
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:polytetrafluoroethylene_plate",
+          count: 12,
+          id: "4D534FD1BE4A2551",
+          team_reward: true
+        }
+      ]
+    },
+    {
+      id: "4F1D621DFC561F2A",
+      title: "Проволока LuV ×16",
+      description: ["{gs.q.150cb0b588c83d}"],
+      x: 9.600000000000001,
+      y: 12.2,
+      shape: "circle",
+      size: 1,
+      optional: true,
+      icon: "gtceu:niobium_titanium_single_wire",
+      dependencies: ["42CA24F9E0252959"],
+      can_repeat: true,
+      repeat_cooldown: 10,
+      tasks: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 48,
+          consume_items: true,
+          id: "4EE20B5F9C496B3D"
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:niobium_titanium_single_wire",
+          count: 16,
+          id: "45B786521622207C",
+          team_reward: true
+        }
+      ]
+    },
+    {
+      id: "4C696C6336A9C374",
+      title: "Болты из нержавейки ×24",
+      description: ["{gs.q.47f72d40d1ce33}"],
+      x: 2.2,
+      y: 13.85,
+      shape: "circle",
+      size: 1,
+      optional: true,
+      icon: "gtceu:stainless_steel_bolt",
+      dependencies: ["42CA24F9E0252959"],
+      can_repeat: true,
+      repeat_cooldown: 10,
+      tasks: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 39,
+          consume_items: true,
+          id: "494A413654943FBA"
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:stainless_steel_bolt",
+          count: 24,
+          id: "49197FA295FC4376",
+          team_reward: true
+        }
+      ]
+    },
+    {
+      id: "4CB84BF7C74427CF",
+      title: "Кольца LuV ×12",
+      description: ["{gs.q.1913461f74b494}"],
+      x: 4.050000000000001,
+      y: 13.85,
+      shape: "circle",
+      size: 1,
+      optional: true,
+      icon: "gtceu:rhodium_plated_palladium_ring",
+      dependencies: ["42CA24F9E0252959"],
+      can_repeat: true,
+      repeat_cooldown: 10,
+      tasks: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 43,
+          consume_items: true,
+          id: "4C394CAFE5E74E78"
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:rhodium_plated_palladium_ring",
+          count: 12,
+          id: "47858549C1F62760",
+          team_reward: true
+        }
+      ]
+    },
+    {
+      id: "445807E6AD7EC481",
+      title: "Титановые рамы ×10",
+      description: ["{gs.q.77fcb4960db794}"],
+      x: 5.9,
+      y: 13.85,
+      shape: "circle",
+      size: 1,
+      optional: true,
+      icon: "gtceu:titanium_frame",
+      dependencies: ["42CA24F9E0252959"],
+      can_repeat: true,
+      repeat_cooldown: 10,
+      tasks: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 40,
+          consume_items: true,
+          id: "4C9F766CC044D750"
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:titanium_frame",
+          count: 10,
+          id: "44940BF69FA91B93",
+          team_reward: true
+        }
+      ]
+    },
+    {
+      id: "4FF4BB9040DAD6B5",
+      title: "Двойные листы LuV ×4",
+      description: ["{gs.q.dc30b5dc1a69f8}"],
+      x: 7.750000000000001,
+      y: 13.85,
+      shape: "circle",
+      size: 1,
+      optional: true,
+      icon: "gtceu:double_rhodium_plated_palladium_plate",
+      dependencies: ["42CA24F9E0252959"],
+      can_repeat: true,
+      repeat_cooldown: 10,
+      tasks: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 52,
+          consume_items: true,
+          id: "44101E1991723AA0"
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:double_rhodium_plated_palladium_plate",
+          count: 4,
+          id: "480741530F2E721C",
+          team_reward: true
+        }
+      ]
+    },
+    {
+      id: "46C1EF9833CD1C1A",
+      title: "Ниобий-титановая фольга ×16",
+      description: ["{gs.q.575a8cee0393c8}"],
+      x: 9.600000000000001,
+      y: 13.85,
+      shape: "circle",
+      size: 1,
+      optional: true,
+      icon: "gtceu:niobium_titanium_foil",
+      dependencies: ["42CA24F9E0252959"],
+      can_repeat: true,
+      repeat_cooldown: 10,
+      tasks: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 45,
+          consume_items: true,
+          id: "42A1FC8300DBA7F0"
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:niobium_titanium_foil",
+          count: 16,
+          id: "41567666AAF6A9B6",
+          team_reward: true
+        }
+      ]
+    },
+    {
+      id: "4CC1436934CD2857",
+      title: "Вольфрамостальные прутки ×20",
+      description: ["{gs.q.575a8cee0393c8}"],
+      x: 2.2,
+      y: 15.5,
+      shape: "circle",
+      size: 1,
+      optional: true,
+      icon: "gtceu:tungsten_steel_rod",
+      dependencies: ["42CA24F9E0252959"],
+      can_repeat: true,
+      repeat_cooldown: 10,
+      tasks: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 45,
+          consume_items: true,
+          id: "4208540AE5E0704C"
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:tungsten_steel_rod",
+          count: 20,
+          id: "49023D6001966667",
+          team_reward: true
+        }
+      ]
+    },
+    {
+      id: "4209514B734EDA7F",
+      title: "Трубы из вольфрамовой стали ×16",
+      description: ["{gs.q.e9107f0da3d1f8}"],
+      x: 4.050000000000001,
+      y: 15.5,
+      shape: "circle",
+      size: 1,
+      optional: true,
+      icon: "gtceu:tungsten_steel_normal_fluid_pipe",
+      dependencies: ["42CA24F9E0252959"],
+      can_repeat: true,
+      repeat_cooldown: 10,
+      tasks: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 47,
+          consume_items: true,
+          id: "4C2E5D53EE0335D4"
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:tungsten_steel_normal_fluid_pipe",
+          count: 16,
+          id: "441EE2EB23FA6C44",
+          team_reward: true
+        }
+      ]
+    },
+    {
+      id: "4F65F30FA6D8307F",
+      title: "Листы вольфрамовой стали ×12",
+      description: ["{gs.q.c4d5f309c44fbf}"],
+      x: 5.9,
+      y: 15.5,
+      shape: "circle",
+      size: 1,
+      optional: true,
+      icon: "gtceu:tungsten_steel_plate",
+      dependencies: ["42CA24F9E0252959"],
+      can_repeat: true,
+      repeat_cooldown: 10,
+      tasks: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 46,
+          consume_items: true,
+          id: "4F7B3C1FB7AA608C"
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:tungsten_steel_plate",
+          count: 12,
+          id: "4CEEF12912E8ED15",
+          team_reward: true
+        }
+      ]
+    },
+    {
+      id: "4CFFBF5EDCCFF317",
+      title: "Политетрафторэтиленовая фольга ×20",
+      description: ["{gs.q.1913461f74b494}"],
+      x: 7.750000000000001,
+      y: 15.5,
+      shape: "circle",
+      size: 1,
+      optional: true,
+      icon: "gtceu:polytetrafluoroethylene_foil",
+      dependencies: ["42CA24F9E0252959"],
+      can_repeat: true,
+      repeat_cooldown: 10,
+      tasks: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 43,
+          consume_items: true,
+          id: "4ECCA93A263614B7"
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:polytetrafluoroethylene_foil",
+          count: 20,
+          id: "4963A9F4326A05BB",
+          team_reward: true
+        }
+      ]
+    },
+    {
+      id: "438DEDA6BEE28A3F",
+      title: "Умные кабели ME ×12",
+      description: ["{gs.q.45fb13fefff135}"],
+      x: 9.600000000000001,
+      y: 15.5,
+      shape: "circle",
+      size: 1,
+      optional: true,
+      icon: "ae2:fluix_smart_cable",
+      dependencies: ["42CA24F9E0252959"],
+      can_repeat: true,
+      repeat_cooldown: 10,
+      tasks: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 51,
+          consume_items: true,
+          id: "44D22CA18EDDC708"
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "ae2:fluix_smart_cable",
+          count: 12,
+          id: "4021876DC2D1D9BD",
+          team_reward: true
+        }
+      ]
+    },
+    {
+      id: "4EFB210AF127CD89",
+      title: "Снабжение ZPM",
+      description: ["{gs.q.be8e6f450988b6}"],
+      x: 0,
+      y: 18.299999999999997,
+      shape: "circle",
+      size: 1,
+      optional: true,
+      icon: "gtceu:zpm_machine_hull",
+      dependencies: ["4D615F0A712CEC5D", "4EAE2F8FCD194ECC"],
+      tasks: [
+        {
+          type: "checkmark",
+          id: "4EC879B31F1F7246"
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 5,
+          id: "4A4049ECF63DFBCF"
+        }
+      ]
+    },
+    {
+      id: "4DEA4AEFE46B9A5E",
+      title: "Крепёж для кассет ZPM ×16",
+      description: ["{gs.q.fa5abd78786623}"],
+      x: 2.2,
+      y: 18.299999999999997,
+      shape: "circle",
+      size: 1,
+      optional: true,
+      icon: "gtceu:naquadah_alloy_screw",
+      dependencies: ["4EFB210AF127CD89"],
+      can_repeat: true,
+      repeat_cooldown: 10,
+      tasks: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 49,
+          consume_items: true,
+          id: "4241CA579205D24B"
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:naquadah_alloy_screw",
+          count: 16,
+          id: "411008CA14DE0381",
+          team_reward: true
+        }
+      ]
+    },
+    {
+      id: "476522DA99F3B8F6",
+      title: "Наквадовые рамки ×6",
+      description: ["{gs.q.7b80e6bdcbc39d}"],
+      x: 4.050000000000001,
+      y: 18.299999999999997,
+      shape: "circle",
+      size: 1,
+      optional: true,
+      icon: "gtceu:naquadah_alloy_frame",
+      dependencies: ["4EFB210AF127CD89"],
+      can_repeat: true,
+      repeat_cooldown: 10,
+      tasks: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 53,
+          consume_items: true,
+          id: "4BDFC8AE7B7D8B2D"
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:naquadah_alloy_frame",
+          count: 6,
+          id: "40A8749CC1C75402",
+          team_reward: true
+        }
+      ]
+    },
+    {
+      id: "4160E043F82F2AA7",
+      title: "Листы наквадового сплава ×8",
+      description: ["{gs.q.5731732b7cfa20}"],
+      x: 5.9,
+      y: 18.299999999999997,
+      shape: "circle",
+      size: 1,
+      optional: true,
+      icon: "gtceu:naquadah_alloy_plate",
+      dependencies: ["4EFB210AF127CD89"],
+      can_repeat: true,
+      repeat_cooldown: 10,
+      tasks: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 57,
+          consume_items: true,
+          id: "402644946F1AB76C"
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:naquadah_alloy_plate",
+          count: 8,
+          id: "41E660EA308DE9A4",
+          team_reward: true
+        }
+      ]
+    },
+    {
+      id: "415B8F43A04280BD",
+      title: "Трубы из наквада ×10",
+      description: ["{gs.q.47ac388edc9147}"],
+      x: 7.750000000000001,
+      y: 18.299999999999997,
+      shape: "circle",
+      size: 1,
+      optional: true,
+      icon: "gtceu:naquadah_normal_fluid_pipe",
+      dependencies: ["4EFB210AF127CD89"],
+      can_repeat: true,
+      repeat_cooldown: 10,
+      tasks: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 54,
+          consume_items: true,
+          id: "42F197A4FF6B5F93"
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:naquadah_normal_fluid_pipe",
+          count: 10,
+          id: "481BE05A7435B873",
+          team_reward: true
+        }
+      ]
+    },
+    {
+      id: "4DCD9379606D22CF",
+      title: "Полибензимидазольные листы ×12",
+      description: ["{gs.q.97c451741099f4}"],
+      x: 9.600000000000001,
+      y: 18.299999999999997,
+      shape: "circle",
+      size: 1,
+      optional: true,
+      icon: "gtceu:polybenzimidazole_plate",
+      dependencies: ["4EFB210AF127CD89"],
+      can_repeat: true,
+      repeat_cooldown: 10,
+      tasks: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 50,
+          consume_items: true,
+          id: "430BD9ACF69C2730"
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:polybenzimidazole_plate",
+          count: 12,
+          id: "495F1655945431D9",
+          team_reward: true
+        }
+      ]
+    },
+    {
+      id: "4F2004D479B23B1F",
+      title: "Болты из наквадового сплава ×16",
+      description: ["{gs.q.fa5abd78786623}"],
+      x: 2.2,
+      y: 19.949999999999996,
+      shape: "circle",
+      size: 1,
+      optional: true,
+      icon: "gtceu:naquadah_alloy_bolt",
+      dependencies: ["4EFB210AF127CD89"],
+      can_repeat: true,
+      repeat_cooldown: 10,
+      tasks: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 49,
+          consume_items: true,
+          id: "46875CE78378076E"
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:naquadah_alloy_bolt",
+          count: 16,
+          id: "474171C12220EAE8",
+          team_reward: true
+        }
+      ]
+    },
+    {
+      id: "4B44A30B66C54678",
+      title: "Кольца из наквадового сплава ×12",
+      description: ["{gs.q.97c451741099f4}"],
+      x: 4.050000000000001,
+      y: 19.949999999999996,
+      shape: "circle",
+      size: 1,
+      optional: true,
+      icon: "gtceu:naquadah_alloy_ring",
+      dependencies: ["4EFB210AF127CD89"],
+      can_repeat: true,
+      repeat_cooldown: 10,
+      tasks: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 50,
+          consume_items: true,
+          id: "486AC0D328A96E5E"
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:naquadah_alloy_ring",
+          count: 12,
+          id: "47A96AD85176012D",
+          team_reward: true
+        }
+      ]
+    },
+    {
+      id: "4F429DF15899DA9A",
+      title: "Двойные листы наквадового сплава ×4",
+      description: ["{gs.q.5731732b7cfa20}"],
+      x: 5.9,
+      y: 19.949999999999996,
+      shape: "circle",
+      size: 1,
+      optional: true,
+      icon: "gtceu:double_naquadah_alloy_plate",
+      dependencies: ["4EFB210AF127CD89"],
+      can_repeat: true,
+      repeat_cooldown: 10,
+      tasks: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 57,
+          consume_items: true,
+          id: "414FE7375E0568B9"
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:double_naquadah_alloy_plate",
+          count: 4,
+          id: "407571CA669B1072",
+          team_reward: true
+        }
+      ]
+    },
+    {
+      id: "449B8E57B35F8E5C",
+      title: "Малые трубы из наквада ×12",
+      description: ["{gs.q.7b80e6bdcbc39d}"],
+      x: 7.750000000000001,
+      y: 19.949999999999996,
+      shape: "circle",
+      size: 1,
+      optional: true,
+      icon: "gtceu:naquadah_small_fluid_pipe",
+      dependencies: ["4EFB210AF127CD89"],
+      can_repeat: true,
+      repeat_cooldown: 10,
+      tasks: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 53,
+          consume_items: true,
+          id: "41C9345408B08316"
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:naquadah_small_fluid_pipe",
+          count: 12,
+          id: "444BC75736937362",
+          team_reward: true
+        }
+      ]
+    },
+    {
+      id: "4C32C15E267E2591",
+      title: "Прутки из наквадового сплава ×12",
+      description: ["{gs.q.dc30b5dc1a69f8}"],
+      x: 9.600000000000001,
+      y: 19.949999999999996,
+      shape: "circle",
+      size: 1,
+      optional: true,
+      icon: "gtceu:naquadah_alloy_rod",
+      dependencies: ["4EFB210AF127CD89"],
+      can_repeat: true,
+      repeat_cooldown: 10,
+      tasks: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 52,
+          consume_items: true,
+          id: "4C8F32E6B512C1F9"
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:naquadah_alloy_rod",
+          count: 12,
+          id: "41A4014210DA2F06",
+          team_reward: true
+        }
+      ]
+    },
+    {
+      id: "488D63054B9822FC",
+      title: "Фторопластовые листы ×16",
+      description: ["{gs.q.575a8cee0393c8}"],
+      x: 2.2,
+      y: 21.599999999999998,
+      shape: "circle",
+      size: 1,
+      optional: true,
+      icon: "gtceu:polytetrafluoroethylene_plate",
+      dependencies: ["4EFB210AF127CD89"],
+      can_repeat: true,
+      repeat_cooldown: 10,
+      tasks: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 45,
+          consume_items: true,
+          id: "4D4B0D4E6F78F785"
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:polytetrafluoroethylene_plate",
+          count: 16,
+          id: "4F5653DBE6941CD3",
+          team_reward: true
+        }
+      ]
+    },
+    {
+      id: "44DA7BD656B4D0D8",
+      title: "Палладиевые листы LuV ×12",
+      description: ["{gs.q.45fb13fefff135}"],
+      x: 4.050000000000001,
+      y: 21.599999999999998,
+      shape: "circle",
+      size: 1,
+      optional: true,
+      icon: "gtceu:rhodium_plated_palladium_plate",
+      dependencies: ["4EFB210AF127CD89"],
+      can_repeat: true,
+      repeat_cooldown: 10,
+      tasks: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 51,
+          consume_items: true,
+          id: "440789515B3C96F2"
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:rhodium_plated_palladium_plate",
+          count: 12,
+          id: "4674EAA10969014A",
+          team_reward: true
+        }
+      ]
+    },
+    {
+      id: "47FAFC7025E611A5",
+      title: "Ниобий-титановая проводка ×24",
+      description: ["{gs.q.47ac388edc9147}"],
+      x: 5.9,
+      y: 21.599999999999998,
+      shape: "circle",
+      size: 1,
+      optional: true,
+      icon: "gtceu:niobium_titanium_single_wire",
+      dependencies: ["4EFB210AF127CD89"],
+      can_repeat: true,
+      repeat_cooldown: 10,
+      tasks: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 54,
+          consume_items: true,
+          id: "4F1C2A6E4CD4A487"
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:niobium_titanium_single_wire",
+          count: 24,
+          id: "4B2662EE71654D9A",
+          team_reward: true
+        }
+      ]
+    },
+    {
+      id: "4A1A458A76651238",
+      title: "Плотные умные кабели ME ×8",
+      description: ["{gs.q.47ac388edc9147}"],
+      x: 7.750000000000001,
+      y: 21.599999999999998,
+      shape: "circle",
+      size: 1,
+      optional: true,
+      icon: "ae2:fluix_smart_dense_cable",
+      dependencies: ["4EFB210AF127CD89"],
+      can_repeat: true,
+      repeat_cooldown: 10,
+      tasks: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 54,
+          consume_items: true,
+          id: "46718F5D10765A0D"
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "ae2:fluix_smart_dense_cable",
+          count: 8,
+          id: "42C51D215FEDF5E6",
+          team_reward: true
+        }
+      ]
+    },
+    {
+      id: "4B1F8A91145C1A52",
+      title: "Шаблоны для автокрафта ×16",
+      description: ["{gs.q.1913461f74b494}"],
+      x: 9.600000000000001,
+      y: 21.599999999999998,
+      shape: "circle",
+      size: 1,
+      optional: true,
+      icon: "ae2:blank_pattern",
+      dependencies: ["4EFB210AF127CD89"],
+      can_repeat: true,
+      repeat_cooldown: 10,
+      tasks: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 43,
+          consume_items: true,
+          id: "499C24E998024C22"
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "ae2:blank_pattern",
+          count: 16,
+          id: "46D1065B564C39BB",
+          team_reward: true
+        }
+      ]
+    },
+    {
+      id: "42EC84157FB1CB7A",
+      title: "Снабжение UV",
+      description: ["{gs.q.be8e6f450988b6}"],
+      x: 0,
+      y: 24.4,
+      shape: "circle",
+      size: 1,
+      optional: true,
+      icon: "gtceu:uv_machine_hull",
+      dependencies: ["4D615F0A712CEC5D", "44A47F5247143D12"],
+      tasks: [
+        {
+          type: "checkmark",
+          id: "4ABC9494F852F1B3"
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 5,
+          id: "4964D05A2C19EA80"
+        }
+      ]
+    },
+    {
+      id: "467B409970814203",
+      title: "Крепёж из дармштадтия ×16",
+      description: ["{gs.q.aa40db585fedc3}"],
+      x: 2.2,
+      y: 24.4,
+      shape: "circle",
+      size: 1,
+      optional: true,
+      icon: "gtceu:darmstadtium_bolt",
+      dependencies: ["42EC84157FB1CB7A"],
+      can_repeat: true,
+      repeat_cooldown: 10,
+      tasks: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 55,
+          consume_items: true,
+          id: "4D523DE623149CDC"
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:darmstadtium_bolt",
+          count: 16,
+          id: "48084D02EDFF28FB",
+          team_reward: true
+        }
+      ]
+    },
+    {
+      id: "400995D7618BE7C9",
+      title: "Кольца для цеха UV ×12",
+      description: ["{gs.q.c56baf5f5cbceb}"],
+      x: 4.050000000000001,
+      y: 24.4,
+      shape: "circle",
+      size: 1,
+      optional: true,
+      icon: "gtceu:darmstadtium_ring",
+      dependencies: ["42EC84157FB1CB7A"],
+      can_repeat: true,
+      repeat_cooldown: 10,
+      tasks: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 61,
+          consume_items: true,
+          id: "4852AF664FA10F34"
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:darmstadtium_ring",
+          count: 12,
+          id: "4338265629A07BA0",
+          team_reward: true
+        }
+      ]
+    },
+    {
+      id: "473311580431572B",
+      title: "Дармштадтиевые пластины ×8",
+      description: ["{gs.q.3b55e328ee9866}"],
+      x: 5.9,
+      y: 24.4,
+      shape: "circle",
+      size: 1,
+      optional: true,
+      icon: "gtceu:darmstadtium_plate",
+      dependencies: ["42EC84157FB1CB7A"],
+      can_repeat: true,
+      repeat_cooldown: 10,
+      tasks: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 64,
+          consume_items: true,
+          id: "4600321B9B4EA92E"
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:darmstadtium_plate",
+          count: 8,
+          id: "43178D956C678C25",
+          team_reward: true
+        }
+      ]
+    },
+    {
+      id: "4FAEBD97666AF75D",
+      title: "Силовая проволока UV ×12",
+      description: ["{gs.q.3b55e328ee9866}"],
+      x: 7.750000000000001,
+      y: 24.4,
+      shape: "circle",
+      size: 1,
+      optional: true,
+      icon: "gtceu:enriched_naquadah_trinium_europium_duranide_single_wire",
+      dependencies: ["42EC84157FB1CB7A"],
+      can_repeat: true,
+      repeat_cooldown: 10,
+      tasks: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 64,
+          consume_items: true,
+          id: "40A0CB2C55B4C787"
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:enriched_naquadah_trinium_europium_duranide_single_wire",
+          count: 12,
+          id: "41A3E00CF8D95283",
+          team_reward: true
+        }
+      ]
+    },
+    {
+      id: "43F4A5AD5BEC74F7",
+      title: "Оптика для сети ×24",
+      description: ["{gs.q.7b80e6bdcbc39d}"],
+      x: 9.600000000000001,
+      y: 24.4,
+      shape: "circle",
+      size: 1,
+      optional: true,
+      icon: "ae2:fluix_glass_cable",
+      dependencies: ["42EC84157FB1CB7A"],
+      can_repeat: true,
+      repeat_cooldown: 10,
+      tasks: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 53,
+          consume_items: true,
+          id: "4C0DB87AB42A8980"
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "ae2:fluix_glass_cable",
+          count: 24,
+          id: "4E04857DCFBC3CF3",
+          team_reward: true
+        }
+      ]
+    },
+    {
+      id: "44D93380B4A13355",
+      title: "Наквадовые рамы ×12",
+      description: ["{gs.q.5731732b7cfa20}"],
+      x: 2.2,
+      y: 26.049999999999997,
+      shape: "circle",
+      size: 1,
+      optional: true,
+      icon: "gtceu:naquadah_alloy_frame",
+      dependencies: ["42EC84157FB1CB7A"],
+      can_repeat: true,
+      repeat_cooldown: 10,
+      tasks: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 57,
+          consume_items: true,
+          id: "418D2619BD4271C4"
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:naquadah_alloy_frame",
+          count: 12,
+          id: "49C3C99B5A388A0B",
+          team_reward: true
+        }
+      ]
+    },
+    {
+      id: "48D9D7B90D99E468",
+      title: "Двойные листы наквадового сплава ×8",
+      description: ["{gs.q.5731732b7cfa20}"],
+      x: 4.050000000000001,
+      y: 26.049999999999997,
+      shape: "circle",
+      size: 1,
+      optional: true,
+      icon: "gtceu:double_naquadah_alloy_plate",
+      dependencies: ["42EC84157FB1CB7A"],
+      can_repeat: true,
+      repeat_cooldown: 10,
+      tasks: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 57,
+          consume_items: true,
+          id: "4AC903809582547A"
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:double_naquadah_alloy_plate",
+          count: 8,
+          id: "4912720F0DBACC04",
+          team_reward: true
+        }
+      ]
+    },
+    {
+      id: "4A178D328146F1C1",
+      title: "Дармштадтиевые винты ×16",
+      description: ["{gs.q.5731732b7cfa20}"],
+      x: 5.9,
+      y: 26.049999999999997,
+      shape: "circle",
+      size: 1,
+      optional: true,
+      icon: "gtceu:darmstadtium_screw",
+      dependencies: ["42EC84157FB1CB7A"],
+      can_repeat: true,
+      repeat_cooldown: 10,
+      tasks: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 57,
+          consume_items: true,
+          id: "448DEC0C96D4E7AF"
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:darmstadtium_screw",
+          count: 16,
+          id: "451AE093447F5040",
+          team_reward: true
+        }
+      ]
+    },
+    {
+      id: "40BB8B8926694376",
+      title: "Двойные пластины из дармштадтия ×4",
+      description: ["{gs.q.f8ec3a727e2fa2}"],
+      x: 7.750000000000001,
+      y: 26.049999999999997,
+      shape: "circle",
+      size: 1,
+      optional: true,
+      icon: "gtceu:double_darmstadtium_plate",
+      dependencies: ["42EC84157FB1CB7A"],
+      can_repeat: true,
+      repeat_cooldown: 10,
+      tasks: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 62,
+          consume_items: true,
+          id: "4E13630365FF9ECE"
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:double_darmstadtium_plate",
+          count: 4,
+          id: "4C1CC896E92DEE95",
+          team_reward: true
+        }
+      ]
+    },
+    {
+      id: "4CF4DE88FF9B2AF5",
+      title: "Листы наквадового сплава ×16",
+      description: ["{gs.q.ded28ce52ce414}"],
+      x: 9.600000000000001,
+      y: 26.049999999999997,
+      shape: "circle",
+      size: 1,
+      optional: true,
+      icon: "gtceu:naquadah_alloy_plate",
+      dependencies: ["42EC84157FB1CB7A"],
+      can_repeat: true,
+      repeat_cooldown: 10,
+      tasks: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 58,
+          consume_items: true,
+          id: "4C309E466BD19DE1"
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:naquadah_alloy_plate",
+          count: 16,
+          id: "441DE5DCFECDDDBA",
+          team_reward: true
+        }
+      ]
+    },
+    {
+      id: "4B54662E7BCB9498",
+      title: "Болты из наквадового сплава ×24",
+      description: ["{gs.q.7b80e6bdcbc39d}"],
+      x: 2.2,
+      y: 27.7,
+      shape: "circle",
+      size: 1,
+      optional: true,
+      icon: "gtceu:naquadah_alloy_bolt",
+      dependencies: ["42EC84157FB1CB7A"],
+      can_repeat: true,
+      repeat_cooldown: 10,
+      tasks: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 53,
+          consume_items: true,
+          id: "4ECCF6772E6366CC"
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:naquadah_alloy_bolt",
+          count: 24,
+          id: "486E60B14FB142A4",
+          team_reward: true
+        }
+      ]
+    },
+    {
+      id: "429742A0A5493DAD",
+      title: "Трубы из наквада ×16",
+      description: ["{gs.q.4fae770d75a009}"],
+      x: 4.050000000000001,
+      y: 27.7,
+      shape: "circle",
+      size: 1,
+      optional: true,
+      icon: "gtceu:naquadah_normal_fluid_pipe",
+      dependencies: ["42EC84157FB1CB7A"],
+      can_repeat: true,
+      repeat_cooldown: 10,
+      tasks: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 59,
+          consume_items: true,
+          id: "4149504BB53D069F"
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:naquadah_normal_fluid_pipe",
+          count: 16,
+          id: "419A2C93891039B2",
+          team_reward: true
+        }
+      ]
+    },
+    {
+      id: "4961F54CD2C5CD53",
+      title: "Полибензимидазольные листы ×20",
+      description: ["{gs.q.aa40db585fedc3}"],
+      x: 5.9,
+      y: 27.7,
+      shape: "circle",
+      size: 1,
+      optional: true,
+      icon: "gtceu:polybenzimidazole_plate",
+      dependencies: ["42EC84157FB1CB7A"],
+      can_repeat: true,
+      repeat_cooldown: 10,
+      tasks: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 55,
+          consume_items: true,
+          id: "4E8D3E473B084006"
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:polybenzimidazole_plate",
+          count: 20,
+          id: "4A1438FAC1E2C7EA",
+          team_reward: true
+        }
+      ]
+    },
+    {
+      id: "4A668D86B17C8BED",
+      title: "Умный кабель большой ёмкости ×12",
+      description: ["{gs.q.4fae770d75a009}"],
+      x: 7.750000000000001,
+      y: 27.7,
+      shape: "circle",
+      size: 1,
+      optional: true,
+      icon: "ae2:fluix_smart_dense_cable",
+      dependencies: ["42EC84157FB1CB7A"],
+      can_repeat: true,
+      repeat_cooldown: 10,
+      tasks: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 59,
+          consume_items: true,
+          id: "41C2BE292783D5E4"
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "ae2:fluix_smart_dense_cable",
+          count: 12,
+          id: "4DB58CDB175FE025",
+          team_reward: true
+        }
+      ]
+    },
+    {
+      id: "49343E093A6F7295",
+      title: "Кварцевое стекло ME ×32",
+      description: ["{gs.q.1913461f74b494}"],
+      x: 9.600000000000001,
+      y: 27.7,
+      shape: "circle",
+      size: 1,
+      optional: true,
+      icon: "ae2:quartz_glass",
+      dependencies: ["42EC84157FB1CB7A"],
+      can_repeat: true,
+      repeat_cooldown: 10,
+      tasks: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 43,
+          consume_items: true,
+          id: "431EBE5F1C3F3F77"
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "ae2:quartz_glass",
+          count: 32,
+          id: "40B9B6CB1D193E0A",
+          team_reward: true
+        }
+      ]
+    },
+    {
+      id: "40E2C9BC1F4BE171",
+      title: "Снабжение После UV",
+      description: ["{gs.q.be8e6f450988b6}"],
+      x: 0,
+      y: 30.5,
+      shape: "circle",
+      size: 1,
+      optional: true,
+      icon: "gtceu:gregsingularity_post_uv_supply_sync_record",
+      dependencies: ["4D615F0A712CEC5D", "406E1E495AE0CFC9"],
+      tasks: [
+        {
+          type: "checkmark",
+          id: "4C43EF211074ECC1"
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 5,
+          id: "4B3005542C56AED8"
+        }
+      ]
+    },
+    {
+      id: "48933FFD461A8856",
+      title: "Нейтрониевые рамы ×6",
+      description: ["{gs.q.afb68715e2615f}"],
+      x: 2.2,
+      y: 30.5,
+      shape: "circle",
+      size: 1,
+      optional: true,
+      icon: "gtceu:neutronium_frame",
+      dependencies: ["40E2C9BC1F4BE171"],
+      can_repeat: true,
+      repeat_cooldown: 10,
+      tasks: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 74,
+          consume_items: true,
+          id: "4AD209604F214DD6"
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:neutronium_frame",
+          count: 6,
+          id: "4AAB60D5727C0C0D",
+          team_reward: true
+        }
+      ]
+    },
+    {
+      id: "48B437607792A0EB",
+      title: "Нейтрониевый крепёж ×16",
+      description: ["{gs.q.dd6b89ad8a7840}"],
+      x: 4.050000000000001,
+      y: 30.5,
+      shape: "circle",
+      size: 1,
+      optional: true,
+      icon: "gtceu:neutronium_bolt",
+      dependencies: ["40E2C9BC1F4BE171"],
+      can_repeat: true,
+      repeat_cooldown: 10,
+      tasks: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 68,
+          consume_items: true,
+          id: "4285D3C2F93BF70D"
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:neutronium_bolt",
+          count: 16,
+          id: "461E650A36087288",
+          team_reward: true
+        }
+      ]
+    },
+    {
+      id: "4DFA6562A4EE88DD",
+      title: "Пластины из нейтрония ×8",
+      description: ["{gs.q.92bf1b26797eb5}"],
+      x: 5.9,
+      y: 30.5,
+      shape: "circle",
+      size: 1,
+      optional: true,
+      icon: "gtceu:neutronium_plate",
+      dependencies: ["40E2C9BC1F4BE171"],
+      can_repeat: true,
+      repeat_cooldown: 10,
+      tasks: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 80,
+          consume_items: true,
+          id: "4A4D2FB933DFCD93"
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:neutronium_plate",
+          count: 8,
+          id: "4FE8368DFEBACFC6",
+          team_reward: true
+        }
+      ]
+    },
+    {
+      id: "4A7235E20E37CF56",
+      title: "Катушки проводки линии снабжения ×24",
+      description: ["{gs.q.c5d09275ab21c4}"],
+      x: 7.750000000000001,
+      y: 30.5,
+      shape: "circle",
+      size: 1,
+      optional: true,
+      icon: "gtceu:tungsten_steel_single_wire",
+      dependencies: ["40E2C9BC1F4BE171"],
+      can_repeat: true,
+      repeat_cooldown: 10,
+      tasks: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 69,
+          consume_items: true,
+          id: "48F020952BD97C56"
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:tungsten_steel_single_wire",
+          count: 24,
+          id: "44124B3F36C4AAE1",
+          team_reward: true
+        }
+      ]
+    },
+    {
+      id: "4BC046D37A083A86",
+      title: "Расходные шаблоны ME ×24",
+      description: ["{gs.q.f03d163cfac59b}"],
+      x: 9.600000000000001,
+      y: 30.5,
+      shape: "circle",
+      size: 1,
+      optional: true,
+      icon: "ae2:blank_pattern",
+      dependencies: ["40E2C9BC1F4BE171"],
+      can_repeat: true,
+      repeat_cooldown: 10,
+      tasks: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 63,
+          consume_items: true,
+          id: "4AF1377F64EF533C"
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "ae2:blank_pattern",
+          count: 24,
+          id: "44BE19533B68B766",
+          team_reward: true
+        }
+      ]
+    },
+    {
+      id: "4F694EDEF4302ED6",
+      title: "Нейтрониевые винты ×16",
+      description: ["{gs.q.dd6b89ad8a7840}"],
+      x: 2.2,
+      y: 32.15,
+      shape: "circle",
+      size: 1,
+      optional: true,
+      icon: "gtceu:neutronium_screw",
+      dependencies: ["40E2C9BC1F4BE171"],
+      can_repeat: true,
+      repeat_cooldown: 10,
+      tasks: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 68,
+          consume_items: true,
+          id: "4116ABD0A4E6736C"
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:neutronium_screw",
+          count: 16,
+          id: "44F9C5CBD75CE0D7",
+          team_reward: true
+        }
+      ]
+    },
+    {
+      id: "458B3E95D542DFF2",
+      title: "Малые нейтрониевые трубы ×10",
+      description: ["{gs.q.fdab3c729d09b0}"],
+      x: 4.050000000000001,
+      y: 32.15,
+      shape: "circle",
+      size: 1,
+      optional: true,
+      icon: "gtceu:neutronium_small_fluid_pipe",
+      dependencies: ["40E2C9BC1F4BE171"],
+      can_repeat: true,
+      repeat_cooldown: 10,
+      tasks: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 71,
+          consume_items: true,
+          id: "4700218206925956"
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:neutronium_small_fluid_pipe",
+          count: 10,
+          id: "473C1E648F9EE573",
+          team_reward: true
+        }
+      ]
+    },
+    {
+      id: "40D6C3AFF6AD6C42",
+      title: "Нейтрониевые трубы ×10",
+      description: ["{gs.q.afb68715e2615f}"],
+      x: 5.9,
+      y: 32.15,
+      shape: "circle",
+      size: 1,
+      optional: true,
+      icon: "gtceu:neutronium_normal_fluid_pipe",
+      dependencies: ["40E2C9BC1F4BE171"],
+      can_repeat: true,
+      repeat_cooldown: 10,
+      tasks: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 74,
+          consume_items: true,
+          id: "4E3DB418C80F789C"
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:neutronium_normal_fluid_pipe",
+          count: 10,
+          id: "4EBE8F1516A492F8",
+          team_reward: true
+        }
+      ]
+    },
+    {
+      id: "4A1D07C21FED8B4B",
+      title: "Двойные нейтрониевые пластины ×4",
+      description: ["{gs.q.71248fb7bbbe1c}"],
+      x: 7.750000000000001,
+      y: 32.15,
+      shape: "circle",
+      size: 1,
+      optional: true,
+      icon: "gtceu:double_neutronium_plate",
+      dependencies: ["40E2C9BC1F4BE171"],
+      can_repeat: true,
+      repeat_cooldown: 10,
+      tasks: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 78,
+          consume_items: true,
+          id: "40B10F26CE56054C"
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:double_neutronium_plate",
+          count: 4,
+          id: "448222FF3266C7E4",
+          team_reward: true
+        }
+      ]
+    },
+    {
+      id: "46443DC006EFE086",
+      title: "Проводка сплава UV ×24",
+      description: ["{gs.q.afb68715e2615f}"],
+      x: 9.600000000000001,
+      y: 32.15,
+      shape: "circle",
+      size: 1,
+      optional: true,
+      icon: "gtceu:enriched_naquadah_trinium_europium_duranide_single_wire",
+      dependencies: ["40E2C9BC1F4BE171"],
+      can_repeat: true,
+      repeat_cooldown: 10,
+      tasks: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 74,
+          consume_items: true,
+          id: "41941ACDA89A4E52"
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:enriched_naquadah_trinium_europium_duranide_single_wire",
+          count: 24,
+          id: "4C39B4727E8A9B3D",
+          team_reward: true
+        }
+      ]
+    },
+    {
+      id: "4F50BBEA93B08D8A",
+      title: "Рамы из наквадового сплава ×12",
+      description: ["{gs.q.3322ee27adfe74}"],
+      x: 2.2,
+      y: 33.8,
+      shape: "circle",
+      size: 1,
+      optional: true,
+      icon: "gtceu:naquadah_alloy_frame",
+      dependencies: ["40E2C9BC1F4BE171"],
+      can_repeat: true,
+      repeat_cooldown: 10,
+      tasks: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 73,
+          consume_items: true,
+          id: "49F177A810012FBE"
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:naquadah_alloy_frame",
+          count: 12,
+          id: "46323CBD44F7D6A1",
+          team_reward: true
+        }
+      ]
+    },
+    {
+      id: "4E301AF1802CBB17",
+      title: "Дармштадтиевые пластины ×16",
+      description: ["{gs.q.fdfcb5cc67123d}"],
+      x: 4.050000000000001,
+      y: 33.8,
+      shape: "circle",
+      size: 1,
+      optional: true,
+      icon: "gtceu:darmstadtium_plate",
+      dependencies: ["40E2C9BC1F4BE171"],
+      can_repeat: true,
+      repeat_cooldown: 10,
+      tasks: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 76,
+          consume_items: true,
+          id: "42D7499CAC959473"
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:darmstadtium_plate",
+          count: 16,
+          id: "49848798AF619393",
+          team_reward: true
+        }
+      ]
+    },
+    {
+      id: "4960E78F0D0B3B13",
+      title: "Наквадовые трубопроводы ×24",
+      description: ["{gs.q.c5d09275ab21c4}"],
+      x: 5.9,
+      y: 33.8,
+      shape: "circle",
+      size: 1,
+      optional: true,
+      icon: "gtceu:naquadah_normal_fluid_pipe",
+      dependencies: ["40E2C9BC1F4BE171"],
+      can_repeat: true,
+      repeat_cooldown: 10,
+      tasks: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 69,
+          consume_items: true,
+          id: "41B78166AA49C523"
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:naquadah_normal_fluid_pipe",
+          count: 24,
+          id: "43EE730371689DF5",
+          team_reward: true
+        }
+      ]
+    },
+    {
+      id: "41EFD7366AD89626",
+      title: "Плотные кабели ME ×16",
+      description: ["{gs.q.19778bcca639c1}"],
+      x: 7.750000000000001,
+      y: 33.8,
+      shape: "circle",
+      size: 1,
+      optional: true,
+      icon: "ae2:fluix_smart_dense_cable",
+      dependencies: ["40E2C9BC1F4BE171"],
+      can_repeat: true,
+      repeat_cooldown: 10,
+      tasks: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 67,
+          consume_items: true,
+          id: "425FC64F28DFFB62"
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "ae2:fluix_smart_dense_cable",
+          count: 16,
+          id: "428FF37F3B0AEB37",
+          team_reward: true
+        }
+      ]
+    },
+    {
+      id: "4FBFCD9A32692ED7",
+      title: "Усиленное стекло ME ×32",
+      description: ["{gs.q.bfb7545600fe2b}"],
+      x: 9.600000000000001,
+      y: 33.8,
+      shape: "circle",
+      size: 1,
+      optional: true,
+      icon: "ae2:quartz_vibrant_glass",
+      dependencies: ["40E2C9BC1F4BE171"],
+      can_repeat: true,
+      repeat_cooldown: 10,
+      tasks: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 60,
+          consume_items: true,
+          id: "43865C5027F9F551"
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "ae2:quartz_vibrant_glass",
+          count: 32,
+          id: "4728DAD7835F92A8",
+          team_reward: true
+        }
+      ]
+    },
+    {
+      id: "44CFF48F87802AE9",
+      title: "Паровой кузнечный молот ×1",
+      description: ["{gs.q.d74fb3d4edaec2}"],
+      x: 2.2,
+      y: -19.45,
+      shape: "circle",
+      size: 1,
+      optional: true,
+      icon: "gtceu:lp_steam_forge_hammer",
+      dependencies: ["4AA40E9198CDBB89"],
+      can_repeat: true,
+      repeat_cooldown: 10,
+      tasks: [{type: "item", item: "gtceu:gregsingularity_factory_token", count: 66, consume_items: true, id: "42F284D59930076E"}],
+      rewards: [{type: "item", item: "gtceu:lp_steam_forge_hammer", count: 1, id: "457F525FA0F55EB7", team_reward: true}]
+    },
+    {
+      id: "4D284CCDE57EB620",
+      title: "Паровая дробилка ×1",
+      description: ["{gs.q.217eb1a41cca71}"],
+      x: 4.050000000000001,
+      y: -19.45,
+      shape: "circle",
+      size: 1,
+      optional: true,
+      icon: "gtceu:lp_steam_macerator",
+      dependencies: ["4AA40E9198CDBB89"],
+      can_repeat: true,
+      repeat_cooldown: 10,
+      tasks: [{type: "item", item: "gtceu:gregsingularity_factory_token", count: 70, consume_items: true, id: "41847629CDF76506"}],
+      rewards: [{type: "item", item: "gtceu:lp_steam_macerator", count: 1, id: "4A00CCC0AB4C6243", team_reward: true}]
+    },
+    {
+      id: "4E29F00A5013B2B2",
+      title: "Паровой компрессор ×1",
+      description: ["{gs.q.d9ea54deb40d87}"],
+      x: 5.9,
+      y: -19.45,
+      shape: "circle",
+      size: 1,
+      optional: true,
+      icon: "gtceu:lp_steam_compressor",
+      dependencies: ["4AA40E9198CDBB89"],
+      can_repeat: true,
+      repeat_cooldown: 10,
+      tasks: [{type: "item", item: "gtceu:gregsingularity_factory_token", count: 78, consume_items: true, id: "42A09CC90E200788"}],
+      rewards: [{type: "item", item: "gtceu:lp_steam_compressor", count: 1, id: "4F58C5E522F5FE1B", team_reward: true}]
+    },
+    {
+      id: "4CB907F321FA620F",
+      title: "Паровая сплавная печь ×1",
+      description: ["{gs.q.f69599f1b6a6e7}"],
+      x: 7.750000000000001,
+      y: -19.45,
+      shape: "circle",
+      size: 1,
+      optional: true,
+      icon: "gtceu:lp_steam_alloy_smelter",
+      dependencies: ["4AA40E9198CDBB89"],
+      can_repeat: true,
+      repeat_cooldown: 10,
+      tasks: [{type: "item", item: "gtceu:gregsingularity_factory_token", count: 84, consume_items: true, id: "40D6BF14D3C45440"}],
+      rewards: [{type: "item", item: "gtceu:lp_steam_alloy_smelter", count: 1, id: "44194244AD179E1A", team_reward: true}]
+    },
+    {
+      id: "40A6D3DBF4C1CE43",
+      title: "Герметичный стык котла ×2",
+      description: ["{gs.q.d7b03377ebde97}"],
+      x: 9.600000000000001,
+      y: -19.45,
+      shape: "circle",
+      size: 1,
+      optional: true,
+      icon: "gtceu:gregsingularity_sealed_boiler_joint",
+      dependencies: ["4AA40E9198CDBB89"],
+      can_repeat: true,
+      repeat_cooldown: 10,
+      tasks: [{type: "item", item: "gtceu:gregsingularity_factory_token", count: 28, consume_items: true, id: "419D0F778FD0D425"}],
+      rewards: [{type: "item", item: "gtceu:gregsingularity_sealed_boiler_joint", count: 2, id: "4CCA23C840D73A93", team_reward: true}]
+    },
+    {
+      id: "44B0AA42D368F165",
+      title: "Базовая электронная схема ×2",
+      description: ["{gs.q.bb078e9d0f6132}"],
+      x: 2.2,
+      y: -13.349999999999998,
+      shape: "circle",
+      size: 1,
+      optional: true,
+      icon: "gtceu:basic_electronic_circuit",
+      dependencies: ["4BFB8E38A7047EA9"],
+      can_repeat: true,
+      repeat_cooldown: 10,
+      tasks: [{type: "item", item: "gtceu:gregsingularity_factory_token", count: 30, consume_items: true, id: "48515E05EAC1B93B"}],
+      rewards: [{type: "item", item: "gtceu:basic_electronic_circuit", count: 2, id: "428501BD78879CF2", team_reward: true}]
+    },
+    {
+      id: "47E2579B9317A638",
+      title: "Печатная смоляная плата ×4",
+      description: ["{gs.q.c54a0f663d6e71}"],
+      x: 4.050000000000001,
+      y: -13.349999999999998,
+      shape: "circle",
+      size: 1,
+      optional: true,
+      icon: "gtceu:resin_printed_circuit_board",
+      dependencies: ["4BFB8E38A7047EA9"],
+      can_repeat: true,
+      repeat_cooldown: 10,
+      tasks: [{type: "item", item: "gtceu:gregsingularity_factory_token", count: 30, consume_items: true, id: "4F0C7555C33CBF2F"}],
+      rewards: [{type: "item", item: "gtceu:resin_printed_circuit_board", count: 4, id: "468461D98485D850", team_reward: true}]
+    },
+    {
+      id: "4046852D7DA9A92A",
+      title: "Мотор LV ×2",
+      description: ["{gs.q.8dec2d10a47436}"],
+      x: 5.9,
+      y: -13.349999999999998,
+      shape: "circle",
+      size: 1,
+      optional: true,
+      icon: "gtceu:lv_electric_motor",
+      dependencies: ["4BFB8E38A7047EA9"],
+      can_repeat: true,
+      repeat_cooldown: 10,
+      tasks: [{type: "item", item: "gtceu:gregsingularity_factory_token", count: 42, consume_items: true, id: "41473B73966EB1E1"}],
+      rewards: [{type: "item", item: "gtceu:lv_electric_motor", count: 2, id: "4B3416D4C6DF557F", team_reward: true}]
+    },
+    {
+      id: "4A4A5BC2A3611D32",
+      title: "Конвейер LV ×2",
+      description: ["{gs.q.059c8d774cea7c}"],
+      x: 7.750000000000001,
+      y: -13.349999999999998,
+      shape: "circle",
+      size: 1,
+      optional: true,
+      icon: "gtceu:lv_conveyor_module",
+      dependencies: ["4BFB8E38A7047EA9"],
+      can_repeat: true,
+      repeat_cooldown: 10,
+      tasks: [{type: "item", item: "gtceu:gregsingularity_factory_token", count: 46, consume_items: true, id: "4BBCF66B21535ED5"}],
+      rewards: [{type: "item", item: "gtceu:lv_conveyor_module", count: 2, id: "41828BB1D9BEAE15", team_reward: true}]
+    },
+    {
+      id: "4B95107665558766",
+      title: "Вакуумные лампы ×6",
+      description: ["{gs.q.e7fa50b4552752}"],
+      x: 9.600000000000001,
+      y: -13.349999999999998,
+      shape: "circle",
+      size: 1,
+      optional: true,
+      icon: "gtceu:vacuum_tube",
+      dependencies: ["4BFB8E38A7047EA9"],
+      can_repeat: true,
+      repeat_cooldown: 10,
+      tasks: [{type: "item", item: "gtceu:gregsingularity_factory_token", count: 22, consume_items: true, id: "4B2BF07218C2437F"}],
+      rewards: [{type: "item", item: "gtceu:vacuum_tube", count: 6, id: "41A95C35D811990D", team_reward: true}]
+    },
+    {
+      id: "4C1898C5EA077988",
+      title: "Улучшенная электронная схема ×2",
+      description: ["{gs.q.3b60ba3da94963}"],
+      x: 2.2,
+      y: -7.249999999999999,
+      shape: "circle",
+      size: 1,
+      optional: true,
+      icon: "gtceu:good_electronic_circuit",
+      dependencies: ["4D0D66CB8D9FA94C"],
+      can_repeat: true,
+      repeat_cooldown: 10,
+      tasks: [{type: "item", item: "gtceu:gregsingularity_factory_token", count: 48, consume_items: true, id: "464C13BD6216C549"}],
+      rewards: [{type: "item", item: "gtceu:good_electronic_circuit", count: 2, id: "4B8988046939D35C", team_reward: true}]
+    },
+    {
+      id: "42267E3546481018",
+      title: "Печатная фенольная плата ×4",
+      description: ["{gs.q.c9acc137374eb7}"],
+      x: 4.050000000000001,
+      y: -7.249999999999999,
+      shape: "circle",
+      size: 1,
+      optional: true,
+      icon: "gtceu:phenolic_printed_circuit_board",
+      dependencies: ["4D0D66CB8D9FA94C"],
+      can_repeat: true,
+      repeat_cooldown: 10,
+      tasks: [{type: "item", item: "gtceu:gregsingularity_factory_token", count: 44, consume_items: true, id: "4B910E7AFE392070"}],
+      rewards: [{type: "item", item: "gtceu:phenolic_printed_circuit_board", count: 4, id: "4A35DD870E0A5373", team_reward: true}]
+    },
+    {
+      id: "4C94A7FF8EA2833B",
+      title: "Мотор MV ×2",
+      description: ["{gs.q.93227a3ecdd4f9}"],
+      x: 5.9,
+      y: -7.249999999999999,
+      shape: "circle",
+      size: 1,
+      optional: true,
+      icon: "gtceu:mv_electric_motor",
+      dependencies: ["4D0D66CB8D9FA94C"],
+      can_repeat: true,
+      repeat_cooldown: 10,
+      tasks: [{type: "item", item: "gtceu:gregsingularity_factory_token", count: 52, consume_items: true, id: "4B2E2B88185900CF"}],
+      rewards: [{type: "item", item: "gtceu:mv_electric_motor", count: 2, id: "4FABCF0EF850775A", team_reward: true}]
+    },
+    {
+      id: "4EE4C6DBFDFD00DA",
+      title: "Насос MV ×2",
+      description: ["{gs.q.2e0b8fac737c50}"],
+      x: 7.750000000000001,
+      y: -7.249999999999999,
+      shape: "circle",
+      size: 1,
+      optional: true,
+      icon: "gtceu:mv_electric_pump",
+      dependencies: ["4D0D66CB8D9FA94C"],
+      can_repeat: true,
+      repeat_cooldown: 10,
+      tasks: [{type: "item", item: "gtceu:gregsingularity_factory_token", count: 57, consume_items: true, id: "457736BD31D5916B"}],
+      rewards: [{type: "item", item: "gtceu:mv_electric_pump", count: 2, id: "4CBD3C067AD3B0F6", team_reward: true}]
+    },
+    {
+      id: "48402AC55D81AC61",
+      title: "Продвинутая интегральная схема ×2",
+      description: ["{gs.q.bf05b3f33fc309}"],
+      x: 2.2,
+      y: -1.1499999999999995,
+      shape: "circle",
+      size: 1,
+      optional: true,
+      icon: "gtceu:advanced_integrated_circuit",
+      dependencies: ["4589712D07C19AF8"],
+      can_repeat: true,
+      repeat_cooldown: 10,
+      tasks: [{type: "item", item: "gtceu:gregsingularity_factory_token", count: 68, consume_items: true, id: "4E325FC2332B46C2"}],
+      rewards: [{type: "item", item: "gtceu:advanced_integrated_circuit", count: 2, id: "40EE165F47EE67D0", team_reward: true}]
+    },
+    {
+      id: "45D35B5B35685BA7",
+      title: "Мотор HV ×2",
+      description: ["{gs.q.fca537a55f5bc4}"],
+      x: 4.050000000000001,
+      y: -1.1499999999999995,
+      shape: "circle",
+      size: 1,
+      optional: true,
+      icon: "gtceu:hv_electric_motor",
+      dependencies: ["4589712D07C19AF8"],
+      can_repeat: true,
+      repeat_cooldown: 10,
+      tasks: [{type: "item", item: "gtceu:gregsingularity_factory_token", count: 76, consume_items: true, id: "4DA9C4E7BD585A0F"}],
+      rewards: [{type: "item", item: "gtceu:hv_electric_motor", count: 2, id: "4843138BDCADD70E", team_reward: true}]
+    },
+    {
+      id: "41534BBC8CCE30A5",
+      title: "Насос HV ×2",
+      description: ["{gs.q.f330610ee984eb}"],
+      x: 5.9,
+      y: -1.1499999999999995,
+      shape: "circle",
+      size: 1,
+      optional: true,
+      icon: "gtceu:hv_electric_pump",
+      dependencies: ["4589712D07C19AF8"],
+      can_repeat: true,
+      repeat_cooldown: 10,
+      tasks: [{type: "item", item: "gtceu:gregsingularity_factory_token", count: 80, consume_items: true, id: "48C7A9C83D0F4003"}],
+      rewards: [{type: "item", item: "gtceu:hv_electric_pump", count: 2, id: "460A261536AB4C15", team_reward: true}]
+    },
+    {
+      id: "489AF9CDD53B60CA",
+      title: "Нанопроцессор ×2",
+      description: ["{gs.q.3387118bd2e7f8}"],
+      x: 2.2,
+      y: 4.95,
+      shape: "circle",
+      size: 1,
+      optional: true,
+      icon: "gtceu:nano_processor",
+      dependencies: ["4C86E12B677A0D4E"],
+      can_repeat: true,
+      repeat_cooldown: 10,
+      tasks: [{type: "item", item: "gtceu:gregsingularity_factory_token", count: 94, consume_items: true, id: "47836FFA336D36C7"}],
+      rewards: [{type: "item", item: "gtceu:nano_processor", count: 2, id: "4DF4D3DC2544E0BC", team_reward: true}]
+    },
+    {
+      id: "4683E8958C6C4544",
+      title: "Мотор EV ×2",
+      description: ["{gs.q.5c6df480ce22a4}"],
+      x: 4.050000000000001,
+      y: 4.95,
+      shape: "circle",
+      size: 1,
+      optional: true,
+      icon: "gtceu:ev_electric_motor",
+      dependencies: ["4C86E12B677A0D4E"],
+      can_repeat: true,
+      repeat_cooldown: 10,
+      tasks: [{type: "item", item: "gtceu:gregsingularity_factory_token", count: 104, consume_items: true, id: "4B85D3303A7BF3B2"}],
+      rewards: [{type: "item", item: "gtceu:ev_electric_motor", count: 2, id: "4ADC21A99389312D", team_reward: true}]
+    },
+    {
+      id: "40A08D799F9AE2AA",
+      title: "Терминал шаблонов ME ×1",
+      description: ["{gs.q.52ad5cd17aa603}"],
+      x: 5.9,
+      y: 4.95,
+      shape: "circle",
+      size: 1,
+      optional: true,
+      icon: "ae2:pattern_encoding_terminal",
+      dependencies: ["4C86E12B677A0D4E"],
+      can_repeat: true,
+      repeat_cooldown: 10,
+      tasks: [{type: "item", item: "gtceu:gregsingularity_factory_token", count: 95, consume_items: true, id: "44D4ED20E36A84F9"}],
+      rewards: [{type: "item", item: "ae2:pattern_encoding_terminal", count: 1, id: "4ECC6D49F7D3E08C", team_reward: true}]
+    },
+    {
+      id: "4DF1C409E62C9646",
+      title: "Квантовый процессор ×2",
+      description: ["{gs.q.56ac111528aeee}"],
+      x: 2.2,
+      y: 11.05,
+      shape: "circle",
+      size: 1,
+      optional: true,
+      icon: "gtceu:quantum_processor",
+      dependencies: ["41C7DF1AC3B8DF7B"],
+      can_repeat: true,
+      repeat_cooldown: 10,
+      tasks: [{type: "item", item: "gtceu:gregsingularity_factory_token", count: 116, consume_items: true, id: "42D18E8B1A796DA8"}],
+      rewards: [{type: "item", item: "gtceu:quantum_processor", count: 2, id: "45827BDD789F6B76", team_reward: true}]
+    },
+    {
+      id: "4D8BB96BD71D7B75",
+      title: "Мотор IV ×2",
+      description: ["{gs.q.49a55322863739}"],
+      x: 4.050000000000001,
+      y: 11.05,
+      shape: "circle",
+      size: 1,
+      optional: true,
+      icon: "gtceu:iv_electric_motor",
+      dependencies: ["41C7DF1AC3B8DF7B"],
+      can_repeat: true,
+      repeat_cooldown: 10,
+      tasks: [{type: "item", item: "gtceu:gregsingularity_factory_token", count: 134, consume_items: true, id: "4958384E73DD8E9D"}],
+      rewards: [{type: "item", item: "gtceu:iv_electric_motor", count: 2, id: "475CA92CFCF23C29", team_reward: true}]
+    },
+    {
+      id: "45897C5158A5B961",
+      title: "Манипулятор IV ×2",
+      description: ["{gs.q.54454792c45148}"],
+      x: 5.9,
+      y: 11.05,
+      shape: "circle",
+      size: 1,
+      optional: true,
+      icon: "gtceu:iv_robot_arm",
+      dependencies: ["41C7DF1AC3B8DF7B"],
+      can_repeat: true,
+      repeat_cooldown: 10,
+      tasks: [{type: "item", item: "gtceu:gregsingularity_factory_token", count: 145, consume_items: true, id: "41360912C49CE52A"}],
+      rewards: [{type: "item", item: "gtceu:iv_robot_arm", count: 2, id: "456F8B670727DD73", team_reward: true}]
+    },
+    {
+      id: "4D3E488A7A3249A8",
+      title: "Кристальный процессор ×2",
+      description: ["{gs.q.976bf702e9957d}"],
+      x: 2.2,
+      y: 17.15,
+      shape: "circle",
+      size: 1,
+      optional: true,
+      icon: "gtceu:crystal_processor",
+      dependencies: ["42CA24F9E0252959"],
+      can_repeat: true,
+      repeat_cooldown: 10,
+      tasks: [{type: "item", item: "gtceu:gregsingularity_factory_token", count: 155, consume_items: true, id: "4ED8836994843914"}],
+      rewards: [{type: "item", item: "gtceu:crystal_processor", count: 2, id: "4F6E96DD7137165E", team_reward: true}]
+    },
+    {
+      id: "48B0F5F399B48570",
+      title: "Мотор LuV ×2",
+      description: ["{gs.q.7e8916051c4d57}"],
+      x: 4.050000000000001,
+      y: 17.15,
+      shape: "circle",
+      size: 1,
+      optional: true,
+      icon: "gtceu:luv_electric_motor",
+      dependencies: ["42CA24F9E0252959"],
+      can_repeat: true,
+      repeat_cooldown: 10,
+      tasks: [{type: "item", item: "gtceu:gregsingularity_factory_token", count: 170, consume_items: true, id: "4939274B3E1A79C3"}],
+      rewards: [{type: "item", item: "gtceu:luv_electric_motor", count: 2, id: "452AF62342D3594A", team_reward: true}]
+    },
+    {
+      id: "47E0AEBBEFB37233",
+      title: "Биопроцессор ×2",
+      description: ["{gs.q.eecde8144bb3de}"],
+      x: 2.2,
+      y: 23.249999999999996,
+      shape: "circle",
+      size: 1,
+      optional: true,
+      icon: "gtceu:wetware_processor",
+      dependencies: ["4EFB210AF127CD89"],
+      can_repeat: true,
+      repeat_cooldown: 10,
+      tasks: [{type: "item", item: "gtceu:gregsingularity_factory_token", count: 192, consume_items: true, id: "4594AD680D656CFB"}],
+      rewards: [{type: "item", item: "gtceu:wetware_processor", count: 2, id: "4394DAC890A78C44", team_reward: true}]
+    },
+    {
+      id: "42D18DA2882F92E8",
+      title: "Мотор ZPM ×2",
+      description: ["{gs.q.51bb0a0c88ee7f}"],
+      x: 4.050000000000001,
+      y: 23.249999999999996,
+      shape: "circle",
+      size: 1,
+      optional: true,
+      icon: "gtceu:zpm_electric_motor",
+      dependencies: ["4EFB210AF127CD89"],
+      can_repeat: true,
+      repeat_cooldown: 10,
+      tasks: [{type: "item", item: "gtceu:gregsingularity_factory_token", count: 213, consume_items: true, id: "415D287AA5CC7D45"}],
+      rewards: [{type: "item", item: "gtceu:zpm_electric_motor", count: 2, id: "44295E1EA1C3C0B6", team_reward: true}]
+    },
+    {
+      id: "4353EC14026C2FBE",
+      title: "Манипулятор ZPM ×2",
+      description: ["{gs.q.0ead0899ef8ef9}"],
+      x: 5.9,
+      y: 23.249999999999996,
+      shape: "circle",
+      size: 1,
+      optional: true,
+      icon: "gtceu:zpm_robot_arm",
+      dependencies: ["4EFB210AF127CD89"],
+      can_repeat: true,
+      repeat_cooldown: 10,
+      tasks: [{type: "item", item: "gtceu:gregsingularity_factory_token", count: 235, consume_items: true, id: "4FD49D311AD6A958"}],
+      rewards: [{type: "item", item: "gtceu:zpm_robot_arm", count: 2, id: "4EB39523CC8745EF", team_reward: true}]
+    },
+    {
+      id: "4BE16A2B0666B0B3",
+      title: "Мотор UV ×2",
+      description: ["{gs.q.dff38f4707114f}"],
+      x: 2.2,
+      y: 29.349999999999998,
+      shape: "circle",
+      size: 1,
+      optional: true,
+      icon: "gtceu:uv_electric_motor",
+      dependencies: ["42EC84157FB1CB7A"],
+      can_repeat: true,
+      repeat_cooldown: 10,
+      tasks: [{type: "item", item: "gtceu:gregsingularity_factory_token", count: 246, consume_items: true, id: "469D6F1F802EBFC9"}],
+      rewards: [{type: "item", item: "gtceu:uv_electric_motor", count: 2, id: "441FEB8E46F8C759", team_reward: true}]
+    },
+    {
+      id: "4A036D2BEEC46EAC",
+      title: "Насос UV ×2",
+      description: ["{gs.q.ce8f38dcb6cf73}"],
+      x: 4.050000000000001,
+      y: 29.349999999999998,
+      shape: "circle",
+      size: 1,
+      optional: true,
+      icon: "gtceu:uv_electric_pump",
+      dependencies: ["42EC84157FB1CB7A"],
+      can_repeat: true,
+      repeat_cooldown: 10,
+      tasks: [{type: "item", item: "gtceu:gregsingularity_factory_token", count: 258, consume_items: true, id: "4924B94E2E3F0FBC"}],
+      rewards: [{type: "item", item: "gtceu:uv_electric_pump", count: 2, id: "49F44843CD4188E9", team_reward: true}]
+    },
+    {
+      id: "4068572A11A88B8F",
+      title: "Манипулятор UV ×2",
+      description: ["{gs.q.f30cff602a3fe2}"],
+      x: 5.9,
+      y: 29.349999999999998,
+      shape: "circle",
+      size: 1,
+      optional: true,
+      icon: "gtceu:uv_robot_arm",
+      dependencies: ["42EC84157FB1CB7A"],
+      can_repeat: true,
+      repeat_cooldown: 10,
+      tasks: [{type: "item", item: "gtceu:gregsingularity_factory_token", count: 270, consume_items: true, id: "4DAAACD064A3BD9D"}],
+      rewards: [{type: "item", item: "gtceu:uv_robot_arm", count: 2, id: "447D3A95565227C3", team_reward: true}]
+    },
+    {
+      id: "48CDD52EEE60685E",
+      title: "Полевой генератор UV ×1",
+      description: ["{gs.q.f5c7ebe0fe86ab}"],
+      x: 2.2,
+      y: 35.45,
+      shape: "circle",
+      size: 1,
+      optional: true,
+      icon: "gtceu:uv_field_generator",
+      dependencies: ["40E2C9BC1F4BE171"],
+      can_repeat: true,
+      repeat_cooldown: 10,
+      tasks: [{type: "item", item: "gtceu:gregsingularity_factory_token", count: 275, consume_items: true, id: "49CC1EAC7F3B92FD"}],
+      rewards: [{type: "item", item: "gtceu:uv_field_generator", count: 1, id: "46057FFF42D85CB6", team_reward: true}]
+    },
+    {
+      id: "4231357150A0376C",
+      title: "Вычислительный передатчик ×1",
+      description: ["{gs.q.40e5648a7e9891}"],
+      x: 4.050000000000001,
+      y: 35.45,
+      shape: "circle",
+      size: 1,
+      optional: true,
+      icon: "gtceu:computation_transmitter_hatch",
+      dependencies: ["40E2C9BC1F4BE171"],
+      can_repeat: true,
+      repeat_cooldown: 10,
+      tasks: [{type: "item", item: "gtceu:gregsingularity_factory_token", count: 295, consume_items: true, id: "4FD43434466E3CD2"}],
+      rewards: [{type: "item", item: "gtceu:computation_transmitter_hatch", count: 1, id: "49B3EEC2DEC4F407", team_reward: true}]
+    }
+  ]
+}

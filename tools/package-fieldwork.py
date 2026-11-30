@@ -8,7 +8,8 @@ from zipfile import ZIP_DEFLATED, ZipFile
 
 ROOT = Path(__file__).resolve().parents[1]
 PACK = ROOT / 'pack'
-SCRIPTS = ('assets', 'data', 'server_scripts', 'startup_scripts', 'client_scripts')
+# Core ships the KubeJS scripts. The pack keeps only its own assets and config under kubejs.
+SCRIPTS = ('server_scripts', 'startup_scripts', 'client_scripts')
 
 
 def package(core=None):
@@ -25,6 +26,9 @@ def package(core=None):
     overrides = PACK / manifest['overrides']
     if any(p.name.lower().startswith(('gtibd-core-', 'gregsingularity-core-')) for p in (overrides / 'mods').glob('*.jar')):
         raise ValueError('Duplicate Core in overrides/mods')
+    # GregCrops is part of the default pack.
+    if len([p for p in (overrides / 'mods').glob('*.jar') if p.name.lower().startswith('gregcrops-')]) != 1:
+        raise ValueError('The pack needs exactly one GregCrops JAR in overrides/mods')
     if core is not None:
         with ZipFile(core) as jar:
             if jar.testzip() is not None:

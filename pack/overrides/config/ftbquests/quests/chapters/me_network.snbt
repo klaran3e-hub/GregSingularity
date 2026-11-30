@@ -1,1990 +1,4229 @@
 {
-  default_hide_dependency_lines: true
-  default_quest_shape: ""
-  filename: "me_network"
-  group: "468EF37A10F16FBE"
-  icon: "ae2:controller"
-  title: "AE2"
-  id: "4743A75391EE8955"
-  order_index: 14
-  quest_links: []
-  images: [{
-    image: "kubejs:textures/quests/web/me_network.png"
-    x: 0.0d
-    y: 0.0d
-    width: 55.222d
-    height: 30.269d
-    order: -1
-  }]
+  default_hide_dependency_lines: true,
+  default_quest_shape: "",
+  filename: "me_network",
+  group: "468EF37A10F16FBE",
+  icon: "ae2:controller",
+  title: "AE2",
+  id: "4743A75391EE8955",
+  order_index: 14,
+  quest_links: [],
+  images: [
+    {
+      image: "kubejs:textures/quests/web/me_network.png",
+      x: 0,
+      y: 0,
+      width: 55.222,
+      height: 30.269,
+      order: -1
+    }
+  ],
   quests: [
     {
-      id: "4649C6B45A16A26D"
-      title: "Метеоритный компас"
-      description: ["Сборщик LV соединяет компас, магнитный якорь, схему, полосу и уплотнение. Найди метеорит по направлению стрелки."]
-      x: -21.820d
-      y: 0.000d
-      shape: "circle"
-      size: 1.550d
-      dependencies: ["4FCC63C022147426","4799482036E52418"]
-      tasks: [{
-        id: "4F8CBD7715DBED59"
-        type: "item"
-        item: "ae2:meteorite_compass"
-      }]
-      rewards: [{
-        id: "4B3D7C99DD0F1676"
-        type: "item"
-        item: "gtceu:aluminium_plate"
-        count: 1
-      }]
-    }
-    {
-      id: "4DD90EF6BC5FB6F9"
-      title: "Сертиус из метеорита"
-      description: ["Собери зрелые кристаллы в метеорите. Оставь растущие блоки на месте и заготовь запас небесного камня."]
-      x: -18.913d
-      y: 0.588d
-      shape: "circle"
-      size: 1.090d
-      dependencies: ["4649C6B45A16A26D"]
-      tasks: [{
-        id: "448AF7354F65AF7A"
-        type: "item"
-        item: "ae2:certus_quartz_crystal"
-        count: 12L
-      }]
-      rewards: [{
-        id: "4CFFB77383F7B345"
-        type: "item"
-        item: "gtceu:aluminium_plate"
-        count: 1
-      }]
-    }
-    {
-      id: "4D22CBE6ADD985EC"
-      title: "Логическая матрица"
-      description: ["Из загадочного куба метеорита выпадают матрицы инскрайбера. Сохрани каждую."]
-      x: -18.976d
-      y: -1.211d
-      shape: "circle"
-      size: 1.090d
-      dependencies: ["4DD90EF6BC5FB6F9"]
-      tasks: [{
-        id: "499826FC595ED556"
-        type: "item"
-        item: "ae2:logic_processor_press"
-      }]
-      rewards: [{
-        id: "48940BE379860F62"
-        type: "item"
-        item: "gtceu:aluminium_plate"
-        count: 1
-      }]
-    }
-    {
-      id: "4DC127F588991D48"
-      title: "Вычислительная матрица"
-      description: ["Используй отдельную матрицу для вычислительных схем."]
-      x: -16.346d
-      y: -1.549d
-      shape: "circle"
-      size: 1.090d
-      dependencies: ["4DD90EF6BC5FB6F9"]
-      tasks: [{
-        id: "49286D9FEEC1A6B0"
-        type: "item"
-        item: "ae2:calculation_processor_press"
-      }]
-      rewards: [{
-        id: "47A9454385F0717D"
-        type: "item"
-        item: "gtceu:polyethylene_plate"
-        count: 3
-      }]
-    }
-    {
-      id: "400454F2F6A3F641"
-      title: "Инженерная матрица"
-      description: ["Нужна для основы контроллера, ME-привода и складской шины."]
-      x: -16.346d
-      y: 0.099d
-      shape: "circle"
-      size: 1.090d
-      dependencies: ["4DD90EF6BC5FB6F9"]
-      tasks: [{
-        id: "44D13883ED37A53A"
-        type: "item"
-        item: "ae2:engineering_processor_press"
-      }]
-      rewards: [{
-        id: "439C16A06A59DC13"
-        type: "item"
-        item: "ae2:certus_quartz_crystal"
-        count: 3
-      }]
-    }
-    {
-      id: "479C0C07A630170F"
-      title: "Кремниевая матрица"
-      description: ["Кремниевый оттиск входит во все три процессора."]
-      x: -16.346d
-      y: 1.996d
-      shape: "circle"
-      size: 1.090d
-      dependencies: ["4DD90EF6BC5FB6F9"]
-      tasks: [{
-        id: "44087AF05548E22B"
-        type: "item"
-        item: "ae2:silicon_press"
-      }]
-      rewards: [{
-        id: "45F26C66F3A88A61"
-        type: "item"
-        item: "gtceu:aluminium_plate"
-        count: 1
-      }]
-    }
-    {
-      id: "43A4533EE8FABAF5"
-      title: "Экранированный корпус ME"
-      description: ["В сборщике MV соедини оболочку MV, две стальные рамы, два листа полиэтилена, уплотнение, две стальные пластины и пакет промасленной изоляции."]
-      x: -21.480d
-      y: 3.440d
-      shape: "circle"
-      size: 1.090d
-      dependencies: ["42AEEF0FB1A255A6","481EFC0EEFC2DEF6","4799482036E52418","40E8A71E8042D10C"]
-      tasks: [{
-        id: "423FD714DFF73427"
-        type: "item"
-        item: "ae2:gregsingularity_me_isolation_shell"
-        count: 2L
-      }]
-      rewards: [{
-        id: "4BEE1722F8895441"
-        type: "item"
-        item: "gtceu:aluminium_plate"
-        count: 1
-      }]
-    }
-    {
-      id: "4CF85B81EF8027B7"
-      title: "Преобразователь питания ME от MV"
-      description: ["Перенеси преобразователь LV на корпус MV. Киянкой переключи EU → FE и подключи сторону выдачи к оборудованию AE2."]
-      x: -18.913d
-      y: 2.551d
-      shape: "circle"
-      size: 1.090d
-      dependencies: ["43A4533EE8FABAF5","4BB92B834B3EBDC5","4303A0AC3F43FE45"]
-      tasks: [{
-        id: "4716B68799335361"
-        type: "item"
-        item: "gtceu:mv_1a_energy_converter"
-      }]
-      rewards: [{
-        id: "405759E180D4BAB3"
-        type: "item"
-        item: "gtceu:aluminium_plate"
-        count: 1
-      }]
-    }
-    {
-      id: "43B238D358E0F82E"
-      title: "Зарядник для сертиуса"
-      description: ["Сборщик MV соединяет корпус, мотор, схему, кабели и кристаллы. Подай FE на зарядник."]
-      x: -17.026d
-      y: -2.951d
-      shape: "circle"
-      size: 1.090d
-      dependencies: ["4DD90EF6BC5FB6F9","43A4533EE8FABAF5","4CF85B81EF8027B7"]
-      tasks: [{
-        id: "45EAA8014258A1DA"
-        type: "item"
-        item: "ae2:charger"
-      }]
-      rewards: [{
-        id: "42B5300241AFAAE4"
-        type: "item"
-        item: "ae2:certus_quartz_crystal"
-        count: 3
-      }]
-    }
-    {
-      id: "48C29303FC244FBB"
-      title: "Партия заряженных кристаллов"
-      description: ["Заряди четыре кристалла сертиуса. На первый запуск смесителя уйдёт один."]
-      x: -13.779d
-      y: 2.266d
-      shape: "circle"
-      size: 1.090d
-      dependencies: ["43B238D358E0F82E"]
-      tasks: [{
-        id: "4DB43AD2D3481E00"
-        type: "item"
-        item: "ae2:charged_certus_quartz_crystal"
-        count: 4L
-      }]
-      rewards: [{
-        id: "435E791F1935F863"
-        type: "item"
-        item: "gtceu:polyethylene_plate"
-        count: 3
-      }]
-    }
-    {
-      id: "40EC0380EE0ED1B8"
-      title: "Флюикс из смесителя MV"
-      description: ["Смешай в смесителе MV заряженный сертиус, кварцит, редстоун и уплотнение с 500 мБ дистиллята. Получишь два кристалла флюикса."]
-      x: -11.212d
-      y: 5.182d
-      shape: "circle"
-      size: 1.090d
-      dependencies: ["48C29303FC244FBB","4D5546CBC26CE3AD","41A5C2604C172D00"]
-      tasks: [{
-        id: "4166DEE2424E4162"
-        type: "item"
-        item: "ae2:fluix_crystal"
-        count: 4L
-      }]
-      rewards: [{
-        id: "4FFEB6E660FCBEB1"
-        type: "item"
-        item: "ae2:certus_quartz_crystal"
-        count: 3
-      }]
-    }
-    {
-      id: "4D341636DCFC2D65"
-      title: "Восстановление кремния"
-      description: ["На медно-никелевых катушках нужен энерговвод MV. Подай 250 мБ водорода, две пыли кварцита, два древесных угля, футеровочную вставку и пыль кальцита. При 1750 К и 96 EU/t за 50 секунд получится слиток кремния."]
-      x: -7.820d
-      y: 0.098d
-      shape: "circle"
-      size: 1.090d
-      dependencies: ["447264D8CEBC96B0","43F1186D39F4E05C","4CEC8C5D4058263D","401935DE93E769B6"]
-      tasks: [{
-        id: "4E27802A9E61E198"
-        type: "item"
-        item: "gtceu:silicon_ingot"
-        count: 4L
-      }]
-      rewards: [{
-        id: "4DFBC03D10C49E6A"
-        type: "item"
-        item: "gtceu:aluminium_plate"
-        count: 1
-      }]
-    }
-    {
-      id: "43735395BE8D7314"
-      title: "Кварцевое волокно"
-      description: ["Сборщик вытягивает волокно из сертиуса, стекла и полимера через фильтровальную сетку."]
-      x: -16.346d
-      y: 3.933d
-      shape: "circle"
-      size: 1.090d
-      dependencies: ["4DD90EF6BC5FB6F9","43A4533EE8FABAF5"]
-      tasks: [{
-        id: "4F5D40129D1CAA4B"
-        type: "item"
-        item: "ae2:quartz_fiber"
-        count: 8L
-      }]
-      rewards: [{
-        id: "4E38F265256A70C4"
-        type: "item"
-        item: "gtceu:polyethylene_plate"
-        count: 3
-      }]
-    }
-    {
-      id: "4E6A8D8BAFC7F263"
-      title: "Опрессовка пьезоламината"
-      description: ["Обожми волокно, флюикс, полимер и уплотнение при 4,1 бар в камере PneumaticCraft."]
-      x: -9.325d
-      y: 2.543d
-      shape: "circle"
-      size: 1.090d
-      dependencies: ["40EC0380EE0ED1B8","43735395BE8D7314","4C73EC0019DD35B3"]
-      tasks: [{
-        id: "42F70327D625FF81"
-        type: "item"
-        item: "ae2:gregsingularity_me_piezo_laminate"
-        count: 4L
-      }]
-      rewards: [{
-        id: "4060C2A0D8ACCF5A"
-        type: "item"
-        item: "ae2:quartz_fiber"
-        count: 3
-      }]
-    }
-    {
-      id: "4C17F04EC22960BF"
-      title: "Фольга памяти"
-      description: ["На фольгу памяти нужны два слитка кремния, две контактные полосы, два пьезоламината, золотая пластина, полимер и пакет изоляции. Сборщик MV расходует 125 мБ электроизоляционного масла."]
-      x: -6.078d
-      y: -0.354d
-      shape: "circle"
-      size: 1.090d
-      dependencies: ["4E6A8D8BAFC7F263","4D341636DCFC2D65","42AEEF0FB1A255A6","42CA8D93FB0AC26C"]
-      tasks: [{
-        id: "44742B90BF1ADD88"
-        type: "item"
-        item: "ae2:gregsingularity_me_memory_foil"
-        count: 4L
-      }]
-      rewards: [{
-        id: "4C2C4FEB0BEC43FA"
-        type: "item"
-        item: "ae2:certus_quartz_crystal"
-        count: 3
-      }]
-    }
-    {
-      id: "46670FDE6B0A3A13"
-      title: "Инскрайбер для матриц"
-      description: ["Установи корпус с двумя поршнями и волокном. Подведи питание через сеть AE2."]
-      x: -3.851d
-      y: 2.482d
-      shape: "circle"
-      size: 1.550d
-      dependencies: ["4E90415D073AF69D","4E6A8D8BAFC7F263","42F96AB63F8EABA4"]
-      tasks: [{
-        id: "42BC00569A12375B"
-        type: "item"
-        item: "ae2:inscriber"
-      }]
-      rewards: [{
-        id: "4EAD980D61E024CB"
-        type: "item"
-        item: "ae2:certus_quartz_crystal"
-        count: 3
-      }]
-    }
-    {
-      id: "4F55877A3400C3EF"
-      title: "Заготовка дубликата матрицы"
-      description: ["Сошлифуй стальную заготовку с рамой и алюминием. В инскрайбере используй исходную матрицу для копирования."]
-      x: -3.605d
-      y: 0.699d
-      shape: "circle"
-      size: 0.910d
-      dependencies: ["46670FDE6B0A3A13"]
-      optional: true
-      tasks: [{
-        id: "454CEA270C052344"
-        type: "item"
-        item: "ae2:gregsingularity_me_press_blank"
-      }]
-      rewards: [{
-        id: "4A4C7052BCABC21C"
-        type: "item"
-        item: "gtceu:polyethylene_plate"
-        count: 2
-      }]
-    }
-    {
-      id: "437491178B0704D9"
-      title: "Кремниевые оттиски"
-      description: ["Верхний слот держит матрицу, средний принимает очищенный кремний."]
-      x: -1.624d
-      y: 3.191d
-      shape: "circle"
-      size: 1.090d
-      dependencies: ["46670FDE6B0A3A13","4D341636DCFC2D65","479C0C07A630170F"]
-      tasks: [{
-        id: "4056F237C66C8634"
-        type: "item"
-        item: "ae2:printed_silicon"
-        count: 4L
-      }]
-      rewards: [{
-        id: "446BAFDBFB718933"
-        type: "item"
-        item: "gtceu:polyethylene_plate"
-        count: 3
-      }]
-    }
-    {
-      id: "42374BFE8388FC02"
-      title: "Логические оттиски"
-      description: ["Вставь матрицу логики и ламинированную фольгу."]
-      x: -1.624d
-      y: 5.639d
-      shape: "circle"
-      size: 1.090d
-      dependencies: ["46670FDE6B0A3A13","4C17F04EC22960BF","4D22CBE6ADD985EC"]
-      tasks: [{
-        id: "4999DD0E3928B353"
-        type: "item"
-        item: "ae2:printed_logic_processor"
-        count: 2L
-      }]
-      rewards: [{
-        id: "47E530B47BF3F0DC"
-        type: "item"
-        item: "gtceu:aluminium_plate"
-        count: 1
-      }]
-    }
-    {
-      id: "4D4AB192A2CE13F8"
-      title: "Вычислительные оттиски"
-      description: ["Та же фольга под другой матрицей даёт вычислительную дорожку."]
-      x: -1.624d
-      y: -1.022d
-      shape: "circle"
-      size: 1.090d
-      dependencies: ["46670FDE6B0A3A13","4C17F04EC22960BF","4DC127F588991D48"]
-      tasks: [{
-        id: "40CDBDE878E7E061"
-        type: "item"
-        item: "ae2:printed_calculation_processor"
-        count: 2L
-      }]
-      rewards: [{
-        id: "4D87D490460274A1"
-        type: "item"
-        item: "ae2:fluix_crystal"
-        count: 3
-      }]
-    }
-    {
-      id: "442F094AB426D075"
-      title: "Фольга инженерных схем"
-      description: ["В сборщик MV положи фольгу памяти, два сертиуса, фенольную плату, две контактные полосы, припой и промасленную изоляцию. Подай 125 мБ масла. Полученная фольга идёт под инженерную матрицу."]
-      x: -0.082d
-      y: 0.051d
-      shape: "circle"
-      size: 1.090d
-      dependencies: ["4C17F04EC22960BF","468857EEFC4A4329","4DD90EF6BC5FB6F9","42AEEF0FB1A255A6"]
-      tasks: [{
-        id: "405C93A9F06D52E1"
-        type: "item"
-        item: "ae2:gregsingularity_me_etched_foil"
-        count: 2L
-      }]
-      rewards: [{
-        id: "4F8083CA2E3768E2"
-        type: "item"
-        item: "gtceu:aluminium_plate"
-        count: 1
-      }]
-    }
-    {
-      id: "4531DF79D76153E1"
-      title: "Инженерные оттиски"
-      description: ["Инженерную фольгу оттисни под соответствующей матрицей."]
-      x: -1.624d
-      y: 0.980d
-      shape: "circle"
-      size: 1.090d
-      dependencies: ["46670FDE6B0A3A13","442F094AB426D075","400454F2F6A3F641"]
-      tasks: [{
-        id: "4F907F56D9C9D105"
-        type: "item"
-        item: "ae2:printed_engineering_processor"
-        count: 2L
-      }]
-      rewards: [{
-        id: "4346EE8A817C6300"
-        type: "item"
-        item: "ae2:certus_quartz_crystal"
-        count: 3
-      }]
-    }
-    {
-      id: "4EDD66C5D27AC008"
-      title: "Сборщик схем на MV"
-      description: ["Перенеси головку со сборщика схем LV. Добавь корпус MV, две схемы, два конвейера, герметичный модуль и контакты."]
-      x: 2.048d
-      y: 3.056d
-      shape: "circle"
-      size: 1.090d
-      dependencies: ["481EFC0EEFC2DEF6","41AF8F5C14E516BE","4303A0AC3F43FE45"]
-      tasks: [{
-        id: "4AEEC811B8B9BC6B"
-        type: "item"
-        item: "gtceu:mv_circuit_assembler"
-      }]
-      rewards: [{
-        id: "4BEFB121C8E72130"
-        type: "item"
-        item: "gtceu:polyethylene_plate"
-        count: 3
-      }]
-    }
-    {
-      id: "4481F0B74A8DFAE6"
-      title: "Логический процессор"
-      description: ["При 120 EU/t спаяй два оттиска, схему MV, контакт и редстоун."]
-      x: 0.944d
-      y: 1.635d
-      shape: "circle"
-      size: 1.090d
-      dependencies: ["42374BFE8388FC02","437491178B0704D9","4EDD66C5D27AC008"]
-      tasks: [{
-        id: "4E7F9BC6975607B3"
-        type: "item"
-        item: "ae2:logic_processor"
-        count: 4L
-      }]
-      rewards: [{
-        id: "4DA5568BE95D6484"
-        type: "item"
-        item: "gtceu:silicon_ingot"
-        count: 3
-      }]
-    }
-    {
-      id: "4CCDB29FBE1A0842"
-      title: "Вычислительный процессор"
-      description: ["Подай оттиски, сертиус, схему и припой в сборщик схем MV."]
-      x: 1.457d
-      y: -0.472d
-      shape: "circle"
-      size: 1.090d
-      dependencies: ["4D4AB192A2CE13F8","437491178B0704D9","4EDD66C5D27AC008"]
-      tasks: [{
-        id: "4B11EBDB69056E9E"
-        type: "item"
-        item: "ae2:calculation_processor"
-        count: 4L
-      }]
-      rewards: [{
-        id: "47717D5A407C99CA"
-        type: "item"
-        item: "gtceu:polyethylene_plate"
-        count: 3
-      }]
-    }
-    {
-      id: "4B3A39A4A264D4F4"
-      title: "Инженерный процессор"
-      description: ["Добавь ламинат и две заготовки припоя. Такой процессор уходит в привод, контроллер и шину хранения."]
-      x: 1.624d
-      y: -2.031d
-      shape: "circle"
-      size: 1.090d
-      dependencies: ["4531DF79D76153E1","437491178B0704D9","4EDD66C5D27AC008"]
-      tasks: [{
-        id: "4A4581BBEF0BB650"
-        type: "item"
-        item: "ae2:engineering_processor"
-        count: 4L
-      }]
-      rewards: [{
-        id: "4613A5539AA88DDF"
-        type: "item"
-        item: "gtceu:silicon_ingot"
-        count: 3
-      }]
-    }
-    {
-      id: "4E90415D073AF69D"
-      title: "Ввод питания ME"
-      description: ["Собери вход питания из корпуса, двух схем MV и ламината. Соедини выход FE преобразователя с тестовой сетью."]
-      x: -6.078d
-      y: 1.271d
-      shape: "circle"
-      size: 1.090d
-      dependencies: ["4CF85B81EF8027B7","4303A0AC3F43FE45","4E6A8D8BAFC7F263"]
-      tasks: [{
-        id: "467F286648E818E2"
-        type: "item"
-        item: "ae2:energy_acceptor"
-      }]
-      rewards: [{
-        id: "4AEB11E567A68724"
-        type: "item"
-        item: "ae2:fluix_crystal"
-        count: 3
-      }]
-    }
-    {
-      id: "4987075AC3B4A98F"
-      title: "Шина на восемь каналов"
-      description: ["Из двух волокон, двух кристаллов, полимера и ламината выходят четыре кабеля."]
-      x: -6.078d
-      y: 4.291d
-      shape: "circle"
-      size: 1.090d
-      dependencies: ["43735395BE8D7314","4E6A8D8BAFC7F263"]
-      tasks: [{
-        id: "45E24F071393CB33"
-        type: "item"
-        item: "ae2:fluix_glass_cable"
-        count: 8L
-      }]
-      rewards: [{
-        id: "44C1BC5FD9717139"
-        type: "item"
-        item: "gtceu:polyethylene_plate"
-        count: 3
-      }]
-    }
-    {
-      id: "441850600A9234C2"
-      title: "Контроллер сети ME"
-      description: ["Собери контроллер с двумя инженерными и двумя вычислительными процессорами, флюиксом в ламинате и небесным камнем."]
-      x: 3.851d
-      y: 0.598d
-      shape: "circle"
-      size: 1.900d
-      dependencies: ["4E90415D073AF69D","4B3A39A4A264D4F4","4CCDB29FBE1A0842","4987075AC3B4A98F"]
-      tasks: [{
-        id: "4B5ECE37A76D7DC3"
-        type: "item"
-        item: "ae2:controller"
-      }]
-      rewards: [{
-        id: "46FEBE3B1F248249"
-        type: "item"
-        item: "ae2:quartz_fiber"
-        count: 4
-      }]
-    }
-    {
-      id: "4D1DB2B84B55A35C"
-      title: "ME-привод"
-      description: ["На привод поставь два конвейера MV, ядра формирования и три процессора."]
-      x: 3.130d
-      y: -3.336d
-      shape: "circle"
-      size: 1.090d
-      dependencies: ["441850600A9234C2","4B3A39A4A264D4F4","41AF8F5C14E516BE"]
-      tasks: [{
-        id: "4C82D369EBA25419"
-        type: "item"
-        item: "ae2:drive"
-      }]
-      rewards: [{
-        id: "4D9D35FDDA377D31"
-        type: "item"
-        item: "gtceu:silicon_ingot"
-        count: 3
-      }]
-    }
-    {
-      id: "492F56FFFFBBDB3A"
-      title: "Корпус ячейки ME"
-      description: ["Один корпус нужен для готовой ячейки, ещё три уйдут в её компонент памяти."]
-      x: -6.758d
-      y: 2.770d
-      shape: "circle"
-      size: 1.090d
-      dependencies: ["43A4533EE8FABAF5","4E6A8D8BAFC7F263","43735395BE8D7314"]
-      tasks: [{
-        id: "42DF6CB8CDAC3F58"
-        type: "item"
-        item: "ae2:item_cell_housing"
-        count: 4L
-      }]
-      rewards: [{
-        id: "4F5D391A2783F3A4"
-        type: "item"
-        item: "gtceu:aluminium_plate"
-        count: 1
-      }]
-    }
-    {
-      id: "4164CED273C2B778"
-      title: "Первая ячейка 1k"
-      description: ["Спаяй компонент из трёх корпусов и логических процессоров. Собери ячейку в четвёртом корпусе и вставь её в привод."]
-      x: 8.645d
-      y: 0.491d
-      shape: "circle"
-      size: 1.090d
-      dependencies: ["492F56FFFFBBDB3A","4481F0B74A8DFAE6","4D1DB2B84B55A35C"]
-      tasks: [{
-        id: "4D4DCED79527B571"
-        type: "item"
-        item: "ae2:item_storage_cell_1k"
-      }]
-      rewards: [{
-        id: "45D348405B61EE66"
-        type: "item"
-        item: "gtceu:aluminium_plate"
-        count: 1
-      }]
-    }
-    {
-      id: "45644DEB9FF7E154"
-      title: "Терминал хранения"
-      description: ["Поставь два дисплея на процессоры, ядро и фольгу. Установи терминал сбоку кабеля."]
-      x: 3.511d
-      y: 2.456d
-      shape: "circle"
-      size: 1.090d
-      dependencies: ["4E90415D073AF69D","4987075AC3B4A98F","4481F0B74A8DFAE6","4CCDB29FBE1A0842"]
-      tasks: [{
-        id: "4A44731BBEAE0552"
-        type: "item"
-        item: "ae2:terminal"
-      }]
-      rewards: [{
-        id: "4200A01108A90545"
-        type: "item"
-        item: "gtceu:silicon_ingot"
-        count: 3
-      }]
-    }
-    {
-      id: "40A5F82ADBBFD401"
-      title: "Терминал с верстаком"
-      description: ["Перенеси терминал на верстак с инженерным процессором и двумя слоями фольги."]
-      x: 6.078d
-      y: 1.685d
-      shape: "circle"
-      size: 1.090d
-      dependencies: ["45644DEB9FF7E154","4B3A39A4A264D4F4"]
-      tasks: [{
-        id: "45E98AC47CBF9B02"
-        type: "item"
-        item: "ae2:crafting_terminal"
-      }]
-      rewards: [{
-        id: "4FC5DD3774600DCD"
-        type: "item"
-        item: "ae2:fluix_crystal"
-        count: 3
-      }]
-    }
-    {
-      id: "4775A71BF050B5DD"
-      title: "Ввод предметов и жидкостей"
-      description: ["Подключи шину к выходному инвентарю машины или к баку. Для жидкости нужна свободная ячейка жидкости."]
-      x: 6.758d
-      y: 4.577d
-      shape: "circle"
-      size: 1.090d
-      dependencies: ["45644DEB9FF7E154","41AF8F5C14E516BE"]
-      tasks: [{
-        id: "45D7FF05998EE1F9"
-        type: "item"
-        item: "ae2:import_bus"
-      }]
-      rewards: [{
-        id: "43E41CD29ADD9CD4"
-        type: "item"
-        item: "ae2:fluix_crystal"
-        count: 3
-      }]
-    }
-    {
-      id: "4850118B2CFEECD4"
-      title: "Выдача на станки"
-      description: ["Подключи шину к буферу и задай фильтр того, что нужно подавать из сети."]
-      x: 4.456d
-      y: 3.988d
-      shape: "circle"
-      size: 1.090d
-      dependencies: ["45644DEB9FF7E154","41AF8F5C14E516BE"]
-      tasks: [{
-        id: "4E54C7B26A8A7333"
-        type: "item"
-        item: "ae2:export_bus"
-      }]
-      rewards: [{
-        id: "495354D6596673C5"
-        type: "item"
-        item: "ae2:certus_quartz_crystal"
-        count: 3
-      }]
-    }
-    {
-      id: "48BCE34185AF80F5"
-      title: "Складские ящики в ME"
-      description: ["Шина подключается к контроллеру ящиков. Поставь приоритет, чтобы поступающие материалы сначала шли на стеллажи."]
-      x: 6.758d
-      y: -2.131d
-      shape: "circle"
-      size: 1.090d
-      dependencies: ["441850600A9234C2","44EB05CF179B4517","4B3A39A4A264D4F4"]
-      tasks: [{
-        id: "4C6DF4DF4025D0FB"
-        type: "item"
-        item: "ae2:storage_bus"
-      }]
-      rewards: [{
-        id: "4EB1F22AD6D567F0"
-        type: "item"
-        item: "gtceu:aluminium_plate"
-        count: 1
-      }]
-    }
-    {
-      id: "4A649BF3E40FC231"
-      title: "Ячейка для жидкостей"
-      description: ["К предметному корпусу добавь насос MV, два уплотнения и малую бронзовую трубу. Установи компонент 1k в жидкостной корпус и вставь ячейку в привод ME."]
-      x: 15.328d
-      y: -4.631d
-      shape: "circle"
-      size: 1.090d
-      dependencies: ["4164CED273C2B778","401C26D7638E14EC","4799482036E52418"]
-      tasks: [{
-        id: "4286BE210E25138D"
-        type: "item"
-        item: "ae2:fluid_storage_cell_1k"
-      }]
-      rewards: [{
-        id: "43DAE53AC38C28A2"
-        type: "item"
-        item: "ae2:quartz_fiber"
-        count: 3
-      }]
-    }
-    {
-      id: "449373F32E750188"
-      title: "Серийная ячейка 4k"
-      description: ["Собери три компонента 1k, два вычислительных процессора и новую оболочку."]
-      x: 11.212d
-      y: -4.868d
-      shape: "circle"
-      size: 1.090d
-      dependencies: ["4164CED273C2B778","4CCDB29FBE1A0842"]
-      tasks: [{
-        id: "4313FFFE627DD002"
-        type: "item"
-        item: "ae2:item_storage_cell_4k"
-      }]
-      rewards: [{
-        id: "4AD44EB3F989B8E3"
-        type: "item"
-        item: "ae2:fluix_crystal"
-        count: 3
-      }]
-    }
-    {
-      id: "4856C17462E143A1"
-      title: "Заряженный сертиус на флюиксовую серию"
-      description: ["Заряди двенадцать кристаллов сертиуса. Сложи их отдельно от обычного кварца возле смесителя MV."]
-      x: -9.325d
-      y: 6.930d
-      shape: "circle"
-      size: 0.910d
-      dependencies: ["48C29303FC244FBB","40EC0380EE0ED1B8"]
-      optional: true
-      tasks: [{
-        id: "4C754C5355156389"
-        type: "item"
-        item: "ae2:charged_certus_quartz_crystal"
-        count: 12L
-      }]
-      rewards: [{
-        id: "4441C33E1D57291C"
-        type: "item"
-        item: "gtceu:polyethylene_plate"
-        count: 2
-      }]
-    }
-    {
-      id: "46C6E6E3015F8A47"
-      title: "Заготовки матриц для второго инскрайбера"
-      description: ["Собери четыре заготовки для копий матриц. Оставь оригиналы рядом с первым инскрайбером."]
-      x: 0.944d
-      y: 4.183d
-      shape: "circle"
-      size: 0.910d
-      dependencies: ["4F55877A3400C3EF","437491178B0704D9"]
-      optional: true
-      tasks: [{
-        id: "4C3DFE4CE5DBCF90"
-        type: "item"
-        item: "ae2:gregsingularity_me_press_blank"
-        count: 4L
-      }]
-      rewards: [{
-        id: "4046CAD41361DAA4"
-        type: "item"
-        item: "ae2:quartz_fiber"
-        count: 2
-      }]
-    }
-    {
-      id: "4802925991C2FB55"
-      title: "Кремниевые оттиски на три вида процессоров"
-      description: ["Отпрессуй двенадцать кремниевых оттисков. Распредели их между тремя видами процессоров."]
-      x: 3.511d
-      y: 5.083d
-      shape: "circle"
-      size: 0.910d
-      dependencies: ["437491178B0704D9","4B3A39A4A264D4F4"]
-      optional: true
-      tasks: [{
-        id: "469D408D863470C4"
-        type: "item"
-        item: "ae2:printed_silicon"
-        count: 12L
-      }]
-      rewards: [{
-        id: "44C862CA79661F38"
-        type: "item"
-        item: "ae2:certus_quartz_crystal"
-        count: 2
-      }]
-    }
-    {
-      id: "4635DB0A769635A7"
-      title: "Стеклянный кабель на два плеча ME"
-      description: ["Подготовь шестнадцать отрезков кабеля. Подключи терминал и приводы, проверяя число каналов."]
-      x: 6.078d
-      y: 7.120d
-      shape: "circle"
-      size: 0.910d
-      dependencies: ["4987075AC3B4A98F","441850600A9234C2"]
-      optional: true
-      tasks: [{
-        id: "4E0E5D5E616815CF"
-        type: "item"
-        item: "ae2:fluix_glass_cable"
-        count: 16L
-      }]
-      rewards: [{
-        id: "44BD349F5F922F5E"
-        type: "item"
-        item: "gtceu:aluminium_plate"
-        count: 1
-      }]
-    }
-    {
-      id: "4F358D7899C50971"
-      title: "Терминалы для двух производственных постов"
-      description: ["Поставь два терминала. Один оставь у склада, второй выведи к сборке плат."]
-      x: 7.434d
-      y: 2.868d
-      shape: "circle"
-      size: 0.910d
-      dependencies: ["45644DEB9FF7E154","40A5F82ADBBFD401"]
-      optional: true
-      tasks: [{
-        id: "460F20940FAF56CA"
-        type: "item"
-        item: "ae2:terminal"
-        count: 2L
-      }]
-      rewards: [{
-        id: "49A082C2BE34CBF7"
-        type: "item"
-        item: "ae2:certus_quartz_crystal"
-        count: 2
-      }]
-    }
-    {
-      id: "42B0B97E93B07956"
-      title: "Шины импорта двух станков"
-      description: ["Собери две шины импорта. Подключи их к двум выходам станков, сохранив отдельные фильтры."]
-      x: 8.645d
-      y: -4.516d
-      shape: "circle"
-      size: 0.910d
-      dependencies: ["4775A71BF050B5DD","48BCE34185AF80F5"]
-      optional: true
-      tasks: [{
-        id: "43CCD7B3D022C6B6"
-        type: "item"
-        item: "ae2:import_bus"
-        count: 2L
-      }]
-      rewards: [{
-        id: "49A1A9B0829862A3"
-        type: "item"
-        item: "gtceu:polyethylene_plate"
-        count: 2
-      }]
-    }
-    {
-      id: "407C4BC6819BF6C8"
-      title: "Шины подачи к складу и станку"
-      description: ["Собери две шины экспорта. Настрой подачу одного материала на каждом выходе до подключения общего запаса."]
-      x: 11.892d
-      y: -3.775d
-      shape: "circle"
-      size: 0.910d
-      dependencies: ["4850118B2CFEECD4","42B0B97E93B07956"]
-      optional: true
-      tasks: [{
-        id: "43E27EF54826284A"
-        type: "item"
-        item: "ae2:export_bus"
-        count: 2L
-      }]
-      rewards: [{
-        id: "44E50740EDB360C6"
-        type: "item"
-        item: "gtceu:aluminium_plate"
-        count: 1
-      }]
-    }
-    {
-      id: "4EBEBFEFEFB9BDA4"
-      title: "Корпуса ячеек для предметов и жидкостей"
-      description: ["Собери шесть корпусов. Разложи их между предметными ячейками и жидкостным хранилищем."]
-      x: 15.466d
-      y: -1.334d
-      shape: "circle"
-      size: 0.910d
-      dependencies: ["492F56FFFFBBDB3A","4A649BF3E40FC231"]
-      optional: true
-      tasks: [{
-        id: "4D1D6475D8F281DB"
-        type: "item"
-        item: "ae2:item_cell_housing"
-        count: 6L
-      }]
-      rewards: [{
-        id: "437D4EFF68BCEC4B"
-        type: "item"
-        item: "ae2:quartz_fiber"
-        count: 2
-      }]
-    }
-    {
-      id: "4F98A38AC22441A8"
-      title: "Флюикс на складскую разводку"
-      description: ["Приготовь шестнадцать кристаллов флюикса. Часть оставь под кабель, часть под компоненты терминалов."]
-      x: 8.645d
-      y: 5.042d
-      shape: "circle"
-      size: 0.910d
-      dependencies: ["40EC0380EE0ED1B8","4635DB0A769635A7"]
-      optional: true
-      tasks: [{
-        id: "423DE060BA909F94"
-        type: "item"
-        item: "ae2:fluix_crystal"
-        count: 16L
-      }]
-      rewards: [{
-        id: "45BADFFE84453660"
-        type: "item"
-        item: "ae2:certus_quartz_crystal"
-        count: 2
-      }]
-    }
-    {
-      id: "45BB2BFB763D59F5"
-      title: "Инженерные процессоры на узлы ME"
-      description: ["Собери восемь инженерных процессоров. Отложи их для цифрового склада и последующей автосборки."]
-      x: 13.779d
-      y: -4.627d
-      shape: "circle"
-      size: 0.910d
-      dependencies: ["4B3A39A4A264D4F4","449373F32E750188"]
-      optional: true
-      tasks: [{
-        id: "42E16BD4A0CF3713"
-        type: "item"
-        item: "ae2:engineering_processor"
-        count: 8L
-      }]
-      rewards: [{
-        id: "454A2A5D92CEAC26"
-        type: "item"
-        item: "gtceu:polyethylene_plate"
-        count: 2
-      }]
-    }
-    {
-      id: "44F6FABF536BB3AA"
-      title: "Ячейки для раздельных жидкостей"
-      description: ["Подготовь две жидкостные ячейки. Закрепи за каждой свою жидкость и проверь выдачу."]
-      x: 17.124d
-      y: -4.748d
-      shape: "circle"
-      size: 0.910d
-      dependencies: ["4A649BF3E40FC231","4EBEBFEFEFB9BDA4"]
-      optional: true
-      tasks: [{
-        id: "489073153D80272A"
-        type: "item"
-        item: "ae2:fluid_storage_cell_1k"
-        count: 2L
-      }]
-      rewards: [{
-        id: "4CEC5470E73CBAE9"
-        type: "item"
-        item: "gtceu:aluminium_plate"
-        count: 1
-      }]
-    }
-    {
-      id: "479EC8AB1517ABE0"
-      title: "Основа автоматического шаблона"
-      description: ["В сборщик MV положи две фольги памяти, два пакета изоляции, инженерный процессор, фенольную плату, схему MV и два уплотнения. Добавь 250 мБ масла."]
-      x: 4.155d
-      y: -1.995d
-      shape: "circle"
-      size: 1.090d
-      dependencies: ["4B3A39A4A264D4F4","4C17F04EC22960BF","42AEEF0FB1A255A6","468857EEFC4A4329","4303A0AC3F43FE45"]
-      tasks: [{
-        id: "44B68AB8F154FB91"
-        type: "item"
-        item: "ae2:gregsingularity_me_pattern_laminate"
-        count: 4L
-      }]
-      rewards: [{
-        id: "49821AA3D2C78182"
-        type: "item"
-        item: "gtceu:polyethylene_plate"
-        count: 3
-      }]
-    }
-    {
-      id: "41253A24F9222D6F"
-      title: "Изолированные кабели ME"
-      description: ["Четыре кварцевых кабеля обожми с полимером, изоляционными полосами и уплотнением."]
-      x: -4.278d
-      y: 4.306d
-      shape: "circle"
-      size: 1.090d
-      dependencies: ["4987075AC3B4A98F","40E8A71E8042D10C"]
-      tasks: [{
-        id: "4B6950445C612EE9"
-        type: "item"
-        item: "ae2:fluix_covered_cable"
-        count: 8L
-      }]
-      rewards: [{
-        id: "440C542139D7E309"
-        type: "item"
-        item: "gtceu:polyethylene_plate"
-        count: 3
-      }]
-    }
-    {
-      id: "4FAA755065E34D1B"
-      title: "Контроль каналов HV"
-      description: ["Четыре изолированных кабеля получают вычислительный процессор и основу шаблона. Посмотри на деления при подключении шин."]
-      x: 6.078d
-      y: -0.794d
-      shape: "circle"
-      size: 1.090d
-      dependencies: ["41253A24F9222D6F","479EC8AB1517ABE0"]
-      tasks: [{
-        id: "49659A189D639D83"
-        type: "item"
-        item: "ae2:fluix_smart_cable"
-        count: 8L
-      }]
-      rewards: [{
-        id: "46B5722E7AB4E071"
-        type: "item"
-        item: "ae2:fluix_crystal"
-        count: 3
-      }]
-    }
-    {
-      id: "43B7A684DF2A922C"
-      title: "Промежуточный инвентарь"
-      description: ["Сборщик соединяет корпус, ядра, процессор, конвейер и уплотнение. Используй интерфейс для постоянного запаса на линии."]
-      x: 6.082d
-      y: -5.038d
-      shape: "circle"
-      size: 1.090d
-      dependencies: ["45644DEB9FF7E154","4CCDB29FBE1A0842","41AF8F5C14E516BE"]
-      tasks: [{
-        id: "40F73E346990894E"
-        type: "item"
-        item: "ae2:interface"
-      }]
-      rewards: [{
-        id: "4AB4462408BED717"
-        type: "item"
-        item: "gtceu:silicon_ingot"
-        count: 3
-      }]
-    }
-    {
-      id: "46510DF60AA86802"
-      title: "Заготовки шаблонов"
-      description: ["На шаблон расходуются основа, фольга, контакт и полимер. Сделай отдельный под каждый рецепт."]
-      x: 9.325d
-      y: 2.572d
-      shape: "circle"
-      size: 1.090d
-      dependencies: ["479EC8AB1517ABE0","40A5F82ADBBFD401"]
-      tasks: [{
-        id: "47E9AD0B434A3830"
-        type: "item"
-        item: "ae2:blank_pattern"
-        count: 4L
-      }]
-      rewards: [{
-        id: "48A21967E0472D6F"
-        type: "item"
-        item: "ae2:quartz_fiber"
-        count: 3
-      }]
-    }
-    {
-      id: "4AFA0EC9ECEEB554"
-      title: "Поставщик шаблонов"
-      description: ["Соедини интерфейс, две основы шаблона, два инженерных процессора, манипулятор MV, уплотнения и пакет изоляции. Поставь поставщик к входу станка."]
-      x: 11.552d
-      y: -2.338d
-      shape: "circle"
-      size: 1.550d
-      dependencies: ["43B7A684DF2A922C","46510DF60AA86802","4B3A39A4A264D4F4","42AEEF0FB1A255A6","40FDB73F7CB94222"]
-      tasks: [{
-        id: "405B543F25ADCCF1"
-        type: "item"
-        item: "ae2:pattern_provider"
-      }]
-      rewards: [{
-        id: "4538B7384AEAFA06"
-        type: "item"
-        item: "ae2:quartz_fiber"
-        count: 4
-      }]
-    }
-    {
-      id: "4F28CDFCFCF2116D"
-      title: "Терминал кодирования"
-      description: ["Поставь терминал на свободный канал. Закодируй простой рецепт и сохрани шаблон."]
-      x: 11.651d
-      y: 2.497d
-      shape: "circle"
-      size: 1.090d
-      dependencies: ["46510DF60AA86802","40A5F82ADBBFD401"]
-      tasks: [{
-        id: "442512CEEE34776F"
-        type: "item"
-        item: "ae2:pattern_encoding_terminal"
-      }]
-      rewards: [{
-        id: "4F4F5A03B58694B4"
-        type: "item"
-        item: "ae2:quartz_fiber"
-        count: 3
-      }]
-    }
-    {
-      id: "48CCA83C2E554367"
-      title: "Молекулярный сборщик"
-      description: ["Собери молекулярный сборщик на MV. Вложи инскрайбер, основы шаблонов, ядра формирования и уничтожения, манипулятор MV, уплотнения и пакет изоляции. Подключи его к поставщику для верстачных рецептов."]
-      x: 13.779d
-      y: 1.480d
-      shape: "circle"
-      size: 1.090d
-      dependencies: ["4AFA0EC9ECEEB554","46670FDE6B0A3A13","40FDB73F7CB94222"]
-      tasks: [{
-        id: "448EF1B27B0E8C74"
-        type: "item"
-        item: "ae2:molecular_assembler"
-      }]
-      rewards: [{
-        id: "47641241F6DA9FC8"
-        type: "item"
-        item: "gtceu:silicon_ingot"
-        count: 3
-      }]
-    }
-    {
-      id: "487E0F1E7FA2E531"
-      title: "Корпус вычислительного кластера"
-      description: ["На вычислительный блок нужны две основы шаблона, по два вычислительных и логических процессора, корпус ME, оболочка MV, уплотнение и промасленная изоляция."]
-      x: 6.078d
-      y: -3.388d
-      shape: "circle"
-      size: 1.090d
-      dependencies: ["479EC8AB1517ABE0","4CCDB29FBE1A0842","4481F0B74A8DFAE6","4C52734C90FDDB2C","42AEEF0FB1A255A6"]
-      tasks: [{
-        id: "48A9694B95A53F87"
-        type: "item"
-        item: "ae2:crafting_unit"
-      }]
-      rewards: [{
-        id: "4F539ED8D443D883"
-        type: "item"
-        item: "ae2:certus_quartz_crystal"
-        count: 3
-      }]
-    }
-    {
-      id: "4738AF5459EBADE5"
-      title: "Память автосборки 1k"
-      description: ["Собери вычислительное хранилище на компоненте 1k. Поставь в кластер и проверь размер задания."]
-      x: 11.892d
-      y: -0.695d
-      shape: "circle"
-      size: 1.090d
-      dependencies: ["487E0F1E7FA2E531","4164CED273C2B778"]
-      tasks: [{
-        id: "49B577C3EC35F05C"
-        type: "item"
-        item: "ae2:1k_crafting_storage"
-      }]
-      rewards: [{
-        id: "4ECB99CC14FF71A2"
-        type: "item"
-        item: "ae2:certus_quartz_crystal"
-        count: 3
-      }]
-    }
-    {
-      id: "4898E8E031076839"
-      title: "Заказ на кабель со смазкой"
-      description: ["Закодируй рецепт сборщика MV в режиме обработки. Впиши пять видов предметов и 350 мБ смазки. Подключи шину импорта к выдаче сборщика и закажи четыре золотых кабеля."]
-      x: 14.459d
-      y: -3.055d
-      shape: "circle"
-      size: 1.090d
-      dependencies: ["4A649BF3E40FC231","4AFA0EC9ECEEB554","4738AF5459EBADE5","4F28CDFCFCF2116D"]
-      tasks: [{
-        id: "49C72E1FAE619B68"
-        type: "item"
-        item: "gtceu:gold_single_cable"
-        count: 4L
-      }]
-      rewards: [{
-        id: "4FC636BA82CACC08"
-        type: "item"
-        item: "ae2:certus_quartz_crystal"
-        count: 3
-      }]
-    }
-    {
-      id: "4E23D4BFD06C4A8C"
-      title: "Обратка химического реактора"
-      description: ["Первым выходом шаблона промывки укажи 800 мБ обессоленной нефти. Добавь 400 мБ рассола и отработанный картридж. Дай шине импорта забрать все три продукта и свяжи бак обессоленной нефти с осушкой."]
-      x: 17.026d
-      y: 4.657d
-      shape: "circle"
-      size: 1.090d
-      dependencies: ["478C9AF84998DB6E","4D1648FB1240077E"]
-      tasks: [{
-        id: "444540375A342D6A"
-        type: "item"
-        item: "ae2:import_bus"
-        count: 2L
-      }]
-      rewards: [{
-        id: "4CCCCECFCC96C0EF"
-        type: "item"
-        item: "ae2:certus_quartz_crystal"
-        count: 3
-      }]
-    }
-    {
-      id: "477EFD6EDCD911E5"
-      title: "Буфер предметов и жидкостей"
-      description: ["Поставь поставщик шаблонов вплотную к буферу ExtendedAE. Выводы направь к входам станков с фильтрами по каждому виду сырья. На новом маршруте сначала выполни один заказ."]
-      x: 19.593d
-      y: 3.838d
-      shape: "circle"
-      size: 1.090d
-      dependencies: ["4E23D4BFD06C4A8C","469BDB3001DF442B","463599FF8883FD0D"]
-      tasks: [{
-        id: "4898F4A54A239F95"
-        type: "item"
-        item: "expatternprovider:ingredient_buffer"
-      }]
-      rewards: [{
-        id: "496C31B695872EBC"
-        type: "item"
-        item: "gtceu:polyethylene_plate"
-        count: 3
-      }]
-    }
-    {
-      id: "4F4EFD0A11D0CBC9"
-      title: "Раздельные входы сборочной линии"
-      description: ["Поставь предметные шины по порядку рецепта от контроллера. Из буфера отправляй в каждую шину один нужный предмет и в каждый жидкостный люк одну жидкость. Исследовательский носитель оставь в люке данных."]
-      x: 22.160d
-      y: 5.773d
-      shape: "circle"
-      size: 1.090d
-      dependencies: ["477EFD6EDCD911E5","46C4C7D7071FC26F"]
-      tasks: [{
-        id: "427C54CA9B66F568"
-        type: "item"
-        item: "gtceu:ulv_input_bus"
-        count: 8L
-      }]
-      rewards: [{
-        id: "4B63CD020FB6E737"
-        type: "item"
-        item: "gtceu:silicon_ingot"
-        count: 3
-      }]
-    }
-    {
-      id: "4B7F1FE56B83A8A8"
-      title: "Подача на термопневматическую установку"
-      description: ["Подай катализатор и нафту одним шаблоном. На установке выдержи давление и температуру из JEI. Верни активированный носитель и этилен в сеть через выходные стороны."]
-      x: 19.593d
-      y: 0.685d
-      shape: "circle"
-      size: 1.090d
-      dependencies: ["4E23D4BFD06C4A8C","4855C424E62059A6"]
-      tasks: [{
-        id: "45398DA1BBE48AF8"
-        type: "item"
-        item: "pneumaticcraft:thermopneumatic_processing_plant"
-      }]
-      rewards: [{
-        id: "49CDB2E8B81DFB5E"
-        type: "item"
-        item: "ae2:certus_quartz_crystal"
-        count: 3
-      }]
-    }
-    {
-      id: "4A0DDC16BDD9E5BC"
-      title: "Автокрафт дизеля в химическом реакторе"
-      description: ["Установи активированный носитель в реактор GregTech и оставь его в предметном слоте. Поставщик подаёт 1000 мБ очищенного лёгкого топлива и 500 мБ нефтяного газа. Отведи в ME 1200 мБ дизеля."]
-      x: 15.260d
-      y: 4.310d
-      shape: "circle"
-      size: 1.090d
-      dependencies: ["4E23D4BFD06C4A8C","4833917F67B76DD6"]
-      tasks: [{
-        id: "42D5A5E714431091"
-        type: "item"
-        item: "gtceu:mv_chemical_reactor"
-      }]
-      rewards: [{
-        id: "46C631F21730F675"
-        type: "item"
-        item: "ae2:certus_quartz_crystal"
-        count: 3
-      }]
-    }
-    {
-      id: "4554261056D7140D"
-      title: "Параллельная сборка"
-      description: ["Поставь сопроцессор рядом с вычислительной секцией. Для нескольких шагов подготовь отдельные машины."]
-      x: 13.779d
-      y: -6.204d
-      shape: "circle"
-      size: 1.090d
-      dependencies: ["4738AF5459EBADE5","4B3A39A4A264D4F4"]
-      tasks: [{
-        id: "4114FB6C1820D96D"
-        type: "item"
-        item: "ae2:crafting_accelerator"
-      }]
-      rewards: [{
-        id: "414A0EEEE4C52AAF"
-        type: "item"
-        item: "ae2:quartz_fiber"
-        count: 3
-      }]
-    }
-    {
-      id: "4A8D12A9D68D5CD8"
-      title: "Память хранения 16k"
-      description: ["Три компонента 4k и два инженерных процессора проходят ещё одну сборку на HV."]
-      x: 21.156d
-      y: 3.135d
-      shape: "circle"
-      size: 1.090d
-      dependencies: ["449373F32E750188","479EC8AB1517ABE0"]
-      tasks: [{
-        id: "4D0A70CC4DEBF4BB"
-        type: "item"
-        item: "ae2:item_storage_cell_16k"
-      }]
-      rewards: [{
-        id: "423648334FECDDB0"
-        type: "item"
-        item: "ae2:quartz_fiber"
-        count: 3
-      }]
-    }
-    {
-      id: "42C9B9848CC00FA5"
-      title: "Беспроводной терминал ME"
-      description: ["Собери приёмник из жемчуга, оптики и эмиттера. Для связи нужна отдельная точка доступа."]
-      x: 3.838d
-      y: -5.982d
-      shape: "circle"
-      size: 1.090d
-      dependencies: ["43B7A684DF2A922C","479EC8AB1517ABE0"]
-      tasks: [{
-        id: "44ECB45CBAC0FC5C"
-        type: "item"
-        item: "ae2:wireless_terminal"
-      }]
-      rewards: [{
-        id: "41D094BF61C140D4"
-        type: "item"
-        item: "ae2:certus_quartz_crystal"
-        count: 3
-      }]
-    }
-    {
-      id: "46203DFC1C374FF2"
-      title: "Передача между секциями"
-      description: ["Собери два туннеля из интерфейсов, кабелей, датчиков и основ шаблона. Свяжи их картой памяти."]
-      x: 8.543d
-      y: -6.148d
-      shape: "circle"
-      size: 1.090d
-      dependencies: ["43B7A684DF2A922C","4FAA755065E34D1B","42E99CE4711A8261"]
-      tasks: [{
-        id: "4B0C7121694580FA"
-        type: "item"
-        item: "ae2:me_p2p_tunnel"
-        count: 2L
-      }]
-      rewards: [{
-        id: "49B3C5CB18558551"
-        type: "item"
-        item: "gtceu:polyethylene_plate"
-        count: 3
-      }]
-    }
-    {
-      id: "469BDB3001DF442B"
-      title: "Сборка оптического узла"
-      description: ["Сборщик схем EV соединяет подложки и волокно в чистой комнате. Титан и процессор EV входят в каждый узел."]
-      x: 6.758d
-      y: -7.609d
-      shape: "circle"
-      size: 1.090d
-      dependencies: ["479EC8AB1517ABE0","40358791920A0106","448B3023048D20B7","46AD4757BCFCA2CA"]
-      tasks: [{
-        id: "468AA3F39682D627"
-        type: "item"
-        item: "ae2:gregsingularity_me_optical_link"
-        count: 2L
-      }]
-      rewards: [{
-        id: "469881C2BD6C8519"
-        type: "item"
-        item: "ae2:quartz_fiber"
-        count: 3
-      }]
-    }
-    {
-      id: "4EF89A40A3BD476B"
-      title: "Память хранения 64k"
-      description: ["На компонент уходят три предыдущих модуля, инженерные процессоры и два оптических узла."]
-      x: 16.767d
-      y: -2.304d
-      shape: "circle"
-      size: 1.090d
-      dependencies: ["469BDB3001DF442B","4A8D12A9D68D5CD8","4228B850F50E1983"]
-      tasks: [{
-        id: "41F66FACD23507CA"
-        type: "item"
-        item: "ae2:item_storage_cell_64k"
-      }]
-      rewards: [{
-        id: "487AE65F06D6394B"
-        type: "item"
-        item: "ae2:certus_quartz_crystal"
-        count: 3
-      }]
-    }
-    {
-      id: "4DBC8F1020C2B8A1"
-      title: "Серийная память 256k"
-      description: ["Компонент 256k требует три компонента 64k, схемы EV и калиброванные подложки."]
-      x: 19.253d
-      y: -1.162d
-      shape: "circle"
-      size: 1.550d
-      dependencies: ["4EF89A40A3BD476B","4EAC8796D98A3CF6"]
-      tasks: [{
-        id: "4FAFD8995753BF0A"
-        type: "item"
-        item: "ae2:item_storage_cell_256k"
-      }]
-      rewards: [{
-        id: "44BCD55DA08CC132"
-        type: "item"
-        item: "gtceu:silicon_ingot"
-        count: 3
-      }]
-    }
-    {
-      id: "4BA73101DBDB3CAA"
-      title: "Квантовый мост EV"
-      description: ["Изготовь контейнер пары в смесителе EV под защитным газом и брось его в источник воды. Вставь по одной сингулярности из полученной пары в камеры двух запитанных колец. Две старые сингулярности без частоты можно упаковать в контейнер в сетке крафта."]
-      x: 11.212d
-      y: -8.840d
-      shape: "circle"
-      size: 0.910d
-      dependencies: ["46203DFC1C374FF2","469BDB3001DF442B","4EAC8796D98A3CF6"]
-      tasks: [{
-        id: "436A6287F15B112C"
-        type: "item"
-        item: "ae2:quantum_link"
-        count: 2L
-      }]
-      rewards: [{
-        id: "446960BF9DA573AC"
-        type: "item"
-        item: "gtceu:silicon_ingot"
-        count: 2
-      }]
-    }
-    {
-      id: "42CCAD03F3657CDD"
-      title: "Пространственный порт"
-      description: ["Пересобери порт ввода-вывода на раме EV. Добавь оптику, манипуляторы и протокол. Пилоны и ячейки собираются отдельно."]
-      x: 19.593d
-      y: -5.249d
-      shape: "circle"
-      size: 0.910d
-      dependencies: ["4EF89A40A3BD476B","463599FF8883FD0D"]
-      optional: true
-      tasks: [{
-        id: "431AFE784875CD95"
-        type: "item"
-        item: "ae2:spatial_io_port"
-      }]
-      rewards: [{
-        id: "444129A55D493DCE"
-        type: "item"
-        item: "ae2:fluix_crystal"
-        count: 2
-      }]
-    }
-    {
-      id: "42884314A6CEAE36"
-      title: "Шаблоны на заказы трёх станков"
-      description: ["Подготовь двенадцать пустых шаблонов. Запиши раздельные операции для сборщика, пресса и химического станка."]
-      x: 13.779d
-      y: 6.528d
-      shape: "circle"
-      size: 0.910d
-      dependencies: ["46510DF60AA86802","4F28CDFCFCF2116D"]
-      optional: true
-      tasks: [{
-        id: "47E1DF33CC9B6000"
-        type: "item"
-        item: "ae2:blank_pattern"
-        count: 12L
-      }]
-      rewards: [{
-        id: "46AA820C394B56CC"
-        type: "item"
-        item: "ae2:certus_quartz_crystal"
-        count: 2
-      }]
-    }
-    {
-      id: "4BFE2AE16FF9167B"
-      title: "Поставщики шаблонов на четыре станка"
-      description: ["Собери четыре поставщика. Подключи их к станкам и проверь, чтобы готовый предмет возвращался в сеть."]
-      x: 16.819d
-      y: 1.769d
-      shape: "circle"
-      size: 0.910d
-      dependencies: ["4AFA0EC9ECEEB554","48CCA83C2E554367"]
-      optional: true
-      tasks: [{
-        id: "4D067CB77B30BDA4"
-        type: "item"
-        item: "ae2:pattern_provider"
-        count: 4L
-      }]
-      rewards: [{
-        id: "4D4C676A25B60FAE"
-        type: "item"
-        item: "ae2:quartz_fiber"
-        count: 2
-      }]
-    }
-    {
-      id: "4AD2DEAEB352E7AC"
-      title: "Молекулярные сборщики на две очереди"
-      description: ["Поставь два молекулярных сборщика рядом с поставщиками. Назначь им отдельные типы крафтов."]
-      x: 15.191d
-      y: 2.539d
-      shape: "circle"
-      size: 0.910d
-      dependencies: ["48CCA83C2E554367","4BFE2AE16FF9167B"]
-      optional: true
-      tasks: [{
-        id: "46461826F7B01CB9"
-        type: "item"
-        item: "ae2:molecular_assembler"
-        count: 2L
-      }]
-      rewards: [{
-        id: "42425E783701D503"
-        type: "item"
-        item: "ae2:quartz_fiber"
-        count: 2
-      }]
-    }
-    {
-      id: "40993AF3A6A1AEF4"
-      title: "Умный кабель под контроль каналов"
-      description: ["Проложи шестнадцать секций умного кабеля. Сверь число занятых каналов у каждого разветвления."]
-      x: 8.645d
-      y: 6.494d
-      shape: "circle"
-      size: 0.910d
-      dependencies: ["4FAA755065E34D1B","487E0F1E7FA2E531"]
-      optional: true
-      tasks: [{
-        id: "4CE2B336C279511C"
-        type: "item"
-        item: "ae2:fluix_smart_cable"
-        count: 16L
-      }]
-      rewards: [{
-        id: "44B94703213FF6B1"
-        type: "item"
-        item: "ae2:fluix_crystal"
-        count: 2
-      }]
-    }
-    {
-      id: "4B0AF0F405AA92A0"
-      title: "Две точки туннеля между цехами"
-      description: ["Подготовь два туннеля. Свяжи вход с выходом картой памяти и проверь передачу каналов."]
-      x: 11.212d
-      y: -10.589d
-      shape: "circle"
-      size: 0.910d
-      dependencies: ["46203DFC1C374FF2","469BDB3001DF442B"]
-      optional: true
-      tasks: [{
-        id: "473BE78477EB7B73"
-        type: "item"
-        item: "ae2:me_p2p_tunnel"
-        count: 2L
-      }]
-      rewards: [{
-        id: "4B5784640B580EAA"
-        type: "item"
-        item: "gtceu:silicon_ingot"
-        count: 2
-      }]
-    }
-    {
-      id: "49BDE0C4DE0D6D30"
-      title: "Интерфейсы для буферов автосборки"
-      description: ["Собери четыре интерфейса. На каждом держи запас конкретного ингредиента для своего станка."]
-      x: 13.779d
-      y: -8.255d
-      shape: "circle"
-      size: 0.910d
-      dependencies: ["43B7A684DF2A922C","4AFA0EC9ECEEB554"]
-      optional: true
-      tasks: [{
-        id: "4331560DD4B53144"
-        type: "item"
-        item: "ae2:interface"
-        count: 4L
-      }]
-      rewards: [{
-        id: "417BC8F49BE6B163"
-        type: "item"
-        item: "ae2:quartz_fiber"
-        count: 2
-      }]
-    }
-    {
-      id: "4515CF88BCB51C80"
-      title: "Ускорители для двух вычислительных блоков"
-      description: ["Подготовь четыре ускорителя. Раздели их между кластерами и проверь выполнение двух отдельных заказов."]
-      x: 16.472d
-      y: -6.537d
-      shape: "circle"
-      size: 0.910d
-      dependencies: ["4554261056D7140D","4738AF5459EBADE5"]
-      optional: true
-      tasks: [{
-        id: "47B7CFE627A3EAEE"
-        type: "item"
-        item: "ae2:crafting_accelerator"
-        count: 4L
-      }]
-      rewards: [{
-        id: "4A313420D6126D69"
-        type: "item"
-        item: "ae2:certus_quartz_crystal"
-        count: 2
-      }]
-    }
-    {
-      id: "469351F4B0A0A347"
-      title: "Память 1k для очередей автосборки"
-      description: ["Собери четыре блока памяти автосборки. Установи память в кластеры по нужному размеру заказа."]
-      x: 19.133d
-      y: -7.228d
-      shape: "circle"
-      size: 0.910d
-      dependencies: ["4738AF5459EBADE5","4515CF88BCB51C80"]
-      optional: true
-      tasks: [{
-        id: "42673CE8DDB98A06"
-        type: "item"
-        item: "ae2:1k_crafting_storage"
-        count: 4L
-      }]
-      rewards: [{
-        id: "4F56F578B7279D31"
-        type: "item"
-        item: "ae2:quartz_fiber"
-        count: 2
-      }]
-    }
-    {
-      id: "466B51AC197347A6"
-      title: "Ячейки 16k для материалов разных цехов"
-      description: ["Собери четыре ячейки 16k. Отведи их под металлы, платы, крепёж и заготовки."]
-      x: 19.593d
-      y: 2.243d
-      shape: "circle"
-      size: 0.910d
-      dependencies: ["4A8D12A9D68D5CD8","4EF89A40A3BD476B"]
-      optional: true
-      tasks: [{
-        id: "482F9AB91525EA45"
-        type: "item"
-        item: "ae2:item_storage_cell_16k"
-        count: 4L
-      }]
-      rewards: [{
-        id: "4E64A1EAAF898BE2"
-        type: "item"
-        item: "ae2:certus_quartz_crystal"
-        count: 2
-      }]
-    }
-    {
-      id: "4F4187512DF831C2"
-      title: "Терминалы для двух операторов ME"
-      description: ["Подготовь два беспроводных терминала. Привяжи оба к сети и проверь доступ у склада и у станков."]
-      x: 11.212d
-      y: 5.774d
-      shape: "circle"
-      size: 0.910d
-      dependencies: ["42C9B9848CC00FA5","40993AF3A6A1AEF4"]
-      optional: true
-      tasks: [{
-        id: "40355A8B04B95EE1"
-        type: "item"
-        item: "ae2:wireless_terminal"
-        count: 2L
-      }]
-      rewards: [{
-        id: "48B153810E142E03"
-        type: "item"
-        item: "gtceu:silicon_ingot"
-        count: 2
-      }]
-    }
-    {
-      id: "4F1B63FC2EDF8826"
-      title: "Детали оптической связи между цехами"
-      description: ["Подготовь четыре оптических узла. Часть отложи для повторного монтажа после переноса сети."]
-      x: 13.779d
-      y: -11.457d
-      shape: "circle"
-      size: 0.910d
-      dependencies: ["469BDB3001DF442B","4BA73101DBDB3CAA"]
-      optional: true
-      tasks: [{
-        id: "4F00F207B7F26153"
-        type: "item"
-        item: "ae2:gregsingularity_me_optical_link"
-        count: 4L
-      }]
-      rewards: [{
-        id: "4C040976E39D19C4"
-        type: "item"
-        item: "ae2:fluix_crystal"
-        count: 2
-      }]
-    }
-    {
-      id: "478C9AF84998DB6E"
-      title: "Первый комплект подачи в станок"
-      description: ["Установи поставщик вплотную к термопневматической установке. В приводе должны стоять предметная и жидкостная ячейки. Подключи шину импорта к доступной стороне выдачи."]
-      x: 14.398d
-      y: -0.172d
-      shape: "circle"
-      size: 1.090d
-      dependencies: ["4AFA0EC9ECEEB554","4F28CDFCFCF2116D","4738AF5459EBADE5","4A649BF3E40FC231","4775A71BF050B5DD"]
-      tasks: [{
-        id: "4152CB34A943C268"
-        type: "item"
-        item: "ae2:pattern_provider"
-      }]
-      rewards: [{
-        id: "417099CA944D6D08"
-        type: "item"
-        item: "ae2:certus_quartz_crystal"
-        count: 3
-      }]
-    }
-    {
-      id: "401F8CE8AD17D6DA"
-      title: "Два пакета по заказу ME"
-      description: ["В терминале кодирования выбери шаблон обработки. Укажи одну полосу и 250 мБ масла на пакет. Закажи два пакета. Проверь списание 500 мБ и возврат обоих предметов в ME."]
-      x: 13.555d
-      y: -1.763d
-      shape: "circle"
-      size: 1.090d
-      dependencies: ["478C9AF84998DB6E","42AEEF0FB1A255A6"]
-      tasks: [{
-        id: "49DDB50464A267B4"
-        type: "item"
-        item: "gtceu:gregsingularity_mv_impregnated_insulation"
-        count: 2L
-      }]
-      rewards: [{
-        id: "4208D9FFD0DD39F5"
-        type: "item"
-        item: "ae2:fluix_crystal"
-        count: 3
-      }]
-    }
-    {
-      id: "4A0547CA0BA1BD53"
-      title: "Отбор с жидкостной ячейки"
-      description: ["Закодируй осушку с обоими выходами. При заказе 750 мБ промытой нефти в ME должны вернуться жидкость и насыщенный патрон. Из этой партии сдай 150 мБ в экран задач."]
-      x: 12.727d
-      y: 0.497d
-      shape: "circle"
-      size: 0.910d
-      dependencies: ["478C9AF84998DB6E","4D1648FB1240077E"]
-      optional: true
-      tasks: [{
-        id: "49AA4F68BDB98C58"
-        type: "fluid"
-        fluid: "kubejs:washed_crude"
-        amount: 150L
-      }]
-      rewards: [{
-        id: "4C7BFE28988ABDAD"
-        type: "item"
-        item: "ae2:fluix_crystal"
-        count: 2
-      }]
-    }
-    {
-      id: "46A0BA5C9F9403FE"
-      title: "Разводка четырёх фракций"
-      description: ["На каждый выход колонны поставь шину импорта. На 100 мБ промытой нефти запиши в шаблон 25 мБ тяжёлого топлива первым выходом, затем 25 мБ лёгкого, 30 мБ нафты и 20 мБ газа. Закажи тяжёлое топливо и проверь все четыре остатка в терминале."]
-      x: 17.026d
-      y: -0.167d
-      shape: "circle"
-      size: 0.910d
-      dependencies: ["478C9AF84998DB6E","46774BC4467052FE","4FD9F70C47B7817A"]
-      optional: true
-      tasks: [{
-        id: "41BF281BC8060EC6"
-        type: "item"
-        item: "ae2:import_bus"
-        count: 4L
-      }]
-      rewards: [{
-        id: "44F7DBDFF018FEE5"
-        type: "item"
-        item: "gtceu:polyethylene_plate"
-        count: 2
-      }]
+      id: "4649C6B45A16A26D",
+      title: "Метеоритный компас",
+      description: ["{gs.q.a78ca36afa0541}"],
+      x: -21.82,
+      y: 0,
+      shape: "circle",
+      size: 1.55,
+      dependencies: ["4FCC63C022147426", "4799482036E52418"],
+      tasks: [
+        {
+          id: "4F8CBD7715DBED59",
+          type: "item",
+          item: "ae2:meteorite_compass"
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 5,
+          id: "4B3D7C99DD0F1676"
+        }
+      ]
+    },
+    {
+      id: "4DD90EF6BC5FB6F9",
+      title: "Сертиус из метеорита",
+      description: ["{gs.q.912ea62d5aeba6}"],
+      x: -18.913,
+      y: 0.588,
+      shape: "circle",
+      size: 1.09,
+      dependencies: ["4649C6B45A16A26D"],
+      tasks: [
+        {
+          id: "448AF7354F65AF7A",
+          type: "item",
+          item: "ae2:certus_quartz_crystal",
+          count: 12
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 5,
+          id: "4CFFB77383F7B345"
+        }
+      ]
+    },
+    {
+      id: "4D22CBE6ADD985EC",
+      title: "Логическая матрица",
+      description: ["{gs.q.fe428c89eb4589}"],
+      x: -18.976,
+      y: -1.211,
+      shape: "circle",
+      size: 1.09,
+      dependencies: ["4DD90EF6BC5FB6F9"],
+      tasks: [
+        {
+          id: "499826FC595ED556",
+          type: "item",
+          item: "ae2:logic_processor_press"
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 5,
+          id: "48940BE379860F62"
+        }
+      ]
+    },
+    {
+      id: "4DC127F588991D48",
+      title: "Вычислительная матрица",
+      description: ["{gs.q.de7ed8c6d02113}"],
+      x: -16.346,
+      y: -1.549,
+      shape: "circle",
+      size: 1.09,
+      dependencies: ["4DD90EF6BC5FB6F9"],
+      tasks: [
+        {
+          id: "49286D9FEEC1A6B0",
+          type: "item",
+          item: "ae2:calculation_processor_press"
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 5,
+          id: "47A9454385F0717D"
+        }
+      ]
+    },
+    {
+      id: "400454F2F6A3F641",
+      title: "Инженерная матрица",
+      description: ["{gs.q.0026f52f291e8a}"],
+      x: -16.346,
+      y: 0.099,
+      shape: "circle",
+      size: 1.09,
+      dependencies: ["4DD90EF6BC5FB6F9"],
+      tasks: [
+        {
+          id: "44D13883ED37A53A",
+          type: "item",
+          item: "ae2:engineering_processor_press"
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 5,
+          id: "439C16A06A59DC13"
+        }
+      ]
+    },
+    {
+      id: "479C0C07A630170F",
+      title: "Кремниевая матрица",
+      description: ["{gs.q.f15ec34cea1195}"],
+      x: -16.346,
+      y: 1.996,
+      shape: "circle",
+      size: 1.09,
+      dependencies: ["4DD90EF6BC5FB6F9"],
+      tasks: [
+        {
+          id: "44087AF05548E22B",
+          type: "item",
+          item: "ae2:silicon_press"
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 5,
+          id: "45F26C66F3A88A61"
+        }
+      ]
+    },
+    {
+      id: "43A4533EE8FABAF5",
+      title: "Экранированный корпус ME",
+      description: ["{gs.q.252fcc69cf5771}"],
+      x: -21.48,
+      y: 3.44,
+      shape: "circle",
+      size: 1.09,
+      dependencies: ["42AEEF0FB1A255A6", "481EFC0EEFC2DEF6", "4799482036E52418", "40E8A71E8042D10C"],
+      tasks: [
+        {
+          id: "423FD714DFF73427",
+          type: "item",
+          item: "ae2:gregsingularity_me_isolation_shell",
+          count: 2
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 5,
+          id: "4BEE1722F8895441"
+        }
+      ]
+    },
+    {
+      id: "4CF85B81EF8027B7",
+      title: "Преобразователь питания ME от MV",
+      description: ["{gs.q.9a91a0c3a45a89}"],
+      x: -18.913,
+      y: 2.551,
+      shape: "circle",
+      size: 1.09,
+      dependencies: ["43A4533EE8FABAF5", "4BB92B834B3EBDC5", "4303A0AC3F43FE45"],
+      tasks: [
+        {
+          id: "4716B68799335361",
+          type: "item",
+          item: "gtceu:mv_1a_energy_converter"
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 5,
+          id: "405759E180D4BAB3"
+        }
+      ]
+    },
+    {
+      id: "43B238D358E0F82E",
+      title: "Зарядник для сертиуса",
+      description: ["{gs.q.977f5982a0d727}"],
+      x: -17.026,
+      y: -2.951,
+      shape: "circle",
+      size: 1.09,
+      dependencies: ["4DD90EF6BC5FB6F9", "43A4533EE8FABAF5", "4CF85B81EF8027B7"],
+      tasks: [
+        {
+          id: "45EAA8014258A1DA",
+          type: "item",
+          item: "ae2:charger"
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 5,
+          id: "42B5300241AFAAE4"
+        }
+      ]
+    },
+    {
+      id: "48C29303FC244FBB",
+      title: "Партия заряженных кристаллов",
+      description: ["{gs.q.6522ed2b63b9d4}"],
+      x: -13.779,
+      y: 2.266,
+      shape: "circle",
+      size: 1.09,
+      dependencies: ["43B238D358E0F82E"],
+      tasks: [
+        {
+          id: "4DB43AD2D3481E00",
+          type: "item",
+          item: "ae2:charged_certus_quartz_crystal",
+          count: 4
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 5,
+          id: "435E791F1935F863"
+        }
+      ]
+    },
+    {
+      id: "40EC0380EE0ED1B8",
+      title: "Флюикс из смесителя MV",
+      description: ["{gs.q.d3022789d5d182}"],
+      x: -11.212,
+      y: 5.182,
+      shape: "circle",
+      size: 1.09,
+      dependencies: ["48C29303FC244FBB", "4D5546CBC26CE3AD", "41A5C2604C172D00"],
+      tasks: [
+        {
+          id: "4166DEE2424E4162",
+          type: "item",
+          item: "ae2:fluix_crystal",
+          count: 4
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 5,
+          id: "4FFEB6E660FCBEB1"
+        }
+      ]
+    },
+    {
+      id: "4D341636DCFC2D65",
+      title: "Восстановление кремния",
+      description: ["{gs.q.c7d006a1676cd6}"],
+      x: -7.82,
+      y: 0.098,
+      shape: "circle",
+      size: 1.09,
+      dependencies: ["447264D8CEBC96B0", "43F1186D39F4E05C", "4CEC8C5D4058263D"],
+      tasks: [
+        {
+          id: "4E27802A9E61E198",
+          type: "item",
+          item: "gtceu:silicon_ingot",
+          count: 4
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 5,
+          id: "4DFBC03D10C49E6A"
+        }
+      ]
+    },
+    {
+      id: "43735395BE8D7314",
+      title: "Кварцевое волокно",
+      description: ["{gs.q.fc8c1f3ec50cab}"],
+      x: -16.346,
+      y: 3.933,
+      shape: "circle",
+      size: 1.09,
+      dependencies: ["4DD90EF6BC5FB6F9", "43A4533EE8FABAF5"],
+      tasks: [
+        {
+          id: "4F5D40129D1CAA4B",
+          type: "item",
+          item: "ae2:quartz_fiber",
+          count: 8
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 5,
+          id: "4E38F265256A70C4"
+        }
+      ]
+    },
+    {
+      id: "4E6A8D8BAFC7F263",
+      title: "Опрессовка пьезоламината",
+      description: ["{gs.q.9ea36d1c3b4b06}"],
+      x: -9.325,
+      y: 2.543,
+      shape: "circle",
+      size: 1.09,
+      dependencies: ["40EC0380EE0ED1B8", "43735395BE8D7314", "4C73EC0019DD35B3"],
+      tasks: [
+        {
+          id: "42F70327D625FF81",
+          type: "item",
+          item: "ae2:gregsingularity_me_piezo_laminate",
+          count: 4
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 5,
+          id: "4060C2A0D8ACCF5A"
+        }
+      ]
+    },
+    {
+      id: "4C17F04EC22960BF",
+      title: "Фольга памяти",
+      description: ["{gs.q.0f4082e778cdab}"],
+      x: -6.078,
+      y: -0.354,
+      shape: "circle",
+      size: 1.09,
+      dependencies: ["4E6A8D8BAFC7F263", "4D341636DCFC2D65", "42AEEF0FB1A255A6", "42CA8D93FB0AC26C"],
+      tasks: [
+        {
+          id: "44742B90BF1ADD88",
+          type: "item",
+          item: "ae2:gregsingularity_me_memory_foil",
+          count: 4
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 5,
+          id: "4C2C4FEB0BEC43FA"
+        }
+      ]
+    },
+    {
+      id: "46670FDE6B0A3A13",
+      title: "Инскрайбер для матриц",
+      description: ["{gs.q.707ed413fa70c8}"],
+      x: -3.851,
+      y: 2.482,
+      shape: "circle",
+      size: 1.55,
+      dependencies: ["4E90415D073AF69D", "4E6A8D8BAFC7F263", "42F96AB63F8EABA4"],
+      tasks: [
+        {
+          id: "42BC00569A12375B",
+          type: "item",
+          item: "ae2:inscriber"
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 5,
+          id: "4EAD980D61E024CB"
+        }
+      ]
+    },
+    {
+      id: "4F55877A3400C3EF",
+      title: "Заготовка дубликата матрицы",
+      description: ["{gs.q.cf2ed6d8326785}"],
+      x: -3.605,
+      y: 0.699,
+      shape: "circle",
+      size: 0.91,
+      optional: true,
+      dependencies: ["46670FDE6B0A3A13"],
+      tasks: [
+        {
+          id: "454CEA270C052344",
+          type: "item",
+          item: "ae2:gregsingularity_me_press_blank"
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 5,
+          id: "4A4C7052BCABC21C"
+        }
+      ]
+    },
+    {
+      id: "437491178B0704D9",
+      title: "Кремниевые оттиски",
+      description: ["{gs.q.ea3d9763fba2ef}"],
+      x: -1.624,
+      y: 3.191,
+      shape: "circle",
+      size: 1.09,
+      dependencies: ["46670FDE6B0A3A13", "4D341636DCFC2D65", "479C0C07A630170F"],
+      tasks: [
+        {
+          id: "4056F237C66C8634",
+          type: "item",
+          item: "ae2:printed_silicon",
+          count: 4
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 5,
+          id: "446BAFDBFB718933"
+        }
+      ]
+    },
+    {
+      id: "42374BFE8388FC02",
+      title: "Логические оттиски",
+      description: ["{gs.q.dd55fa4254a97e}"],
+      x: -1.624,
+      y: 5.639,
+      shape: "circle",
+      size: 1.09,
+      dependencies: ["46670FDE6B0A3A13", "4C17F04EC22960BF", "4D22CBE6ADD985EC"],
+      tasks: [
+        {
+          id: "4999DD0E3928B353",
+          type: "item",
+          item: "ae2:printed_logic_processor",
+          count: 2
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 5,
+          id: "47E530B47BF3F0DC"
+        }
+      ]
+    },
+    {
+      id: "4D4AB192A2CE13F8",
+      title: "Вычислительные оттиски",
+      description: ["{gs.q.e2730355a07f41}"],
+      x: -1.624,
+      y: -1.022,
+      shape: "circle",
+      size: 1.09,
+      dependencies: ["46670FDE6B0A3A13", "4C17F04EC22960BF", "4DC127F588991D48"],
+      tasks: [
+        {
+          id: "40CDBDE878E7E061",
+          type: "item",
+          item: "ae2:printed_calculation_processor",
+          count: 2
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 5,
+          id: "4D87D490460274A1"
+        }
+      ]
+    },
+    {
+      id: "442F094AB426D075",
+      title: "Фольга инженерных схем",
+      description: ["{gs.q.07b239892c3ce0}"],
+      x: -0.082,
+      y: 0.051,
+      shape: "circle",
+      size: 1.09,
+      dependencies: ["4C17F04EC22960BF", "468857EEFC4A4329", "4DD90EF6BC5FB6F9", "42AEEF0FB1A255A6"],
+      tasks: [
+        {
+          id: "405C93A9F06D52E1",
+          type: "item",
+          item: "ae2:gregsingularity_me_etched_foil",
+          count: 2
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 5,
+          id: "4F8083CA2E3768E2"
+        }
+      ]
+    },
+    {
+      id: "4531DF79D76153E1",
+      title: "Инженерные оттиски",
+      description: ["{gs.q.4c2a67c76ec304}"],
+      x: -1.624,
+      y: 0.98,
+      shape: "circle",
+      size: 1.09,
+      dependencies: ["46670FDE6B0A3A13", "442F094AB426D075", "400454F2F6A3F641"],
+      tasks: [
+        {
+          id: "4F907F56D9C9D105",
+          type: "item",
+          item: "ae2:printed_engineering_processor",
+          count: 2
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 5,
+          id: "4346EE8A817C6300"
+        }
+      ]
+    },
+    {
+      id: "4EDD66C5D27AC008",
+      title: "Сборщик схем на MV",
+      description: ["{gs.q.adf7b0b237f799}"],
+      x: 2.048,
+      y: 3.056,
+      shape: "circle",
+      size: 1.09,
+      dependencies: ["481EFC0EEFC2DEF6", "41AF8F5C14E516BE", "4303A0AC3F43FE45"],
+      tasks: [
+        {
+          id: "4AEEC811B8B9BC6B",
+          type: "item",
+          item: "gtceu:mv_circuit_assembler"
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 5,
+          id: "4BEFB121C8E72130"
+        }
+      ]
+    },
+    {
+      id: "4481F0B74A8DFAE6",
+      title: "Логический процессор",
+      description: ["{gs.q.b41a03fd772c07}"],
+      x: 0.944,
+      y: 1.635,
+      shape: "circle",
+      size: 1.09,
+      dependencies: ["42374BFE8388FC02", "437491178B0704D9", "4EDD66C5D27AC008"],
+      tasks: [
+        {
+          id: "4E7F9BC6975607B3",
+          type: "item",
+          item: "ae2:logic_processor",
+          count: 4
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 5,
+          id: "4DA5568BE95D6484"
+        }
+      ]
+    },
+    {
+      id: "4CCDB29FBE1A0842",
+      title: "Вычислительный процессор",
+      description: ["{gs.q.ec72fd7c9e8c69}"],
+      x: 1.457,
+      y: -0.472,
+      shape: "circle",
+      size: 1.09,
+      dependencies: ["4D4AB192A2CE13F8", "437491178B0704D9", "4EDD66C5D27AC008"],
+      tasks: [
+        {
+          id: "4B11EBDB69056E9E",
+          type: "item",
+          item: "ae2:calculation_processor",
+          count: 4
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 5,
+          id: "47717D5A407C99CA"
+        }
+      ]
+    },
+    {
+      id: "4B3A39A4A264D4F4",
+      title: "Инженерный процессор",
+      description: ["{gs.q.c2d8605df03a65}"],
+      x: 1.624,
+      y: -2.031,
+      shape: "circle",
+      size: 1.09,
+      dependencies: ["4531DF79D76153E1", "437491178B0704D9", "4EDD66C5D27AC008"],
+      tasks: [
+        {
+          id: "4A4581BBEF0BB650",
+          type: "item",
+          item: "ae2:engineering_processor",
+          count: 4
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 5,
+          id: "4613A5539AA88DDF"
+        }
+      ]
+    },
+    {
+      id: "4E90415D073AF69D",
+      title: "Ввод питания ME",
+      description: ["{gs.q.9030e1ac64c486}"],
+      x: -6.078,
+      y: 1.271,
+      shape: "circle",
+      size: 1.09,
+      dependencies: ["4CF85B81EF8027B7", "4303A0AC3F43FE45", "4E6A8D8BAFC7F263"],
+      tasks: [
+        {
+          id: "467F286648E818E2",
+          type: "item",
+          item: "ae2:energy_acceptor"
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 5,
+          id: "4AEB11E567A68724"
+        }
+      ]
+    },
+    {
+      id: "4987075AC3B4A98F",
+      title: "Шина на восемь каналов",
+      description: ["{gs.q.6816f2bfc3067c}"],
+      x: -6.078,
+      y: 4.291,
+      shape: "circle",
+      size: 1.09,
+      dependencies: ["43735395BE8D7314", "4E6A8D8BAFC7F263"],
+      tasks: [
+        {
+          id: "45E24F071393CB33",
+          type: "item",
+          item: "ae2:fluix_glass_cable",
+          count: 8
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 5,
+          id: "44C1BC5FD9717139"
+        }
+      ]
+    },
+    {
+      id: "441850600A9234C2",
+      title: "Контроллер сети ME",
+      description: ["{gs.q.53f71ca9ff6075}"],
+      x: 3.851,
+      y: 0.598,
+      shape: "circle",
+      size: 1.9,
+      dependencies: ["4E90415D073AF69D", "4B3A39A4A264D4F4", "4CCDB29FBE1A0842", "4987075AC3B4A98F"],
+      tasks: [
+        {
+          id: "4B5ECE37A76D7DC3",
+          type: "item",
+          item: "ae2:controller"
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 5,
+          id: "46FEBE3B1F248249"
+        }
+      ]
+    },
+    {
+      id: "4D1DB2B84B55A35C",
+      title: "ME-привод",
+      description: ["{gs.q.efab121dc79313}"],
+      x: 3.13,
+      y: -3.336,
+      shape: "circle",
+      size: 1.09,
+      dependencies: ["441850600A9234C2", "4B3A39A4A264D4F4", "41AF8F5C14E516BE"],
+      tasks: [
+        {
+          id: "4C82D369EBA25419",
+          type: "item",
+          item: "ae2:drive"
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 5,
+          id: "4D9D35FDDA377D31"
+        }
+      ]
+    },
+    {
+      id: "492F56FFFFBBDB3A",
+      title: "Корпус ячейки ME",
+      description: ["{gs.q.ae961827a68044}"],
+      x: -6.758,
+      y: 2.77,
+      shape: "circle",
+      size: 1.09,
+      dependencies: ["43A4533EE8FABAF5", "4E6A8D8BAFC7F263", "43735395BE8D7314"],
+      tasks: [
+        {
+          id: "42DF6CB8CDAC3F58",
+          type: "item",
+          item: "ae2:item_cell_housing",
+          count: 4
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 5,
+          id: "4F5D391A2783F3A4"
+        }
+      ]
+    },
+    {
+      id: "4164CED273C2B778",
+      title: "Первая ячейка 1k",
+      description: ["{gs.q.4e821e6ef1b6f7}"],
+      x: 8.645,
+      y: 0.491,
+      shape: "circle",
+      size: 1.09,
+      dependencies: ["492F56FFFFBBDB3A", "4481F0B74A8DFAE6", "4D1DB2B84B55A35C"],
+      tasks: [
+        {
+          id: "4D4DCED79527B571",
+          type: "item",
+          item: "ae2:item_storage_cell_1k"
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 5,
+          id: "45D348405B61EE66"
+        }
+      ]
+    },
+    {
+      id: "45644DEB9FF7E154",
+      title: "Терминал хранения",
+      description: ["{gs.q.b5c533885876a0}"],
+      x: 3.511,
+      y: 2.456,
+      shape: "circle",
+      size: 1.09,
+      dependencies: ["4E90415D073AF69D", "4987075AC3B4A98F", "4481F0B74A8DFAE6", "4CCDB29FBE1A0842"],
+      tasks: [
+        {
+          id: "4A44731BBEAE0552",
+          type: "item",
+          item: "ae2:terminal"
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 5,
+          id: "4200A01108A90545"
+        }
+      ]
+    },
+    {
+      id: "40A5F82ADBBFD401",
+      title: "Терминал с верстаком",
+      description: ["{gs.q.1e6e36268f065e}"],
+      x: 6.078,
+      y: 1.685,
+      shape: "circle",
+      size: 1.09,
+      dependencies: ["45644DEB9FF7E154", "4B3A39A4A264D4F4"],
+      tasks: [
+        {
+          id: "45E98AC47CBF9B02",
+          type: "item",
+          item: "ae2:crafting_terminal"
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 5,
+          id: "4FC5DD3774600DCD"
+        }
+      ]
+    },
+    {
+      id: "4775A71BF050B5DD",
+      title: "Ввод предметов и жидкостей",
+      description: ["{gs.q.aee3eae8338d5c}"],
+      x: 6.758,
+      y: 4.577,
+      shape: "circle",
+      size: 1.09,
+      dependencies: ["45644DEB9FF7E154", "41AF8F5C14E516BE"],
+      tasks: [
+        {
+          id: "45D7FF05998EE1F9",
+          type: "item",
+          item: "ae2:import_bus"
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 5,
+          id: "43E41CD29ADD9CD4"
+        }
+      ]
+    },
+    {
+      id: "4850118B2CFEECD4",
+      title: "Выдача на станки",
+      description: ["{gs.q.b75d2faa45acf4}"],
+      x: 4.456,
+      y: 3.988,
+      shape: "circle",
+      size: 1.09,
+      dependencies: ["45644DEB9FF7E154", "41AF8F5C14E516BE"],
+      tasks: [
+        {
+          id: "4E54C7B26A8A7333",
+          type: "item",
+          item: "ae2:export_bus"
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 5,
+          id: "495354D6596673C5"
+        }
+      ]
+    },
+    {
+      id: "48BCE34185AF80F5",
+      title: "Складские ящики в ME",
+      description: ["{gs.q.3090947c2a97ff}"],
+      x: 6.758,
+      y: -2.131,
+      shape: "circle",
+      size: 1.09,
+      dependencies: ["441850600A9234C2", "44EB05CF179B4517", "4B3A39A4A264D4F4"],
+      tasks: [
+        {
+          id: "4C6DF4DF4025D0FB",
+          type: "item",
+          item: "ae2:storage_bus"
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 5,
+          id: "4EB1F22AD6D567F0"
+        }
+      ]
+    },
+    {
+      id: "4A649BF3E40FC231",
+      title: "Ячейка для жидкостей",
+      description: ["{gs.q.ab4eae07a6a327}"],
+      x: 15.328,
+      y: -4.631,
+      shape: "circle",
+      size: 1.09,
+      dependencies: ["4164CED273C2B778", "401C26D7638E14EC", "4799482036E52418"],
+      tasks: [
+        {
+          id: "4286BE210E25138D",
+          type: "item",
+          item: "ae2:fluid_storage_cell_1k"
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 5,
+          id: "43DAE53AC38C28A2"
+        }
+      ]
+    },
+    {
+      id: "449373F32E750188",
+      title: "Серийная ячейка 4k",
+      description: ["{gs.q.d2a975720275ac}"],
+      x: 11.212,
+      y: -4.868,
+      shape: "circle",
+      size: 1.09,
+      dependencies: ["4164CED273C2B778", "4CCDB29FBE1A0842"],
+      tasks: [
+        {
+          id: "4313FFFE627DD002",
+          type: "item",
+          item: "ae2:item_storage_cell_4k"
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 5,
+          id: "4AD44EB3F989B8E3"
+        }
+      ]
+    },
+    {
+      id: "4856C17462E143A1",
+      title: "Заряженный сертиус на флюиксовую серию",
+      description: ["{gs.q.7923f61adcba2b}"],
+      x: -9.325,
+      y: 6.93,
+      shape: "circle",
+      size: 0.91,
+      optional: true,
+      dependencies: ["48C29303FC244FBB", "40EC0380EE0ED1B8"],
+      tasks: [
+        {
+          id: "4C754C5355156389",
+          type: "item",
+          item: "ae2:charged_certus_quartz_crystal",
+          count: 12
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 5,
+          id: "4441C33E1D57291C"
+        }
+      ]
+    },
+    {
+      id: "46C6E6E3015F8A47",
+      title: "Заготовки матриц для второго инскрайбера",
+      description: ["{gs.q.b950ba488bc5c3}"],
+      x: 0.944,
+      y: 4.183,
+      shape: "circle",
+      size: 0.91,
+      optional: true,
+      dependencies: ["4F55877A3400C3EF", "437491178B0704D9"],
+      tasks: [
+        {
+          id: "4C3DFE4CE5DBCF90",
+          type: "item",
+          item: "ae2:gregsingularity_me_press_blank",
+          count: 4
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 5,
+          id: "4046CAD41361DAA4"
+        }
+      ]
+    },
+    {
+      id: "4802925991C2FB55",
+      title: "Кремниевые оттиски на три вида процессоров",
+      description: ["{gs.q.9be9210507260d}"],
+      x: 3.511,
+      y: 5.083,
+      shape: "circle",
+      size: 0.91,
+      optional: true,
+      dependencies: ["437491178B0704D9", "4B3A39A4A264D4F4"],
+      tasks: [
+        {
+          id: "469D408D863470C4",
+          type: "item",
+          item: "ae2:printed_silicon",
+          count: 12
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 5,
+          id: "44C862CA79661F38"
+        }
+      ]
+    },
+    {
+      id: "4635DB0A769635A7",
+      title: "Стеклянный кабель на два плеча ME",
+      description: ["{gs.q.58aaf5c3af9c74}"],
+      x: 6.078,
+      y: 7.12,
+      shape: "circle",
+      size: 0.91,
+      optional: true,
+      dependencies: ["4987075AC3B4A98F", "441850600A9234C2"],
+      tasks: [
+        {
+          id: "4E0E5D5E616815CF",
+          type: "item",
+          item: "ae2:fluix_glass_cable",
+          count: 16
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 5,
+          id: "44BD349F5F922F5E"
+        }
+      ]
+    },
+    {
+      id: "4F358D7899C50971",
+      title: "Терминалы для двух производственных постов",
+      description: ["{gs.q.2cbe8c9d78ef21}"],
+      x: 7.434,
+      y: 2.868,
+      shape: "circle",
+      size: 0.91,
+      optional: true,
+      dependencies: ["45644DEB9FF7E154", "40A5F82ADBBFD401"],
+      tasks: [
+        {
+          id: "460F20940FAF56CA",
+          type: "item",
+          item: "ae2:terminal",
+          count: 2
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 5,
+          id: "49A082C2BE34CBF7"
+        }
+      ]
+    },
+    {
+      id: "42B0B97E93B07956",
+      title: "Шины импорта двух станков",
+      description: ["{gs.q.59f893cc6f6aa3}"],
+      x: 8.645,
+      y: -4.516,
+      shape: "circle",
+      size: 0.91,
+      optional: true,
+      dependencies: ["4775A71BF050B5DD", "48BCE34185AF80F5"],
+      tasks: [
+        {
+          id: "43CCD7B3D022C6B6",
+          type: "item",
+          item: "ae2:import_bus",
+          count: 2
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 5,
+          id: "49A1A9B0829862A3"
+        }
+      ]
+    },
+    {
+      id: "407C4BC6819BF6C8",
+      title: "Шины подачи к складу и станку",
+      description: ["{gs.q.c16a5d20f3ad9b}"],
+      x: 11.892,
+      y: -3.775,
+      shape: "circle",
+      size: 0.91,
+      optional: true,
+      dependencies: ["4850118B2CFEECD4", "42B0B97E93B07956"],
+      tasks: [
+        {
+          id: "43E27EF54826284A",
+          type: "item",
+          item: "ae2:export_bus",
+          count: 2
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 5,
+          id: "44E50740EDB360C6"
+        }
+      ]
+    },
+    {
+      id: "4EBEBFEFEFB9BDA4",
+      title: "Корпуса ячеек для предметов и жидкостей",
+      description: ["{gs.q.3e57ede52720ff}"],
+      x: 15.466,
+      y: -1.334,
+      shape: "circle",
+      size: 0.91,
+      optional: true,
+      dependencies: ["492F56FFFFBBDB3A", "4A649BF3E40FC231"],
+      tasks: [
+        {
+          id: "4D1D6475D8F281DB",
+          type: "item",
+          item: "ae2:item_cell_housing",
+          count: 6
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 5,
+          id: "437D4EFF68BCEC4B"
+        }
+      ]
+    },
+    {
+      id: "4F98A38AC22441A8",
+      title: "Флюикс на складскую разводку",
+      description: ["{gs.q.54f6e10bfee779}"],
+      x: 8.645,
+      y: 5.042,
+      shape: "circle",
+      size: 0.91,
+      optional: true,
+      dependencies: ["40EC0380EE0ED1B8", "4635DB0A769635A7"],
+      tasks: [
+        {
+          id: "423DE060BA909F94",
+          type: "item",
+          item: "ae2:fluix_crystal",
+          count: 16
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 5,
+          id: "45BADFFE84453660"
+        }
+      ]
+    },
+    {
+      id: "45BB2BFB763D59F5",
+      title: "Инженерные процессоры на узлы ME",
+      description: ["{gs.q.4c677cc726c802}"],
+      x: 13.779,
+      y: -4.627,
+      shape: "circle",
+      size: 0.91,
+      optional: true,
+      dependencies: ["4B3A39A4A264D4F4", "449373F32E750188"],
+      tasks: [
+        {
+          id: "42E16BD4A0CF3713",
+          type: "item",
+          item: "ae2:engineering_processor",
+          count: 8
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 5,
+          id: "454A2A5D92CEAC26"
+        }
+      ]
+    },
+    {
+      id: "44F6FABF536BB3AA",
+      title: "Ячейки для раздельных жидкостей",
+      description: ["{gs.q.6ad8b67a814d72}"],
+      x: 17.124,
+      y: -4.748,
+      shape: "circle",
+      size: 0.91,
+      optional: true,
+      dependencies: ["4A649BF3E40FC231", "4EBEBFEFEFB9BDA4"],
+      tasks: [
+        {
+          id: "489073153D80272A",
+          type: "item",
+          item: "ae2:fluid_storage_cell_1k",
+          count: 2
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 5,
+          id: "4CEC5470E73CBAE9"
+        }
+      ]
+    },
+    {
+      id: "479EC8AB1517ABE0",
+      title: "Основа автоматического шаблона",
+      description: ["{gs.q.590ba5ca457245}"],
+      x: 4.155,
+      y: -1.995,
+      shape: "circle",
+      size: 1.09,
+      dependencies: ["4B3A39A4A264D4F4", "4C17F04EC22960BF", "42AEEF0FB1A255A6", "468857EEFC4A4329", "4303A0AC3F43FE45"],
+      tasks: [
+        {
+          id: "44B68AB8F154FB91",
+          type: "item",
+          item: "ae2:gregsingularity_me_pattern_laminate",
+          count: 4
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 5,
+          id: "49821AA3D2C78182"
+        }
+      ]
+    },
+    {
+      id: "41253A24F9222D6F",
+      title: "Изолированные кабели ME",
+      description: ["{gs.q.e4e5e5c3b3a3fc}"],
+      x: -4.278,
+      y: 4.306,
+      shape: "circle",
+      size: 1.09,
+      dependencies: ["4987075AC3B4A98F", "40E8A71E8042D10C"],
+      tasks: [
+        {
+          id: "4B6950445C612EE9",
+          type: "item",
+          item: "ae2:fluix_covered_cable",
+          count: 8
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 5,
+          id: "440C542139D7E309"
+        }
+      ]
+    },
+    {
+      id: "4FAA755065E34D1B",
+      title: "Контроль каналов HV",
+      description: ["{gs.q.98db88bd8b66a9}"],
+      x: 6.078,
+      y: -0.794,
+      shape: "circle",
+      size: 1.09,
+      dependencies: ["41253A24F9222D6F", "479EC8AB1517ABE0"],
+      tasks: [
+        {
+          id: "49659A189D639D83",
+          type: "item",
+          item: "ae2:fluix_smart_cable",
+          count: 8
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 5,
+          id: "46B5722E7AB4E071"
+        }
+      ]
+    },
+    {
+      id: "43B7A684DF2A922C",
+      title: "Промежуточный инвентарь",
+      description: ["{gs.q.2b9925b216b79b}"],
+      x: 6.082,
+      y: -5.038,
+      shape: "circle",
+      size: 1.09,
+      dependencies: ["45644DEB9FF7E154", "4CCDB29FBE1A0842", "41AF8F5C14E516BE"],
+      tasks: [
+        {
+          id: "40F73E346990894E",
+          type: "item",
+          item: "ae2:interface"
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 5,
+          id: "4AB4462408BED717"
+        }
+      ]
+    },
+    {
+      id: "46510DF60AA86802",
+      title: "Заготовки шаблонов",
+      description: ["{gs.q.7884b0dbbc9616}"],
+      x: 9.325,
+      y: 2.572,
+      shape: "circle",
+      size: 1.09,
+      dependencies: ["479EC8AB1517ABE0", "40A5F82ADBBFD401"],
+      tasks: [
+        {
+          id: "47E9AD0B434A3830",
+          type: "item",
+          item: "ae2:blank_pattern",
+          count: 4
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 5,
+          id: "48A21967E0472D6F"
+        }
+      ]
+    },
+    {
+      id: "4AFA0EC9ECEEB554",
+      title: "Поставщик шаблонов",
+      description: ["{gs.q.ab217210897c78}"],
+      x: 11.552,
+      y: -2.338,
+      shape: "circle",
+      size: 1.55,
+      dependencies: ["43B7A684DF2A922C", "46510DF60AA86802", "4B3A39A4A264D4F4", "42AEEF0FB1A255A6", "40FDB73F7CB94222"],
+      tasks: [
+        {
+          id: "405B543F25ADCCF1",
+          type: "item",
+          item: "ae2:pattern_provider"
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 5,
+          id: "4538B7384AEAFA06"
+        }
+      ]
+    },
+    {
+      id: "4F28CDFCFCF2116D",
+      title: "Терминал кодирования",
+      description: ["{gs.q.7742033913dba7}"],
+      x: 11.651,
+      y: 2.497,
+      shape: "circle",
+      size: 1.09,
+      dependencies: ["46510DF60AA86802", "40A5F82ADBBFD401"],
+      tasks: [
+        {
+          id: "442512CEEE34776F",
+          type: "item",
+          item: "ae2:pattern_encoding_terminal"
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 5,
+          id: "4F4F5A03B58694B4"
+        }
+      ]
+    },
+    {
+      id: "48CCA83C2E554367",
+      title: "Молекулярный сборщик",
+      description: ["{gs.q.e96207348e8569}"],
+      x: 13.779,
+      y: 1.48,
+      shape: "circle",
+      size: 1.09,
+      dependencies: ["4AFA0EC9ECEEB554", "46670FDE6B0A3A13", "40FDB73F7CB94222"],
+      tasks: [
+        {
+          id: "448EF1B27B0E8C74",
+          type: "item",
+          item: "ae2:molecular_assembler"
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 5,
+          id: "47641241F6DA9FC8"
+        }
+      ]
+    },
+    {
+      id: "487E0F1E7FA2E531",
+      title: "Корпус вычислительного кластера",
+      description: ["{gs.q.7520a356184270}"],
+      x: 6.078,
+      y: -3.388,
+      shape: "circle",
+      size: 1.09,
+      dependencies: ["479EC8AB1517ABE0", "4CCDB29FBE1A0842", "4481F0B74A8DFAE6", "4C52734C90FDDB2C", "42AEEF0FB1A255A6"],
+      tasks: [
+        {
+          id: "48A9694B95A53F87",
+          type: "item",
+          item: "ae2:crafting_unit"
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 5,
+          id: "4F539ED8D443D883"
+        }
+      ]
+    },
+    {
+      id: "4738AF5459EBADE5",
+      title: "Память автосборки 1k",
+      description: ["{gs.q.782dc885b31524}"],
+      x: 11.892,
+      y: -0.695,
+      shape: "circle",
+      size: 1.09,
+      dependencies: ["487E0F1E7FA2E531", "4164CED273C2B778"],
+      tasks: [
+        {
+          id: "49B577C3EC35F05C",
+          type: "item",
+          item: "ae2:1k_crafting_storage"
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 5,
+          id: "4ECB99CC14FF71A2"
+        }
+      ]
+    },
+    {
+      id: "4898E8E031076839",
+      title: "Автокрафт кабеля с жидкой резиной",
+      description: ["{gs.q.ec9f2709a43730}"],
+      x: 14.459,
+      y: -3.055,
+      shape: "circle",
+      size: 1.09,
+      dependencies: ["4A649BF3E40FC231", "4AFA0EC9ECEEB554", "4738AF5459EBADE5", "4F28CDFCFCF2116D"],
+      tasks: [
+        {
+          id: "49C72E1FAE619B68",
+          type: "item",
+          item: "gtceu:gold_single_cable",
+          count: 4
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 5,
+          id: "4FC636BA82CACC08"
+        }
+      ]
+    },
+    {
+      id: "4E23D4BFD06C4A8C",
+      title: "Обратка химического реактора",
+      description: ["{gs.q.7337964a3e12c8}"],
+      x: 17.026,
+      y: 4.657,
+      shape: "circle",
+      size: 1.09,
+      dependencies: ["478C9AF84998DB6E", "4D1648FB1240077E"],
+      tasks: [
+        {
+          id: "444540375A342D6A",
+          type: "item",
+          item: "ae2:import_bus",
+          count: 2
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 5,
+          id: "4CCCCECFCC96C0EF"
+        }
+      ]
+    },
+    {
+      id: "477EFD6EDCD911E5",
+      title: "Буфер предметов и жидкостей",
+      description: ["{gs.q.0fcb89b4ad6424}"],
+      x: 19.593,
+      y: 3.838,
+      shape: "circle",
+      size: 1.09,
+      dependencies: ["4E23D4BFD06C4A8C", "469BDB3001DF442B", "463599FF8883FD0D"],
+      tasks: [
+        {
+          id: "4898F4A54A239F95",
+          type: "item",
+          item: "expatternprovider:ingredient_buffer"
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 5,
+          id: "496C31B695872EBC"
+        }
+      ]
+    },
+    {
+      id: "4F4EFD0A11D0CBC9",
+      title: "Раздельные входы сборочной линии",
+      description: ["{gs.q.3be1d872a6a81d}"],
+      x: 22.16,
+      y: 5.773,
+      shape: "circle",
+      size: 1.09,
+      dependencies: ["477EFD6EDCD911E5", "46C4C7D7071FC26F"],
+      tasks: [
+        {
+          id: "427C54CA9B66F568",
+          type: "item",
+          item: "gtceu:ulv_input_bus",
+          count: 8
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 5,
+          id: "4B63CD020FB6E737"
+        }
+      ]
+    },
+    {
+      id: "4B7F1FE56B83A8A8",
+      title: "Автоподача в химическую ванну",
+      description: ["{gs.q.20b6cbd3461990}"],
+      x: 19.593,
+      y: 0.685,
+      shape: "circle",
+      size: 1.09,
+      dependencies: ["4E23D4BFD06C4A8C", "4427DA1CF541EA57"],
+      tasks: [
+        {
+          id: "45398DA1BBE48AF8",
+          type: "item",
+          item: "gtceu:mv_chemical_bath"
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 5,
+          id: "49CDB2E8B81DFB5E"
+        }
+      ]
+    },
+    {
+      id: "4A0DDC16BDD9E5BC",
+      title: "Автокрафт дизеля в химическом реакторе",
+      description: ["{gs.q.3e942904101f3b}"],
+      x: 15.26,
+      y: 4.31,
+      shape: "circle",
+      size: 1.09,
+      dependencies: ["4E23D4BFD06C4A8C", "4833917F67B76DD6"],
+      tasks: [
+        {
+          id: "42D5A5E714431091",
+          type: "item",
+          item: "gtceu:mv_chemical_reactor"
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 5,
+          id: "46C631F21730F675"
+        }
+      ]
+    },
+    {
+      id: "4554261056D7140D",
+      title: "Параллельная сборка",
+      description: ["{gs.q.e2c27564b116af}"],
+      x: 13.779,
+      y: -6.204,
+      shape: "circle",
+      size: 1.09,
+      dependencies: ["4738AF5459EBADE5", "4B3A39A4A264D4F4"],
+      tasks: [
+        {
+          id: "4114FB6C1820D96D",
+          type: "item",
+          item: "ae2:crafting_accelerator"
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 5,
+          id: "414A0EEEE4C52AAF"
+        }
+      ]
+    },
+    {
+      id: "4A8D12A9D68D5CD8",
+      title: "Память хранения 16k",
+      description: ["{gs.q.42b8171f4cb278}"],
+      x: 21.156,
+      y: 3.135,
+      shape: "circle",
+      size: 1.09,
+      dependencies: ["449373F32E750188", "479EC8AB1517ABE0"],
+      tasks: [
+        {
+          id: "4D0A70CC4DEBF4BB",
+          type: "item",
+          item: "ae2:item_storage_cell_16k"
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 5,
+          id: "423648334FECDDB0"
+        }
+      ]
+    },
+    {
+      id: "42C9B9848CC00FA5",
+      title: "Беспроводной терминал ME",
+      description: ["{gs.q.c7dcc46b419810}"],
+      x: 3.838,
+      y: -5.982,
+      shape: "circle",
+      size: 1.09,
+      dependencies: ["43B7A684DF2A922C", "479EC8AB1517ABE0"],
+      tasks: [
+        {
+          id: "44ECB45CBAC0FC5C",
+          type: "item",
+          item: "ae2:wireless_terminal"
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 5,
+          id: "41D094BF61C140D4"
+        }
+      ]
+    },
+    {
+      id: "46203DFC1C374FF2",
+      title: "Передача между секциями",
+      description: ["{gs.q.79b5836c470a45}"],
+      x: 8.543,
+      y: -6.148,
+      shape: "circle",
+      size: 1.09,
+      dependencies: ["43B7A684DF2A922C", "4FAA755065E34D1B", "42E99CE4711A8261"],
+      tasks: [
+        {
+          id: "4B0C7121694580FA",
+          type: "item",
+          item: "ae2:me_p2p_tunnel",
+          count: 2
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 5,
+          id: "49B3C5CB18558551"
+        }
+      ]
+    },
+    {
+      id: "469BDB3001DF442B",
+      title: "Сборка оптического узла",
+      description: ["{gs.q.fec0ffe7e058b3}"],
+      x: 6.758,
+      y: -7.609,
+      shape: "circle",
+      size: 1.09,
+      dependencies: ["479EC8AB1517ABE0", "40358791920A0106", "448B3023048D20B7", "46AD4757BCFCA2CA"],
+      tasks: [
+        {
+          id: "468AA3F39682D627",
+          type: "item",
+          item: "ae2:gregsingularity_me_optical_link",
+          count: 2
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 5,
+          id: "469881C2BD6C8519"
+        }
+      ]
+    },
+    {
+      id: "4EF89A40A3BD476B",
+      title: "Память хранения 64k",
+      description: ["{gs.q.2c02f8d2a20f71}"],
+      x: 16.767,
+      y: -2.304,
+      shape: "circle",
+      size: 1.09,
+      dependencies: ["469BDB3001DF442B", "4A8D12A9D68D5CD8", "4228B850F50E1983"],
+      tasks: [
+        {
+          id: "41F66FACD23507CA",
+          type: "item",
+          item: "ae2:item_storage_cell_64k"
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 5,
+          id: "487AE65F06D6394B"
+        }
+      ]
+    },
+    {
+      id: "4DBC8F1020C2B8A1",
+      title: "Серийная память 256k",
+      description: ["{gs.q.2769a6cd400f95}"],
+      x: 19.253,
+      y: -1.162,
+      shape: "circle",
+      size: 1.55,
+      dependencies: ["4EF89A40A3BD476B", "4EAC8796D98A3CF6"],
+      tasks: [
+        {
+          id: "4FAFD8995753BF0A",
+          type: "item",
+          item: "ae2:item_storage_cell_256k"
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 5,
+          id: "44BCD55DA08CC132"
+        }
+      ]
+    },
+    {
+      id: "4BA73101DBDB3CAA",
+      title: "Квантовый мост EV",
+      description: ["{gs.q.17f40afb79a929}"],
+      x: 11.212,
+      y: -8.84,
+      shape: "circle",
+      size: 0.91,
+      dependencies: ["46203DFC1C374FF2", "469BDB3001DF442B", "4EAC8796D98A3CF6"],
+      tasks: [
+        {
+          id: "436A6287F15B112C",
+          type: "item",
+          item: "ae2:quantum_link",
+          count: 2
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 5,
+          id: "446960BF9DA573AC"
+        }
+      ]
+    },
+    {
+      id: "42CCAD03F3657CDD",
+      title: "Пространственный порт",
+      description: ["{gs.q.da15cc666186cc}"],
+      x: 19.593,
+      y: -5.249,
+      shape: "circle",
+      size: 0.91,
+      optional: true,
+      dependencies: ["4EF89A40A3BD476B", "463599FF8883FD0D"],
+      tasks: [
+        {
+          id: "431AFE784875CD95",
+          type: "item",
+          item: "ae2:spatial_io_port"
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 5,
+          id: "444129A55D493DCE"
+        }
+      ]
+    },
+    {
+      id: "42884314A6CEAE36",
+      title: "Шаблоны на заказы трёх станков",
+      description: ["{gs.q.94b12b4781f305}"],
+      x: 13.779,
+      y: 6.528,
+      shape: "circle",
+      size: 0.91,
+      optional: true,
+      dependencies: ["46510DF60AA86802", "4F28CDFCFCF2116D"],
+      tasks: [
+        {
+          id: "47E1DF33CC9B6000",
+          type: "item",
+          item: "ae2:blank_pattern",
+          count: 12
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 5,
+          id: "46AA820C394B56CC"
+        }
+      ]
+    },
+    {
+      id: "4BFE2AE16FF9167B",
+      title: "Поставщики шаблонов на четыре станка",
+      description: ["{gs.q.becbe1f192aa9c}"],
+      x: 16.819,
+      y: 1.769,
+      shape: "circle",
+      size: 0.91,
+      optional: true,
+      dependencies: ["4AFA0EC9ECEEB554", "48CCA83C2E554367"],
+      tasks: [
+        {
+          id: "4D067CB77B30BDA4",
+          type: "item",
+          item: "ae2:pattern_provider",
+          count: 4
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 5,
+          id: "4D4C676A25B60FAE"
+        }
+      ]
+    },
+    {
+      id: "4AD2DEAEB352E7AC",
+      title: "Молекулярные сборщики на две очереди",
+      description: ["{gs.q.b3ab319b78ca3a}"],
+      x: 15.191,
+      y: 2.539,
+      shape: "circle",
+      size: 0.91,
+      optional: true,
+      dependencies: ["48CCA83C2E554367", "4BFE2AE16FF9167B"],
+      tasks: [
+        {
+          id: "46461826F7B01CB9",
+          type: "item",
+          item: "ae2:molecular_assembler",
+          count: 2
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 5,
+          id: "42425E783701D503"
+        }
+      ]
+    },
+    {
+      id: "40993AF3A6A1AEF4",
+      title: "Умный кабель под контроль каналов",
+      description: ["{gs.q.68c66217f9a6c2}"],
+      x: 8.645,
+      y: 6.494,
+      shape: "circle",
+      size: 0.91,
+      optional: true,
+      dependencies: ["4FAA755065E34D1B", "487E0F1E7FA2E531"],
+      tasks: [
+        {
+          id: "4CE2B336C279511C",
+          type: "item",
+          item: "ae2:fluix_smart_cable",
+          count: 16
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 5,
+          id: "44B94703213FF6B1"
+        }
+      ]
+    },
+    {
+      id: "4B0AF0F405AA92A0",
+      title: "Две точки туннеля между цехами",
+      description: ["{gs.q.5e5445301e1cab}"],
+      x: 11.212,
+      y: -10.589,
+      shape: "circle",
+      size: 0.91,
+      optional: true,
+      dependencies: ["46203DFC1C374FF2", "469BDB3001DF442B"],
+      tasks: [
+        {
+          id: "473BE78477EB7B73",
+          type: "item",
+          item: "ae2:me_p2p_tunnel",
+          count: 2
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 5,
+          id: "4B5784640B580EAA"
+        }
+      ]
+    },
+    {
+      id: "49BDE0C4DE0D6D30",
+      title: "Интерфейсы для буферов автосборки",
+      description: ["{gs.q.a1134a2866c94e}"],
+      x: 13.779,
+      y: -8.255,
+      shape: "circle",
+      size: 0.91,
+      optional: true,
+      dependencies: ["43B7A684DF2A922C", "4AFA0EC9ECEEB554"],
+      tasks: [
+        {
+          id: "4331560DD4B53144",
+          type: "item",
+          item: "ae2:interface",
+          count: 4
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 5,
+          id: "417BC8F49BE6B163"
+        }
+      ]
+    },
+    {
+      id: "4515CF88BCB51C80",
+      title: "Ускорители для двух вычислительных блоков",
+      description: ["{gs.q.6293f96de33041}"],
+      x: 16.472,
+      y: -6.537,
+      shape: "circle",
+      size: 0.91,
+      optional: true,
+      dependencies: ["4554261056D7140D", "4738AF5459EBADE5"],
+      tasks: [
+        {
+          id: "47B7CFE627A3EAEE",
+          type: "item",
+          item: "ae2:crafting_accelerator",
+          count: 4
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 5,
+          id: "4A313420D6126D69"
+        }
+      ]
+    },
+    {
+      id: "469351F4B0A0A347",
+      title: "Память 1k для очередей автосборки",
+      description: ["{gs.q.8edf1f86fb8bd4}"],
+      x: 19.133,
+      y: -7.228,
+      shape: "circle",
+      size: 0.91,
+      optional: true,
+      dependencies: ["4738AF5459EBADE5", "4515CF88BCB51C80"],
+      tasks: [
+        {
+          id: "42673CE8DDB98A06",
+          type: "item",
+          item: "ae2:1k_crafting_storage",
+          count: 4
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 5,
+          id: "4F56F578B7279D31"
+        }
+      ]
+    },
+    {
+      id: "466B51AC197347A6",
+      title: "Ячейки 16k для материалов разных цехов",
+      description: ["{gs.q.8e0a24348d5fa9}"],
+      x: 19.593,
+      y: 2.243,
+      shape: "circle",
+      size: 0.91,
+      optional: true,
+      dependencies: ["4A8D12A9D68D5CD8", "4EF89A40A3BD476B"],
+      tasks: [
+        {
+          id: "482F9AB91525EA45",
+          type: "item",
+          item: "ae2:item_storage_cell_16k",
+          count: 4
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 5,
+          id: "4E64A1EAAF898BE2"
+        }
+      ]
+    },
+    {
+      id: "4F4187512DF831C2",
+      title: "Терминалы для двух операторов ME",
+      description: ["{gs.q.42bf6b89008cbc}"],
+      x: 11.212,
+      y: 5.774,
+      shape: "circle",
+      size: 0.91,
+      optional: true,
+      dependencies: ["42C9B9848CC00FA5", "40993AF3A6A1AEF4"],
+      tasks: [
+        {
+          id: "40355A8B04B95EE1",
+          type: "item",
+          item: "ae2:wireless_terminal",
+          count: 2
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 5,
+          id: "48B153810E142E03"
+        }
+      ]
+    },
+    {
+      id: "4F1B63FC2EDF8826",
+      title: "Детали оптической связи между цехами",
+      description: ["{gs.q.a940cc0523fb80}"],
+      x: 13.779,
+      y: -11.457,
+      shape: "circle",
+      size: 0.91,
+      optional: true,
+      dependencies: ["469BDB3001DF442B", "4BA73101DBDB3CAA"],
+      tasks: [
+        {
+          id: "4F00F207B7F26153",
+          type: "item",
+          item: "ae2:gregsingularity_me_optical_link",
+          count: 4
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 5,
+          id: "4C040976E39D19C4"
+        }
+      ]
+    },
+    {
+      id: "478C9AF84998DB6E",
+      title: "Первый комплект подачи в станок",
+      description: ["{gs.q.6ac839b8a88169}"],
+      x: 14.398,
+      y: -0.172,
+      shape: "circle",
+      size: 1.09,
+      dependencies: ["4AFA0EC9ECEEB554", "4F28CDFCFCF2116D", "4738AF5459EBADE5", "4A649BF3E40FC231", "4775A71BF050B5DD"],
+      tasks: [
+        {
+          id: "4152CB34A943C268",
+          type: "item",
+          item: "ae2:pattern_provider"
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 5,
+          id: "417099CA944D6D08"
+        }
+      ]
+    },
+    {
+      id: "401F8CE8AD17D6DA",
+      title: "Два пакета по заказу ME",
+      description: ["{gs.q.8bc886f65f7629}"],
+      x: 13.555,
+      y: -1.763,
+      shape: "circle",
+      size: 1.09,
+      dependencies: ["478C9AF84998DB6E", "42AEEF0FB1A255A6"],
+      tasks: [
+        {
+          id: "49DDB50464A267B4",
+          type: "item",
+          item: "gtceu:gregsingularity_mv_impregnated_insulation",
+          count: 2
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 5,
+          id: "4208D9FFD0DD39F5"
+        }
+      ]
+    },
+    {
+      id: "4A0547CA0BA1BD53",
+      title: "Отбор с жидкостной ячейки",
+      description: ["{gs.q.ed809baeea7724}"],
+      x: 12.727,
+      y: 0.497,
+      shape: "circle",
+      size: 0.91,
+      optional: true,
+      dependencies: ["478C9AF84998DB6E", "4D1648FB1240077E"],
+      tasks: [
+        {
+          id: "49AA4F68BDB98C58",
+          type: "fluid",
+          fluid: "kubejs:washed_crude",
+          amount: 150
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 5,
+          id: "4C7BFE28988ABDAD"
+        }
+      ]
+    },
+    {
+      id: "46A0BA5C9F9403FE",
+      title: "Разводка четырёх фракций",
+      description: ["{gs.q.3c4657c1f4b0fd}"],
+      x: 17.026,
+      y: -0.167,
+      shape: "circle",
+      size: 0.91,
+      optional: true,
+      dependencies: ["478C9AF84998DB6E", "46774BC4467052FE", "4FD9F70C47B7817A"],
+      tasks: [
+        {
+          id: "41BF281BC8060EC6",
+          type: "item",
+          item: "ae2:import_bus",
+          count: 4
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 5,
+          id: "44F7DBDFF018FEE5"
+        }
+      ]
+    },
+    {
+      id: "4E999028A3BBA0BC",
+      title: "Схема в шаблоне",
+      description: ["{gs.q.7f37514cc4bbd8}"],
+      x: 9.902,
+      y: -2.338,
+      shape: "circle",
+      size: 1,
+      optional: true,
+      dependencies: ["4AFA0EC9ECEEB554"],
+      tasks: [
+        {
+          type: "item",
+          item: "pccard:card_programmed_circuit",
+          count: 1,
+          id: "40F7A78400A7B81D"
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 5,
+          id: "47EE56612F16B880"
+        }
+      ]
+    },
+    {
+      id: "4123AA4C54C188BF",
+      title: "Дерево автокрафта",
+      description: ["{gs.q.0e016105f74e50}"],
+      x: 10.441,
+      y: -0.439,
+      shape: "circle",
+      size: 1,
+      optional: true,
+      dependencies: ["4AFA0EC9ECEEB554", "4E999028A3BBA0BC"],
+      tasks: [
+        {
+          type: "checkmark",
+          id: "45068848B7644DDD"
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 5,
+          id: "49C2D1BBB10B5385"
+        }
+      ]
+    },
+    {
+      id: "4BE6A4256C6BAAE1",
+      title: "Трассировка ME-сети",
+      description: ["{gs.q.2a105e54078a83}"],
+      x: -3.392,
+      y: -0.646,
+      shape: "circle",
+      size: 1,
+      optional: true,
+      dependencies: ["4E90415D073AF69D"],
+      tasks: [
+        {
+          type: "item",
+          item: "ae2netanalyser:network_analyser",
+          count: 1,
+          id: "4537B5F86AAEB844"
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 5,
+          id: "4FC0A0EA76B898BB"
+        }
+      ]
+    },
+    {
+      id: "4BE3E0C88E7383EF",
+      title: "Съёмный фильтр терминала",
+      description: ["{gs.q.0cbf0677545db5}"],
+      x: -3.031,
+      y: -2.256,
+      shape: "circle",
+      size: 1,
+      optional: true,
+      dependencies: ["4BE6A4256C6BAAE1"],
+      tasks: [
+        {
+          type: "item",
+          item: "ae2_toggleable_view_cell:toggleable_view_cell",
+          count: 1,
+          id: "42D220ABE01BBFCA"
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 5,
+          id: "4CA7627016F64F78"
+        }
+      ]
+    },
+    {
+      id: "47CC2FA81DA0C0C4",
+      title: "Подача шаблонов по P2P",
+      description: ["{gs.q.454d0173e01667}"],
+      x: 9.886,
+      y: -5.187,
+      shape: "circle",
+      size: 1,
+      optional: true,
+      dependencies: ["4AFA0EC9ECEEB554", "48F119B2DE41A2F7"],
+      tasks: [
+        {
+          type: "item",
+          item: "mae2:pattern_p2p_tunnel",
+          count: 1,
+          id: "4B614B1AE89CEC65"
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 5,
+          id: "49E671A5EF82A0E9"
+        }
+      ]
+    },
+    {
+      id: "4EBB88C9B9FB1B03",
+      title: "Несколько выходов шаблонов",
+      description: ["{gs.q.215575be818bc6}"],
+      x: 11.229,
+      y: -6.146,
+      shape: "circle",
+      size: 1,
+      optional: true,
+      dependencies: ["47CC2FA81DA0C0C4", "44FDAF8E36B87398"],
+      tasks: [
+        {
+          type: "item",
+          item: "mae2:pattern_multi_p2p_tunnel",
+          count: 1,
+          id: "4A1E39F869241CEE"
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 5,
+          id: "4274540380750A74"
+        }
+      ]
+    },
+    {
+      id: "4F98A34031104945",
+      title: "EU по туннелю ME",
+      description: ["{gs.q.a2b59d0998f0a3}"],
+      x: 10.368,
+      y: -7.334,
+      shape: "circle",
+      size: 1,
+      optional: true,
+      dependencies: ["47CC2FA81DA0C0C4", "44FDAF8E36B87398"],
+      tasks: [
+        {
+          type: "item",
+          item: "mae2:eu_p2p_tunnel",
+          count: 1,
+          id: "4987A4D826222392"
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 5,
+          id: "4A133A3D859ED798"
+        }
+      ]
+    },
+    {
+      id: "48ED8F438BEED558",
+      title: "Распределение EU по цеху",
+      description: ["{gs.q.cc50d308e7452e}"],
+      x: 12.018,
+      y: -7.334,
+      shape: "circle",
+      size: 1,
+      optional: true,
+      dependencies: ["4F98A34031104945", "42AE85824A8C66BB"],
+      tasks: [
+        {
+          type: "item",
+          item: "mae2:eu_multi_p2p_tunnel",
+          count: 1,
+          id: "475E8FCC8E6ABAAC"
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 5,
+          id: "4C53BAD09B4ED7E6"
+        }
+      ]
+    },
+    {
+      id: "4B49080E54249340",
+      title: "Импорт через переносной терминал",
+      description: ["{gs.q.c85df310cc0152}"],
+      x: -4.225,
+      y: -2.07,
+      shape: "circle",
+      size: 1,
+      optional: true,
+      dependencies: ["4BE6A4256C6BAAE1", "44FDAF8E36B87398"],
+      tasks: [
+        {
+          type: "item",
+          item: "ae2insertexportcard:insert_card",
+          count: 1,
+          id: "4F7571FD30E7DD79"
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 5,
+          id: "4B8331B0FD78AF17"
+        }
+      ]
+    },
+    {
+      id: "4E6099011A6685F4",
+      title: "Экспорт через переносной терминал",
+      description: ["{gs.q.144200761e3d47}"],
+      x: -0.706,
+      y: -2.563,
+      shape: "circle",
+      size: 1,
+      optional: true,
+      dependencies: ["4BE6A4256C6BAAE1", "44FDAF8E36B87398"],
+      tasks: [
+        {
+          type: "item",
+          item: "ae2insertexportcard:export_card",
+          count: 1,
+          id: "408F03DBFD94B83B"
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 5,
+          id: "45A44BB30507E368"
+        }
+      ]
+    },
+    {
+      id: "48C6F6072E85EF9D",
+      title: "Шаблоны из любой точки цеха",
+      description: ["{gs.q.8c4af379d9f91d}"],
+      x: 8.498,
+      y: -2.813,
+      shape: "circle",
+      size: 1,
+      optional: true,
+      dependencies: ["47CC2FA81DA0C0C4"],
+      tasks: [
+        {
+          type: "item",
+          item: "ae2wtlib:wireless_pattern_encoding_terminal",
+          count: 1,
+          id: "44F6E0413B3E914C"
+        },
+        {
+          type: "item",
+          item: "ae2wtlib:wireless_pattern_access_terminal",
+          count: 1,
+          id: "48C6FB98E4692D83"
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 6,
+          id: "44916420DCD4C7C0"
+        }
+      ]
+    },
+    {
+      id: "43C006E20C733ADE",
+      title: "Связь переносного терминала с базой",
+      description: ["{gs.q.d78b5212f5f6cc}"],
+      x: 9.841,
+      y: -3.772,
+      shape: "circle",
+      size: 1,
+      optional: true,
+      dependencies: ["48C6F6072E85EF9D", "406E1E495AE0CFC9"],
+      tasks: [
+        {
+          type: "item",
+          item: "ae2wtlib:quantum_bridge_card",
+          count: 1,
+          id: "4BEC690C6D2D2933"
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 5,
+          id: "44DAFAD38CA3108B"
+        }
+      ]
+    },
+    {
+      id: "4F34044945C1E9F7",
+      title: "Процессор для больших дисков",
+      description: ["{gs.q.38e40fc63c10f1}"],
+      x: 8.498,
+      y: -7.561,
+      shape: "circle",
+      size: 1,
+      optional: true,
+      dependencies: ["47CC2FA81DA0C0C4", "46395063E62F3D99"],
+      tasks: [
+        {
+          type: "item",
+          item: "megacells:accumulation_processor",
+          count: 1,
+          id: "4EA44B0AB2914EED"
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 5,
+          id: "4A58142D463D323E"
+        }
+      ]
+    },
+    {
+      id: "4A8FA4DCFAC00EA5",
+      title: "Компонент диска 1M",
+      description: ["{gs.q.1715a3830e7a21}"],
+      x: 9.841,
+      y: -8.52,
+      shape: "circle",
+      size: 1,
+      optional: true,
+      dependencies: ["4F34044945C1E9F7", "46395063E62F3D99"],
+      tasks: [
+        {
+          type: "item",
+          item: "megacells:cell_component_1m",
+          count: 1,
+          id: "440A7495F8A21A3D"
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 5,
+          id: "4BA421B5614E22F6"
+        }
+      ]
+    },
+    {
+      id: "4236B75180375BA8",
+      title: "Компонент диска 4M",
+      description: ["{gs.q.1715a3830e7a21}"],
+      x: 9.008,
+      y: -9.944,
+      shape: "circle",
+      size: 1,
+      optional: true,
+      dependencies: ["4A8FA4DCFAC00EA5", "46395063E62F3D99"],
+      tasks: [
+        {
+          type: "item",
+          item: "megacells:cell_component_4m",
+          count: 1,
+          id: "4113BC6CA65A81A4"
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 5,
+          id: "40110BB4E95B7FC0"
+        }
+      ]
+    },
+    {
+      id: "48AA202558420F3A",
+      title: "Компонент диска 16M",
+      description: ["{gs.q.1715a3830e7a21}"],
+      x: 9.369,
+      y: -11.554,
+      shape: "circle",
+      size: 1,
+      optional: true,
+      dependencies: ["4236B75180375BA8", "406E1E495AE0CFC9"],
+      tasks: [
+        {
+          type: "item",
+          item: "megacells:cell_component_16m",
+          count: 1,
+          id: "463956AC39140D98"
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 5,
+          id: "48B7F3A8E0B4AE6E"
+        }
+      ]
+    },
+    {
+      id: "4EC41A30FCD607BB",
+      title: "Компонент диска 64M",
+      description: ["{gs.q.1715a3830e7a21}"],
+      x: 10.712,
+      y: -12.513,
+      shape: "circle",
+      size: 1,
+      optional: true,
+      dependencies: ["48AA202558420F3A", "406E1E495AE0CFC9"],
+      tasks: [
+        {
+          type: "item",
+          item: "megacells:cell_component_64m",
+          count: 1,
+          id: "4C96978E7B5B878A"
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 5,
+          id: "4BD7DD562CAF56C4"
+        }
+      ]
+    },
+    {
+      id: "425EC4359C074485",
+      title: "Компонент диска 256M",
+      description: ["{gs.q.1715a3830e7a21}"],
+      x: 12.055,
+      y: -13.472,
+      shape: "circle",
+      size: 1,
+      optional: true,
+      dependencies: ["4EC41A30FCD607BB", "4D9382825568E821"],
+      tasks: [
+        {
+          type: "item",
+          item: "megacells:cell_component_256m",
+          count: 1,
+          id: "4200F304FD33808A"
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 5,
+          id: "4B8899064BF97E34"
+        }
+      ]
+    },
+    {
+      id: "43AFB054D0AC7939",
+      title: "Диск под массовое сырьё",
+      description: ["{gs.q.2b55826e29c78c}"],
+      x: 13.398,
+      y: -14.431,
+      shape: "circle",
+      size: 1,
+      optional: true,
+      dependencies: ["425EC4359C074485", "406E1E495AE0CFC9"],
+      tasks: [
+        {
+          type: "item",
+          item: "megacells:bulk_cell_component",
+          count: 1,
+          id: "4AA4E110C85E5A8C"
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 5,
+          id: "4A9A186E7FDFA334"
+        }
+      ]
+    },
+    {
+      id: "4C9494CCECE6EAA2",
+      title: "Сопроцессор ME ×4",
+      description: ["{gs.q.b33e52a64bfaa1}"],
+      x: 7.665,
+      y: -8.985,
+      shape: "circle",
+      size: 1,
+      optional: true,
+      dependencies: ["47CC2FA81DA0C0C4", "41FB2523B261274D"],
+      tasks: [
+        {
+          type: "item",
+          item: "mae2:4x_crafting_accelerator",
+          count: 1,
+          id: "40704CC25C7FAA66"
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 5,
+          id: "4495B7FAEA58C688"
+        }
+      ]
+    },
+    {
+      id: "4DB1F123F0F401AE",
+      title: "Сопроцессор ME ×16",
+      description: ["{gs.q.c8293d8efca97f}"],
+      x: 6.832,
+      y: -10.409,
+      shape: "circle",
+      size: 1,
+      optional: true,
+      dependencies: ["4C9494CCECE6EAA2", "44FDAF8E36B87398"],
+      tasks: [
+        {
+          type: "item",
+          item: "mae2:16x_crafting_accelerator",
+          count: 1,
+          id: "4702943A7A01EE0D"
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 5,
+          id: "4E5E9C559D394629"
+        }
+      ]
+    },
+    {
+      id: "4D72A584D76A31C7",
+      title: "Сопроцессор ME ×64",
+      description: ["{gs.q.10902588a50edf}"],
+      x: 8.175,
+      y: -11.368,
+      shape: "circle",
+      size: 1,
+      optional: true,
+      dependencies: ["4DB1F123F0F401AE", "4D8B18D88F28756F"],
+      tasks: [
+        {
+          type: "item",
+          item: "mae2:64x_crafting_accelerator",
+          count: 1,
+          id: "45245897BB6A8D83"
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 5,
+          id: "41D055A11CB1EDBF"
+        }
+      ]
+    },
+    {
+      id: "47657259A29AF86D",
+      title: "Сопроцессор ME ×256",
+      description: ["{gs.q.0669043e5ab33d}"],
+      x: 8.536,
+      y: -12.978,
+      shape: "circle",
+      size: 1,
+      optional: true,
+      dependencies: ["4D72A584D76A31C7", "4EAE2F8FCD194ECC"],
+      tasks: [
+        {
+          type: "item",
+          item: "mae2:256x_crafting_accelerator",
+          count: 1,
+          id: "472AB1CC7B83770A"
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 5,
+          id: "4311D7290FCE02C5"
+        }
+      ]
+    },
+    {
+      id: "4DBB89B2AF63B3D4",
+      title: "Предметный P2P на несколько линий",
+      description: ["{gs.q.42b916d6b46ad6}"],
+      x: 15.258,
+      y: -9.022,
+      shape: "circle",
+      size: 1,
+      optional: true,
+      dependencies: ["47CC2FA81DA0C0C4"],
+      tasks: [
+        {
+          type: "item",
+          item: "mae2:item_multi_p2p_tunnel",
+          count: 1,
+          id: "45B26B9CA63E3DE0"
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 5,
+          id: "4D738314A4922A6B"
+        }
+      ]
+    },
+    {
+      id: "41130A958BFA875B",
+      title: "Жидкостный P2P с раздельной обраткой",
+      description: ["{gs.q.08b7c9783ae70b}"],
+      x: 11.331,
+      y: 1.253,
+      shape: "circle",
+      size: 1,
+      optional: true,
+      dependencies: ["47CC2FA81DA0C0C4"],
+      tasks: [
+        {
+          type: "item",
+          item: "mae2:fluid_multi_p2p_tunnel",
+          count: 1,
+          id: "49EF3B3808C34BD5"
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 5,
+          id: "4593EE9A0664A243"
+        }
+      ]
+    },
+    {
+      id: "452B7FD8B1B6785F",
+      title: "FE для вспомогательного цеха",
+      description: ["{gs.q.db908eadd06dc2}"],
+      x: 5.999,
+      y: -11.834,
+      shape: "circle",
+      size: 1,
+      optional: true,
+      dependencies: ["47CC2FA81DA0C0C4"],
+      tasks: [
+        {
+          type: "item",
+          item: "mae2:fe_multi_p2p_tunnel",
+          count: 1,
+          id: "4DE781BCCED47C12"
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 5,
+          id: "42B9A0978AEB1DC0"
+        }
+      ]
+    },
+    {
+      id: "499F332B26B8ADCB",
+      title: "Разрешение пуска по P2P",
+      description: ["{gs.q.aa569e365e3f48}"],
+      x: 2.186,
+      y: -5.187,
+      shape: "circle",
+      size: 1,
+      optional: true,
+      dependencies: ["47CC2FA81DA0C0C4"],
+      tasks: [
+        {
+          type: "item",
+          item: "mae2:redstone_multi_p2p_tunnel",
+          count: 1,
+          id: "428B4F7C8F830DCF"
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 5,
+          id: "4D5872D2F84DB0AD"
+        }
+      ]
+    },
+    {
+      id: "42CD00781A6927BF",
+      title: "Поставщик для нескольких станков EV",
+      description: ["{gs.q.e7b5c90d1d5b0a}"],
+      x: 9.069,
+      y: -0.914,
+      shape: "circle",
+      size: 1,
+      optional: true,
+      dependencies: ["4E999028A3BBA0BC", "44FDAF8E36B87398"],
+      tasks: [
+        {
+          type: "item",
+          item: "expatternprovider:ex_pattern_provider",
+          count: 1,
+          id: "44E6284EABF62164"
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 5,
+          id: "4E5EC10FEA7A8408"
+        }
+      ]
+    },
+    {
+      id: "4A937B9A2C0C5AA2",
+      title: "Расширенный буфер ME",
+      description: ["{gs.q.98592f59c5f4e5}"],
+      x: 10.153,
+      y: 3.916,
+      shape: "circle",
+      size: 1,
+      optional: true,
+      dependencies: ["42CD00781A6927BF"],
+      tasks: [
+        {
+          type: "item",
+          item: "expatternprovider:ex_interface",
+          count: 1,
+          id: "49A6F51AE35506D8"
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 5,
+          id: "4D6C1B77D62993B5"
+        }
+      ]
+    },
+    {
+      id: "4CD31B5725AFC2D6",
+      title: "Интерфейс массовой подачи IV",
+      description: ["{gs.q.6d585f171dda09}"],
+      x: 11.803,
+      y: 3.916,
+      shape: "circle",
+      size: 1,
+      optional: true,
+      dependencies: ["4A937B9A2C0C5AA2", "4B2F01C443C485F4"],
+      tasks: [
+        {
+          type: "item",
+          item: "expatternprovider:oversize_interface",
+          count: 1,
+          id: "4FADE64E6FF42B12"
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 5,
+          id: "464EDA48DEE90D6E"
+        }
+      ]
+    },
+    {
+      id: "4EA2DC5F89C0F710",
+      title: "Магистральный поставщик MEGA",
+      description: ["{gs.q.52665ab9fc4d77}"],
+      x: 5.459,
+      y: 5.258,
+      shape: "circle",
+      size: 1,
+      optional: true,
+      dependencies: ["42CD00781A6927BF", "4F34044945C1E9F7"],
+      tasks: [
+        {
+          type: "item",
+          item: "megacells:mega_pattern_provider",
+          count: 1,
+          id: "4EA9142162920936"
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 5,
+          id: "4E4A04E1EDD92708"
+        }
+      ]
+    },
+    {
+      id: "42FC432B372AA6C3",
+      title: "Переносной терминал экспедиции",
+      description: ["{gs.q.2cb80ee96317b8}"],
+      x: 7.387,
+      y: -4.712,
+      shape: "circle",
+      size: 1,
+      optional: true,
+      dependencies: ["48C6F6072E85EF9D", "44FDAF8E36B87398"],
+      tasks: [
+        {
+          type: "item",
+          item: "ae2wtlib:wireless_universal_terminal",
+          count: 1,
+          id: "44AFA1631651277B"
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 5,
+          id: "4BC142CFD5E82811"
+        }
+      ]
+    },
+    {
+      id: "47E10B303A56BBE6",
+      title: "Магнит для работы у рудной линии",
+      description: ["{gs.q.3db57217508b02}"],
+      x: 5.459,
+      y: -7.086,
+      shape: "circle",
+      size: 1,
+      optional: true,
+      dependencies: ["42CD00781A6927BF", "44FDAF8E36B87398"],
+      tasks: [
+        {
+          type: "item",
+          item: "ae2wtlib:magnet_card",
+          count: 1,
+          id: "4B9D6B33A34C5F1B"
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 5,
+          id: "447407AA59305C19"
+        }
+      ]
+    },
+    {
+      id: "4CB2DD271F4BF215",
+      title: "Испытание ME на орбитальном складе",
+      description: ["{gs.q.7f7d47bf70c547}"],
+      x: 12.527,
+      y: -5.689,
+      shape: "circle",
+      size: 1,
+      optional: true,
+      dependencies: ["43C006E20C733ADE", "47657259A29AF86D"],
+      tasks: [
+        {
+          type: "checkmark",
+          id: "4D649A39F3A9058D"
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 5,
+          id: "41E52748995AFD81"
+        }
+      ]
+    },
+    {
+      id: "472CAB73E7BD1425",
+      title: "Два адреса для шаблонов",
+      description: ["{gs.q.15b9f58d6b629a}"],
+      x: 16.6,
+      y: -9.981,
+      shape: "circle",
+      size: 1,
+      optional: true,
+      dependencies: ["47CC2FA81DA0C0C4", "44FDAF8E36B87398"],
+      tasks: [
+        {
+          type: "item",
+          item: "mae2:pattern_multi_p2p_tunnel",
+          count: 1,
+          id: "458E3868A1CFB25F"
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 5,
+          id: "45D298D0CD79726C"
+        }
+      ]
+    },
+    {
+      id: "43FD65DE4D8465C4",
+      title: "Резерв ключей сети",
+      description: ["{gs.q.03179169d07084}"],
+      x: 17.943,
+      y: -9.022,
+      shape: "circle",
+      size: 1,
+      optional: true,
+      dependencies: ["472CAB73E7BD1425"],
+      tasks: [
+        {
+          type: "item",
+          item: "ae2:memory_card",
+          count: 2,
+          id: "46A337993FB65885"
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 5,
+          id: "443705C2DB595148"
+        }
+      ]
+    },
+    {
+      id: "4E8C719B5D2C5FDB",
+      title: "Магистраль EU по P2P",
+      description: ["{gs.q.bdd59d14cfe117}"],
+      x: 19.286,
+      y: -9.981,
+      shape: "circle",
+      size: 1,
+      optional: true,
+      dependencies: ["43FD65DE4D8465C4", "4B2F01C443C485F4"],
+      tasks: [
+        {
+          type: "item",
+          item: "mae2:eu_multi_p2p_tunnel",
+          count: 1,
+          id: "48DB2D7E872BBB37"
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 5,
+          id: "46FFCCEF6437CCC1"
+        }
+      ]
+    },
+    {
+      id: "457B0B238A566046",
+      title: "Интерфейс скрытой установки",
+      description: ["{gs.q.e4a2f094e84d16}"],
+      x: 12.391,
+      y: 5.514,
+      shape: "circle",
+      size: 1,
+      optional: true,
+      dependencies: ["4A937B9A2C0C5AA2"],
+      tasks: [
+        {
+          type: "item",
+          item: "expatternprovider:ex_interface_part",
+          count: 1,
+          id: "42F795900D830C28"
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 5,
+          id: "43E3C8DE20B12923"
+        }
+      ]
+    },
+    {
+      id: "48C4849F2E35F7EC",
+      title: "Тонкий поставщик шаблонов",
+      description: ["{gs.q.43a3e569c892bd}"],
+      x: 13.734,
+      y: 4.555,
+      shape: "circle",
+      size: 1,
+      optional: true,
+      dependencies: ["457B0B238A566046"],
+      tasks: [
+        {
+          type: "item",
+          item: "expatternprovider:ex_pattern_provider_part",
+          count: 1,
+          id: "4777E808DE923637"
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 5,
+          id: "413C68320D9D4E69"
+        }
+      ]
+    },
+    {
+      id: "4599EA6A0019F715",
+      title: "Массовый интерфейс на стене",
+      description: ["{gs.q.780adb4d95b102}"],
+      x: 15.525,
+      y: 5.833,
+      shape: "circle",
+      size: 1,
+      optional: true,
+      dependencies: ["48C4849F2E35F7EC", "4CD31B5725AFC2D6"],
+      tasks: [
+        {
+          type: "item",
+          item: "expatternprovider:oversize_interface_part",
+          count: 1,
+          id: "47AF4D0874C79ACB"
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 5,
+          id: "4B3F2AEBF140087C"
+        }
+      ]
+    },
+    {
+      id: "40D020B1E22CED03",
+      title: "Сменный пресс накопителя",
+      description: ["{gs.q.1ebbead7bd8537}"],
+      x: 4.098,
+      y: -7.561,
+      shape: "circle",
+      size: 1,
+      optional: true,
+      dependencies: ["4F34044945C1E9F7"],
+      tasks: [
+        {
+          type: "item",
+          item: "megacells:accumulation_processor_press",
+          count: 2,
+          id: "469505F2ACB74D2E"
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 5,
+          id: "42C348BEFD10E9B4"
+        }
+      ]
+    },
+    {
+      id: "4F68B252A293A63E",
+      title: "Печатные заготовки для накопителей",
+      description: ["{gs.q.507afd1a62c01d}"],
+      x: 5.441,
+      y: -8.52,
+      shape: "circle",
+      size: 1,
+      optional: true,
+      dependencies: ["40D020B1E22CED03"],
+      tasks: [
+        {
+          type: "item",
+          item: "megacells:printed_accumulation_processor",
+          count: 4,
+          id: "4354364E40F0A906"
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 5,
+          id: "4F4CEBD1CB4C10C0"
+        }
+      ]
+    },
+    {
+      id: "485940195C6E6FB9",
+      title: "Корпуса ячеек двух контуров",
+      description: ["{gs.q.e7dcc52ca3c5c3}"],
+      x: 4.608,
+      y: -9.944,
+      shape: "circle",
+      size: 1,
+      optional: true,
+      dependencies: ["4F68B252A293A63E"],
+      tasks: [
+        {
+          type: "item",
+          item: "megacells:mega_item_cell_housing",
+          count: 1,
+          id: "4C639E4913EFE233"
+        },
+        {
+          type: "item",
+          item: "megacells:mega_fluid_cell_housing",
+          count: 1,
+          id: "41B82FF65F02840F"
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 6,
+          id: "40514AC0A8574997"
+        }
+      ]
+    },
+    {
+      id: "4187DEF66657B7DB",
+      title: "Предметный накопитель 1M",
+      description: ["{gs.q.edd36f03cdb7cb}"],
+      x: 12.527,
+      y: -10.437,
+      shape: "circle",
+      size: 1,
+      optional: true,
+      dependencies: ["4F34044945C1E9F7", "4EAE2F8FCD194ECC"],
+      tasks: [
+        {
+          type: "item",
+          item: "megacells:item_storage_cell_1m",
+          count: 1,
+          id: "4DCDC92093C5F415"
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 5,
+          id: "437B8B36A977D27A"
+        }
+      ]
+    },
+    {
+      id: "4FE93A2EA19311D8",
+      title: "Жидкостный накопитель 1M",
+      description: ["{gs.q.b244a91505dcd2}"],
+      x: 13.87,
+      y: -9.478,
+      shape: "circle",
+      size: 1,
+      optional: true,
+      dependencies: ["4187DEF66657B7DB"],
+      tasks: [
+        {
+          type: "item",
+          item: "megacells:fluid_storage_cell_1m",
+          count: 1,
+          id: "4A476A02F4A4A801"
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 5,
+          id: "409780008132C4B0"
+        }
+      ]
+    },
+    {
+      id: "415FD76118446039",
+      title: "Память автосборки 1M",
+      description: ["{gs.q.c6b3b55ca6714f}"],
+      x: 15.277,
+      y: -10.437,
+      shape: "circle",
+      size: 1,
+      optional: true,
+      dependencies: ["4187DEF66657B7DB"],
+      tasks: [
+        {
+          type: "item",
+          item: "megacells:1m_crafting_storage",
+          count: 1,
+          id: "47D0A99929CC054B"
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 5,
+          id: "4D07CB1D1FA48B3F"
+        }
+      ]
+    },
+    {
+      id: "47C4FC7F6350B983",
+      title: "Предметный накопитель 4M",
+      description: ["{gs.q.edd36f03cdb7cb}"],
+      x: 12.482,
+      y: -11.852,
+      shape: "circle",
+      size: 1,
+      optional: true,
+      dependencies: ["4FE93A2EA19311D8", "4EAE2F8FCD194ECC"],
+      tasks: [
+        {
+          type: "item",
+          item: "megacells:item_storage_cell_4m",
+          count: 1,
+          id: "41DB07504EFC7C30"
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 5,
+          id: "4663D74D64AC577D"
+        }
+      ]
+    },
+    {
+      id: "4181C73BCDDA23C2",
+      title: "Жидкостный накопитель 4M",
+      description: ["{gs.q.b244a91505dcd2}"],
+      x: 13.825,
+      y: -12.811,
+      shape: "circle",
+      size: 1,
+      optional: true,
+      dependencies: ["47C4FC7F6350B983"],
+      tasks: [
+        {
+          type: "item",
+          item: "megacells:fluid_storage_cell_4m",
+          count: 1,
+          id: "45E12F7B3C9A424E"
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 5,
+          id: "43D70AFB6F4A6CF6"
+        }
+      ]
+    },
+    {
+      id: "40DA38F5B7F8D676",
+      title: "Память автосборки 4M",
+      description: ["{gs.q.c6b3b55ca6714f}"],
+      x: 15.232,
+      y: -11.852,
+      shape: "circle",
+      size: 1,
+      optional: true,
+      dependencies: ["47C4FC7F6350B983"],
+      tasks: [
+        {
+          type: "item",
+          item: "megacells:4m_crafting_storage",
+          count: 1,
+          id: "4CEEC31964CE6396"
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 5,
+          id: "4A82BAFA4684AB78"
+        }
+      ]
+    },
+    {
+      id: "4CC12C9C7AE56166",
+      title: "Предметный накопитель 16M",
+      description: ["{gs.q.edd36f03cdb7cb}"],
+      x: 15.168,
+      y: -13.77,
+      shape: "circle",
+      size: 1,
+      optional: true,
+      dependencies: ["4181C73BCDDA23C2", "44A47F5247143D12"],
+      tasks: [
+        {
+          type: "item",
+          item: "megacells:item_storage_cell_16m",
+          count: 1,
+          id: "41FC47E98E8AF80D"
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 5,
+          id: "46D2A6BCA40FCACE"
+        }
+      ]
+    },
+    {
+      id: "43E5688AC8015E09",
+      title: "Жидкостный накопитель 16M",
+      description: ["{gs.q.b244a91505dcd2}"],
+      x: 16.511,
+      y: -12.811,
+      shape: "circle",
+      size: 1,
+      optional: true,
+      dependencies: ["4CC12C9C7AE56166"],
+      tasks: [
+        {
+          type: "item",
+          item: "megacells:fluid_storage_cell_16m",
+          count: 1,
+          id: "44AAEFD64678D56A"
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 5,
+          id: "417637BD5E060363"
+        }
+      ]
+    },
+    {
+      id: "4A8937EF5CA29D6D",
+      title: "Память автосборки 16M",
+      description: ["{gs.q.c6b3b55ca6714f}"],
+      x: 16.511,
+      y: -14.729,
+      shape: "circle",
+      size: 1,
+      optional: true,
+      dependencies: ["4CC12C9C7AE56166"],
+      tasks: [
+        {
+          type: "item",
+          item: "megacells:16m_crafting_storage",
+          count: 1,
+          id: "4379898C687AB4CD"
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 5,
+          id: "4AC4FD4DCF97B983"
+        }
+      ]
+    },
+    {
+      id: "48499A2FC8B99D0D",
+      title: "Предметный накопитель 64M",
+      description: ["{gs.q.edd36f03cdb7cb}"],
+      x: 17.854,
+      y: -11.852,
+      shape: "circle",
+      size: 1,
+      optional: true,
+      dependencies: ["43E5688AC8015E09", "44A47F5247143D12"],
+      tasks: [
+        {
+          type: "item",
+          item: "megacells:item_storage_cell_64m",
+          count: 1,
+          id: "4BB6F0C090924F67"
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 5,
+          id: "43AAEBC6A64DE493"
+        }
+      ]
+    },
+    {
+      id: "4C91D52F1C6DCFB4",
+      title: "Жидкостный накопитель 64M",
+      description: ["{gs.q.b244a91505dcd2}"],
+      x: 19.197,
+      y: -12.811,
+      shape: "circle",
+      size: 1,
+      optional: true,
+      dependencies: ["48499A2FC8B99D0D"],
+      tasks: [
+        {
+          type: "item",
+          item: "megacells:fluid_storage_cell_64m",
+          count: 1,
+          id: "42739C0B3019645C"
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 5,
+          id: "49B14B430AD7EF9E"
+        }
+      ]
+    },
+    {
+      id: "4DB6BE204F3612FB",
+      title: "Память автосборки 64M",
+      description: ["{gs.q.c6b3b55ca6714f}"],
+      x: 18.336,
+      y: -13.999,
+      shape: "circle",
+      size: 1,
+      optional: true,
+      dependencies: ["48499A2FC8B99D0D"],
+      tasks: [
+        {
+          type: "item",
+          item: "megacells:64m_crafting_storage",
+          count: 1,
+          id: "4F49AC555C38B541"
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 5,
+          id: "4B90565A37A6780A"
+        }
+      ]
+    },
+    {
+      id: "43A73468C5ED2803",
+      title: "Предметный накопитель 256M",
+      description: ["{gs.q.edd36f03cdb7cb}"],
+      x: 20.54,
+      y: -11.852,
+      shape: "circle",
+      size: 1,
+      optional: true,
+      dependencies: ["4C91D52F1C6DCFB4", "44A47F5247143D12"],
+      tasks: [
+        {
+          type: "item",
+          item: "megacells:item_storage_cell_256m",
+          count: 1,
+          id: "411CDA86C779FF90"
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 5,
+          id: "4B307DF69976461A"
+        }
+      ]
+    },
+    {
+      id: "48AA74FF67AE1B00",
+      title: "Жидкостный накопитель 256M",
+      description: ["{gs.q.b244a91505dcd2}"],
+      x: 21.883,
+      y: -10.893,
+      shape: "circle",
+      size: 1,
+      optional: true,
+      dependencies: ["43A73468C5ED2803"],
+      tasks: [
+        {
+          type: "item",
+          item: "megacells:fluid_storage_cell_256m",
+          count: 1,
+          id: "4F4527335E5C2A01"
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 5,
+          id: "4BC5576719AAD276"
+        }
+      ]
+    },
+    {
+      id: "40B023AA449C3BF7",
+      title: "Память автосборки 256M",
+      description: ["{gs.q.c6b3b55ca6714f}"],
+      x: 21.883,
+      y: -12.811,
+      shape: "circle",
+      size: 1,
+      optional: true,
+      dependencies: ["43A73468C5ED2803"],
+      tasks: [
+        {
+          type: "item",
+          item: "megacells:256m_crafting_storage",
+          count: 1,
+          id: "4220A20CBEF10C1F"
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 5,
+          id: "4B46594E855A51EE"
+        }
+      ]
+    },
+    {
+      id: "4A0FE886E1503AC0",
+      title: "Интерфейс массовой подачи MEGA",
+      description: ["{gs.q.1f7751678b161a}"],
+      x: 4.626,
+      y: 6.682,
+      shape: "circle",
+      size: 1,
+      optional: true,
+      dependencies: ["4EA2DC5F89C0F710"],
+      tasks: [
+        {
+          type: "item",
+          item: "megacells:mega_interface",
+          count: 1,
+          id: "436F7D384ABEC4F1"
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 5,
+          id: "4CAC22C30979956F"
+        }
+      ]
+    },
+    {
+      id: "4D3B97EE166D8417",
+      title: "Интерфейс MEGA на кабеле",
+      description: ["{gs.q.a8dafec5081d79}"],
+      x: 4.987,
+      y: 8.292,
+      shape: "circle",
+      size: 1,
+      optional: true,
+      dependencies: ["4A0FE886E1503AC0"],
+      tasks: [
+        {
+          type: "item",
+          item: "megacells:cable_mega_interface",
+          count: 1,
+          id: "4BF4C7B312943D65"
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 5,
+          id: "4230485A0492FAE9"
+        }
+      ]
+    },
+    {
+      id: "4B86A81B32F3800B",
+      title: "Поставщик MEGA на кабеле",
+      description: ["{gs.q.e58215f1da45c8}"],
+      x: 6.33,
+      y: 9.251,
+      shape: "circle",
+      size: 1,
+      optional: true,
+      dependencies: ["4D3B97EE166D8417"],
+      tasks: [
+        {
+          type: "item",
+          item: "megacells:cable_mega_pattern_provider",
+          count: 1,
+          id: "4A4F4E4F97951546"
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 5,
+          id: "4FBECEEE83240B99"
+        }
+      ]
+    },
+    {
+      id: "414502F3A90F3C6A",
+      title: "Резерв энергии в MEGA",
+      description: ["{gs.q.d87a248feae0dc}"],
+      x: 7.673,
+      y: 10.21,
+      shape: "circle",
+      size: 1,
+      optional: true,
+      dependencies: ["4B86A81B32F3800B"],
+      tasks: [
+        {
+          type: "item",
+          item: "megacells:mega_energy_cell",
+          count: 1,
+          id: "46D01EB3F6330852"
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 5,
+          id: "4D25DE5528988885"
+        }
+      ]
+    },
+    {
+      id: "48BF4C68FAD3A699",
+      title: "Док для обмена с ячейками",
+      description: ["{gs.q.23fa61d323e1cf}"],
+      x: 23.226,
+      y: -9.934,
+      shape: "circle",
+      size: 1,
+      optional: true,
+      dependencies: ["48AA74FF67AE1B00"],
+      tasks: [
+        {
+          type: "item",
+          item: "megacells:cell_dock",
+          count: 1,
+          id: "41D755CDB44FC36A"
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 5,
+          id: "48494CC674EEBC47"
+        }
+      ]
+    },
+    {
+      id: "4D0D704187D3E18F",
+      title: "Переносной жидкостный резерв ME",
+      description: ["{gs.q.c01171227170c6}"],
+      x: 24.569,
+      y: -8.975,
+      shape: "circle",
+      size: 1,
+      optional: true,
+      dependencies: ["48BF4C68FAD3A699"],
+      tasks: [
+        {
+          type: "item",
+          item: "megacells:portable_fluid_cell_16m",
+          count: 1,
+          id: "48864B22ABF631EA"
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 5,
+          id: "4CA17F5E2B4C5EF1"
+        }
+      ]
+    },
+    {
+      id: "47A1646A66B328E2",
+      title: "Ячейка одного материала",
+      description: ["{gs.q.fac8edf1e96901}"],
+      x: 25.912,
+      y: -8.016,
+      shape: "circle",
+      size: 1,
+      optional: true,
+      dependencies: ["4D0D704187D3E18F"],
+      tasks: [
+        {
+          type: "item",
+          item: "megacells:bulk_item_cell",
+          count: 1,
+          id: "4306C7BFCBA3B302"
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 5,
+          id: "455E13CCBC41B15F"
+        }
+      ]
+    },
+    {
+      id: "487E489CB4E25C9C",
+      title: "Декомпрессия потока",
+      description: ["{gs.q.5a21aed37303d9}"],
+      x: 27.255,
+      y: -7.057,
+      shape: "circle",
+      size: 1,
+      optional: true,
+      dependencies: ["47A1646A66B328E2"],
+      tasks: [
+        {
+          type: "item",
+          item: "megacells:decompression_module",
+          count: 1,
+          id: "4261491168E93B5E"
+        },
+        {
+          type: "item",
+          item: "megacells:decompression_pattern",
+          count: 1,
+          id: "4F4376822290CDC2"
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 6,
+          id: "496646F0275133F0"
+        }
+      ]
+    },
+    {
+      id: "4D1054EBBAAC7B46",
+      title: "Удалённый приём ресурсов",
+      description: ["{gs.q.173a0d012ea548}"],
+      x: 4.637,
+      y: -4.712,
+      shape: "circle",
+      size: 1,
+      optional: true,
+      dependencies: ["42FC432B372AA6C3"],
+      tasks: [
+        {
+          type: "item",
+          item: "ae2insertexportcard:insert_card",
+          count: 1,
+          id: "4BD36FAEB7F2D795"
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 5,
+          id: "43AF70414A2DF771"
+        }
+      ]
+    },
+    {
+      id: "4FB5737E9642D2F3",
+      title: "Удалённая выдача ремкомплекта",
+      description: ["{gs.q.2b23356f75586a}"],
+      x: 6.875,
+      y: -6.31,
+      shape: "circle",
+      size: 1,
+      optional: true,
+      dependencies: ["4D1054EBBAAC7B46"],
+      tasks: [
+        {
+          type: "item",
+          item: "ae2insertexportcard:export_card",
+          count: 1,
+          id: "4318C6E65D6EAE4E"
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 5,
+          id: "435B753C7D967E5D"
+        }
+      ]
+    },
+    {
+      id: "4D6518990A4C4D45",
+      title: "Запасная ячейка у рабочих мест",
+      description: ["{gs.q.6994834f7911d6}"],
+      x: 3.821,
+      y: -11.532,
+      shape: "circle",
+      size: 1,
+      optional: true,
+      dependencies: ["4FB5737E9642D2F3"],
+      tasks: [
+        {
+          type: "item",
+          item: "ae2:dense_energy_cell",
+          count: 2,
+          id: "4049EDD0839A8FCF"
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 5,
+          id: "42D8072E9ED703ED"
+        }
+      ]
     }
   ]
 }

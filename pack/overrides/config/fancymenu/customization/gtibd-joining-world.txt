@@ -1,21 +1,63 @@
 type = fancymenu_layout
 
 layout-meta {
-  identifier = progress_screen
-  is_enabled = true
-  render_custom_elements_behind_vanilla = true
-  layout_index = 0
+    identifier = progress_screen
+    is_enabled = true
+    render_custom_elements_behind_vanilla = true
+    layout_index = 0
 }
 
 menu_background {
-  background_type = image
-  show_background = true
-  image_path = [source:local]/config/gtibd-interface/transfer.png
-  slide = false
-  repeat_texture = false
+    image_path = [source:local]/config/gtibd-interface/control-bay.png
+    show_background = true
+    slide = false
+    repeat_texture = false
+    background_type = image
 }
 
 customization {
-  action = backgroundoptions
-  keepaspectratio = true
+    action = backgroundoptions
+    keepaspectratio = true
+}
+
+element {
+    element_type = image
+    instance_identifier = gs-transition-brand-progress_screen
+    source = [source:local]/config/gtibd-interface/wordmark.png
+    repeat_texture = false
+    nine_slice_texture = false
+    anchor_point = mid-centered
+    sticky_anchor = false
+    advanced_posx = {"placeholder":"calc","values":{"expression":"{"placeholder":"guiwidth"} / 2 - 124 * ((({"placeholder":"guiwidth"} / 616) + ({"placeholder":"guiheight"} / 346.5) - abs(({"placeholder":"guiwidth"} / 616) - ({"placeholder":"guiheight"} / 346.5))) / 2)","decimal":"false"}}
+    advanced_posy = {"placeholder":"calc","values":{"expression":"{"placeholder":"guiheight"} / 2 - 49 * ((({"placeholder":"guiwidth"} / 616) + ({"placeholder":"guiheight"} / 346.5) - abs(({"placeholder":"guiwidth"} / 616) - ({"placeholder":"guiheight"} / 346.5))) / 2)","decimal":"false"}}
+    advanced_width = {"placeholder":"calc","values":{"expression":"248 * ((({"placeholder":"guiwidth"} / 616) + ({"placeholder":"guiheight"} / 346.5) - abs(({"placeholder":"guiwidth"} / 616) - ({"placeholder":"guiheight"} / 346.5))) / 2)","decimal":"false"}}
+    advanced_height = {"placeholder":"calc","values":{"expression":"30 * ((({"placeholder":"guiwidth"} / 616) + ({"placeholder":"guiheight"} / 346.5) - abs(({"placeholder":"guiwidth"} / 616) - ({"placeholder":"guiheight"} / 346.5))) / 2)","decimal":"false"}}
+    stay_on_screen = true
+}
+
+vanilla_button {
+    element_type = vanilla_button
+    instance_identifier = header
+    navigatable = false
+    anchor_point = mid-centered
+    sticky_anchor = false
+    advanced_posx = {"placeholder":"calc","values":{"expression":"{"placeholder":"guiwidth"} / 2 - 130","decimal":"false"}}
+    advanced_posy = {"placeholder":"calc","values":{"expression":"{"placeholder":"guiheight"} / 2 - 5","decimal":"false"}}
+    width = 260
+    height = 10
+    stay_on_screen = true
+    is_hidden = false
+}
+vanilla_button {
+    element_type = vanilla_button
+    instance_identifier = stage
+    navigatable = false
+    anchor_point = mid-centered
+    sticky_anchor = false
+    advanced_posx = {"placeholder":"calc","values":{"expression":"{"placeholder":"guiwidth"} / 2 - 130","decimal":"false"}}
+    advanced_posy = {"placeholder":"calc","values":{"expression":"{"placeholder":"guiheight"} / 2 + 10","decimal":"false"}}
+    width = 260
+    height = 10
+    stay_on_screen = true
+    is_hidden = false
 }

@@ -1,0 +1,22 @@
+{
+  "Client": {
+    "items": {
+      "perfRomanSubscript": true
+    },
+    "enabledVoltageBorder": true,
+    "extraHeartRenderer": false,
+    "killToast": false,
+    "addChatAnimation": false
+  },
+  "Server": {
+    "enableHarderPlatinumLine": false,
+    "enableHarderNaquadahLine": false,
+    "banCreateFanBlasting": false,
+    "makesEMIBetter": true,
+    "isTurnOnEnderFluidCover": false,
+    "isTurnOnEnderItemCover": false,
+    "skyblock": false,
+    "gtOresMultiplyNum": 1,
+    "timesOreVeins": 1
+  }
+}

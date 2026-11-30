@@ -2,18 +2,14 @@ type = fancymenu_layout
 
 layout-meta {
     identifier = title_screen
-    render_custom_elements_behind_vanilla = false
-    last_edited_time = 1794642000000
     is_enabled = true
-    randommode = false
-    randomgroup = 1
-    randomonlyfirsttime = false
+    render_custom_elements_behind_vanilla = true
     layout_index = 0
 }
 
 customization {
     action = setscale
-    scale = 2.7
+    scale = 2.85
 }
 
 customization {
@@ -23,7 +19,7 @@ customization {
 }
 
 menu_background {
-    image_path = [source:local]/config/gtibd-interface/foundry.png
+    image_path = [source:local]/config/gtibd-interface/orbital-spaceport.png
     show_background = true
     slide = false
     repeat_texture = false
@@ -37,38 +33,49 @@ customization {
 
 element {
     element_type = image
-    instance_identifier = e9fc7be0-1b51-4d6f-b2a1-000000000001-1794642000000
-    source = [source:local]/config/gtibd-interface/foundry-fx.apng
+    instance_identifier = gs-title-scrim
+    source = [source:local]/config/gtibd-interface/menu-scrim.png
     repeat_texture = false
     nine_slice_texture = false
-    image_tint = #FFFFFF
-    restart_animated_on_menu_load = false
     anchor_point = top-left
     sticky_anchor = false
     x = 0
     y = 0
-    width = 384
-    height = 216
-    stretch_x = true
+    width = 309
+    height = 1
+    stay_on_screen = false
     stretch_y = true
+}
+
+element {
+    element_type = image
+    instance_identifier = gs-title-brand
+    source = [source:local]/config/gtibd-interface/wordmark.png
+    repeat_texture = false
+    nine_slice_texture = false
+    anchor_point = mid-left
+    sticky_anchor = false
+    x = 21
+    y = -113
+    width = 238
+    height = 29
     stay_on_screen = false
 }
 
 element {
     element_type = image
-    instance_identifier = e9fc7be0-1b51-4d6f-b2a1-000000000002-1794642000000
-    source = [source:local]/config/gtibd-interface/menu-wordmark.png
+    instance_identifier = gs-title-seam
+    source = [source:local]/config/gtibd-interface/title-seam.apng
     repeat_texture = false
     nine_slice_texture = false
-    image_tint = #FFFFFF
-    restart_animated_on_menu_load = false
     anchor_point = mid-left
     sticky_anchor = false
-    x = 22
-    y = -106
-    width = 177
-    height = 62
-    stay_on_screen = true
+    x = 24
+    y = -65
+    width = 204
+    height = 3
+    stay_on_screen = false
+    restart_animated_on_menu_load = false
 }
 
 vanilla_button {
@@ -76,15 +83,15 @@ vanilla_button {
     instance_identifier = mc_titlescreen_singleplayer_button
     navigatable = true
     backgroundnormal = [source:local]/config/gtibd-interface/menu-button-primary.png
-    backgroundhovered = [source:local]/config/gtibd-interface/menu-button-primary-hover.png
+    backgroundhovered = [source:local]/config/gtibd-interface/menu-button-primary-hover.apng
     background_texture_inactive = [source:local]/config/gtibd-interface/menu-button-inactive.png
     nine_slice_custom_background = false
     anchor_point = mid-left
     sticky_anchor = false
-    x = 22
-    y = -33
-    width = 154
-    height = 21
+    x = 24
+    y = -53
+    width = 204
+    height = 26
     stay_on_screen = true
     is_hidden = false
 }
@@ -94,15 +101,15 @@ vanilla_button {
     instance_identifier = mc_titlescreen_playdemo_button
     navigatable = true
     backgroundnormal = [source:local]/config/gtibd-interface/menu-button-primary.png
-    backgroundhovered = [source:local]/config/gtibd-interface/menu-button-primary-hover.png
+    backgroundhovered = [source:local]/config/gtibd-interface/menu-button-primary-hover.apng
     background_texture_inactive = [source:local]/config/gtibd-interface/menu-button-inactive.png
     nine_slice_custom_background = false
     anchor_point = mid-left
     sticky_anchor = false
-    x = 22
-    y = -33
-    width = 154
-    height = 21
+    x = 24
+    y = -53
+    width = 204
+    height = 26
     stay_on_screen = true
     is_hidden = false
 }
@@ -112,15 +119,15 @@ vanilla_button {
     instance_identifier = mc_titlescreen_multiplayer_button
     navigatable = true
     backgroundnormal = [source:local]/config/gtibd-interface/menu-button.png
-    backgroundhovered = [source:local]/config/gtibd-interface/menu-button-hover.png
+    backgroundhovered = [source:local]/config/gtibd-interface/menu-button-hover.apng
     background_texture_inactive = [source:local]/config/gtibd-interface/menu-button-inactive.png
     nine_slice_custom_background = false
     anchor_point = mid-left
     sticky_anchor = false
-    x = 22
-    y = -8
-    width = 154
-    height = 19
+    x = 24
+    y = -22
+    width = 204
+    height = 24
     stay_on_screen = true
     is_hidden = false
 }
@@ -130,15 +137,15 @@ vanilla_button {
     instance_identifier = titlescreen_mods_button
     navigatable = true
     backgroundnormal = [source:local]/config/gtibd-interface/menu-button.png
-    backgroundhovered = [source:local]/config/gtibd-interface/menu-button-hover.png
+    backgroundhovered = [source:local]/config/gtibd-interface/menu-button-hover.apng
     background_texture_inactive = [source:local]/config/gtibd-interface/menu-button-inactive.png
     nine_slice_custom_background = false
     anchor_point = mid-left
     sticky_anchor = false
-    x = 22
-    y = 38
-    width = 75
-    height = 19
+    x = 128
+    y = 7
+    width = 100
+    height = 23
     stay_on_screen = true
     is_hidden = false
 }
@@ -146,19 +153,36 @@ vanilla_button {
 vanilla_button {
     element_type = vanilla_button
     instance_identifier = mc_titlescreen_realms_button
+    navigatable = false
+    anchor_point = vanilla
+    sticky_anchor = false
+    x = 0
+    y = 0
+    width = 1
+    height = 1
+    stay_on_screen = true
+    is_hidden = true
+}
+
+element {
+    element_type = custom_button
+    instance_identifier = gs-title-discord
+    label = Discord
     navigatable = true
+    button_element_executable_block_identifier = gs-discord-click
+    [executable_action_instance:gs-discord-link][action_type:openlink] = https://discord.gg/PppDQ2ZE6P
+    [executable_block:gs-discord-click][type:generic] = [executables:gs-discord-link;]
     backgroundnormal = [source:local]/config/gtibd-interface/menu-button.png
-    backgroundhovered = [source:local]/config/gtibd-interface/menu-button-hover.png
+    backgroundhovered = [source:local]/config/gtibd-interface/menu-button-hover.apng
     background_texture_inactive = [source:local]/config/gtibd-interface/menu-button-inactive.png
     nine_slice_custom_background = false
     anchor_point = mid-left
     sticky_anchor = false
-    x = 22
-    y = 15
-    width = 154
-    height = 19
+    x = 24
+    y = 35
+    width = 204
+    height = 22
     stay_on_screen = true
-    is_hidden = false
 }
 
 vanilla_button {
@@ -166,15 +190,15 @@ vanilla_button {
     instance_identifier = mc_titlescreen_options_button
     navigatable = true
     backgroundnormal = [source:local]/config/gtibd-interface/menu-button.png
-    backgroundhovered = [source:local]/config/gtibd-interface/menu-button-hover.png
+    backgroundhovered = [source:local]/config/gtibd-interface/menu-button-hover.apng
     background_texture_inactive = [source:local]/config/gtibd-interface/menu-button-inactive.png
     nine_slice_custom_background = false
     anchor_point = mid-left
     sticky_anchor = false
-    x = 101
-    y = 38
-    width = 75
-    height = 19
+    x = 24
+    y = 7
+    width = 100
+    height = 23
     stay_on_screen = true
     is_hidden = false
 }
@@ -184,15 +208,15 @@ vanilla_button {
     instance_identifier = mc_titlescreen_quit_button
     navigatable = true
     backgroundnormal = [source:local]/config/gtibd-interface/menu-button.png
-    backgroundhovered = [source:local]/config/gtibd-interface/menu-button-hover.png
+    backgroundhovered = [source:local]/config/gtibd-interface/menu-button-hover.apng
     background_texture_inactive = [source:local]/config/gtibd-interface/menu-button-inactive.png
     nine_slice_custom_background = false
     anchor_point = mid-left
     sticky_anchor = false
-    x = 68
-    y = 61
-    width = 108
-    height = 19
+    x = 82
+    y = 62
+    width = 146
+    height = 24
     stay_on_screen = true
     is_hidden = false
 }
@@ -203,10 +227,10 @@ vanilla_button {
     navigatable = true
     anchor_point = mid-left
     sticky_anchor = false
-    x = 22
+    x = 24
     y = 62
-    width = 19
-    height = 19
+    width = 25
+    height = 24
     stay_on_screen = true
     is_hidden = false
 }
@@ -217,10 +241,10 @@ vanilla_button {
     navigatable = true
     anchor_point = mid-left
     sticky_anchor = false
-    x = 45
+    x = 53
     y = 62
-    width = 19
-    height = 19
+    width = 25
+    height = 24
     stay_on_screen = true
     is_hidden = false
 }

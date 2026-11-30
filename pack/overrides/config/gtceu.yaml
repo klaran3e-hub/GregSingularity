@@ -5,3 +5,7 @@ compat:
 worldgen:
   # GT's dungeon hook injects finished materials after datapack loot edits.
   addLoot: false
+machines:
+  shouldWeatherOrTerrainExplosion: true
+client:
+  inWorldPreviewDuration: 120

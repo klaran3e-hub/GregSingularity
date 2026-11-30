@@ -1,399 +1,469 @@
 {
-  default_hide_dependency_lines: true
-  default_quest_shape: ""
-  filename: "railway"
-  group: "468EF37A10F16FBE"
-  icon: "gtceu:gregsingularity_rail_delivery_receipt"
-  title: "Железная дорога"
-  id: "4307DF0AEB1A048B"
-  order_index: 16
-  quest_links: []
-  images: [{
-    image: "kubejs:textures/quests/web/railway.png"
-    x: 0.0d
-    y: 0.0d
-    width: 26.380d
-    height: 16.139d
-    order: -1
-  }]
+  default_hide_dependency_lines: true,
+  default_quest_shape: "",
+  filename: "railway",
+  group: "468EF37A10F16FBE",
+  icon: "gtceu:gregsingularity_rail_delivery_receipt",
+  title: "Железная дорога",
+  id: "4307DF0AEB1A048B",
+  order_index: 16,
+  quest_links: [],
+  images: [
+    {
+      image: "kubejs:textures/quests/web/railway.png",
+      x: 0,
+      y: 0,
+      width: 26.38,
+      height: 16.139,
+      order: -1
+    }
+  ],
   quests: [
     {
-      id: "43D133081DB54121"
-      title: "Стальная заготовка пути"
-      description: ["Сохрани часть горячих болванок после домны. Собери заготовку из болванки, стальных и нержавеющих листов и огнеупора."]
-      x: -9.110d
-      y: 3.585d
-      shape: "circle"
-      size: 1.090d
-      dependencies: ["49003E4C43790D16","48213B64C43AC340"]
-      tasks: [{
-        id: "40452CC001D8A490"
-        type: "item"
-        item: "gtceu:gregsingularity_rail_profile_blank"
-        count: 4L
-      }]
-      rewards: [{
-        id: "4E0DAE1DA889AAAB"
-        type: "item"
-        item: "gtceu:copper_plate"
-        count: 3
-      }]
-    }
+      id: "43D133081DB54121",
+      title: "Стальная заготовка пути",
+      description: ["{gs.q.c63144c0398393}"],
+      x: -9.11,
+      y: 3.585,
+      shape: "circle",
+      size: 1.09,
+      dependencies: ["49003E4C43790D16", "48213B64C43AC340"],
+      tasks: [
+        {
+          id: "40452CC001D8A490",
+          type: "item",
+          item: "gtceu:gregsingularity_rail_profile_blank",
+          count: 4
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 5,
+          id: "4E0DAE1DA889AAAB"
+        }
+      ]
+    },
     {
-      id: "47DB4A84865DF907"
-      title: "Прокат рельсового профиля"
-      description: ["Положи заготовку профиля в гибочный станок MV. За 12 секунд выйдут два рельсовых профиля."]
-      x: -6.410d
-      y: -1.859d
-      shape: "circle"
-      size: 1.090d
-      dependencies: ["43D133081DB54121","42FC2F9C0CA18C8C"]
-      tasks: [{
-        id: "407908CB6FED3603"
-        type: "item"
-        item: "gtceu:gregsingularity_rolled_rail"
-        count: 8L
-      }]
-      rewards: [{
-        id: "482553628763547C"
-        type: "item"
-        item: "gtceu:bronze_plate"
-        count: 3
-      }]
-    }
+      id: "47DB4A84865DF907",
+      title: "Прокат рельсового профиля",
+      description: ["{gs.q.f602eb2d9cadef}"],
+      x: -6.41,
+      y: -1.859,
+      shape: "circle",
+      size: 1.09,
+      dependencies: ["43D133081DB54121", "42FC2F9C0CA18C8C"],
+      tasks: [
+        {
+          id: "407908CB6FED3603",
+          type: "item",
+          item: "gtceu:gregsingularity_rolled_rail",
+          count: 8
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 5,
+          id: "482553628763547C"
+        }
+      ]
+    },
     {
-      id: "43C8DEB0F7C8AB16"
-      title: "Пропитка шпал"
-      description: ["Подай дубовые доски, волокно, нагели, сталь и смазку в сборщик MV."]
-      x: -9.110d
-      y: -0.703d
-      shape: "circle"
-      size: 1.090d
-      dependencies: ["4100CCF0CB377266","481EFC0EEFC2DEF6"]
-      tasks: [{
-        id: "4215D1E632E0E6EC"
-        type: "item"
-        item: "gtceu:gregsingularity_treated_sleeper"
-        count: 8L
-      }]
-      rewards: [{
-        id: "407A8BBB7A2C1D07"
-        type: "item"
-        item: "gtceu:steel_plate"
-        count: 1
-      }]
-    }
+      id: "43C8DEB0F7C8AB16",
+      title: "Пропитка шпал",
+      description: ["{gs.q.406a2a68e0ebd4}"],
+      x: -9.11,
+      y: -0.703,
+      shape: "circle",
+      size: 1.09,
+      dependencies: ["4100CCF0CB377266", "481EFC0EEFC2DEF6"],
+      tasks: [
+        {
+          id: "4215D1E632E0E6EC",
+          type: "item",
+          item: "gtceu:gregsingularity_treated_sleeper",
+          count: 8
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 5,
+          id: "407A8BBB7A2C1D07"
+        }
+      ]
+    },
     {
-      id: "40D0767422E1249C"
-      title: "Путь из прокатного рельса"
-      description: ["Собери восемь секций пути из катаного рельса, шпалы и крепежа."]
-      x: -4.050d
-      y: 0.000d
-      shape: "circle"
-      size: 1.550d
-      dependencies: ["47DB4A84865DF907","43C8DEB0F7C8AB16","4E0D45706FC6A121"]
-      tasks: [{
-        id: "4CBEFB4B5CA34078"
-        type: "item"
-        item: "minecraft:rail"
-        count: 8L
-      }]
-      rewards: [{
-        id: "4CC3C9AF5854C4B1"
-        type: "item"
-        item: "gtceu:copper_plate"
-        count: 3
-      }]
-    }
+      id: "40D0767422E1249C",
+      title: "Путь из прокатного рельса",
+      description: ["{gs.q.c6c95be9c45c1e}"],
+      x: -4.05,
+      y: 0,
+      shape: "circle",
+      size: 1.55,
+      dependencies: ["47DB4A84865DF907", "43C8DEB0F7C8AB16", "4E0D45706FC6A121"],
+      tasks: [
+        {
+          id: "4CBEFB4B5CA34078",
+          type: "item",
+          item: "minecraft:rail",
+          count: 8
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 5,
+          id: "4CC3C9AF5854C4B1"
+        }
+      ]
+    },
     {
-      id: "474063D887DA246B"
-      title: "Основание грузовой линии"
-      description: ["Заготовь 64 секции обычного рельса для длинного перегона."]
-      x: -1.010d
-      y: -2.023d
-      shape: "circle"
-      size: 0.910d
-      dependencies: ["40D0767422E1249C"]
-      optional: true
-      tasks: [{
-        id: "43314BCFB1F31B1B"
-        type: "item"
-        item: "minecraft:rail"
-        count: 64L
-      }]
-      rewards: [{
-        id: "414BEBA32F62EF32"
-        type: "item"
-        item: "gtceu:steel_plate"
-        count: 1
-      }]
-    }
+      id: "474063D887DA246B",
+      title: "Основание грузовой линии",
+      description: ["{gs.q.5290ae4aa22413}"],
+      x: -1.01,
+      y: -2.023,
+      shape: "circle",
+      size: 0.91,
+      optional: true,
+      dependencies: ["40D0767422E1249C"],
+      tasks: [
+        {
+          id: "43314BCFB1F31B1B",
+          type: "item",
+          item: "minecraft:rail",
+          count: 64
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 5,
+          id: "414BEBA32F62EF32"
+        }
+      ]
+    },
     {
-      id: "4D60D05BAF857AC3"
-      title: "Ходовая рама вагонетки"
-      description: ["Соедини две оси с листами, каркасами и жаростойким вкладышем. Рама входит в рецепт вагонетки."]
-      x: -9.110d
-      y: 1.443d
-      shape: "circle"
-      size: 1.090d
-      dependencies: ["4D06EB526892D424","4799482036E52418"]
-      tasks: [{
-        id: "4410171615BDF076"
-        type: "item"
-        item: "gtceu:gregsingularity_traction_housing"
-      }]
-      rewards: [{
-        id: "4D4D79C7F85F68DF"
-        type: "item"
-        item: "gtceu:stainless_steel_plate"
-        count: 1
-      }]
-    }
+      id: "4D60D05BAF857AC3",
+      title: "Ходовая рама вагонетки",
+      description: ["{gs.q.4352be480a9b1e}"],
+      x: -9.11,
+      y: 1.443,
+      shape: "circle",
+      size: 1.09,
+      dependencies: ["4D06EB526892D424", "4799482036E52418"],
+      tasks: [
+        {
+          id: "4410171615BDF076",
+          type: "item",
+          item: "gtceu:gregsingularity_traction_housing"
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 5,
+          id: "4D4D79C7F85F68DF"
+        }
+      ]
+    },
     {
-      id: "4B68CC0CBE01C563"
-      title: "Два рельса-датчика"
-      description: ["Уложи рельс-датчик в пункте отправления и ещё один у получателя. Расстояние между ними должно быть не меньше 192 блоков."]
-      x: -1.350d
-      y: 2.482d
-      shape: "circle"
-      size: 1.550d
-      dependencies: ["40D0767422E1249C","440E8E81A8CE044C"]
-      tasks: [{
-        id: "48A00CF211D70EC1"
-        type: "item"
-        item: "minecraft:detector_rail"
-        count: 2L
-      }]
-      rewards: [{
-        id: "41CE32CC4BC89A78"
-        type: "item"
-        item: "gtceu:iron_plate"
-        count: 3
-      }]
-    }
+      id: "4B68CC0CBE01C563",
+      title: "Два рельса-датчика",
+      description: ["{gs.q.8dd2b0ecaad093}"],
+      x: -1.35,
+      y: 2.482,
+      shape: "circle",
+      size: 1.55,
+      dependencies: ["40D0767422E1249C", "440E8E81A8CE044C"],
+      tasks: [
+        {
+          id: "48A00CF211D70EC1",
+          type: "item",
+          item: "minecraft:detector_rail",
+          count: 2
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 5,
+          id: "41CE32CC4BC89A78"
+        }
+      ]
+    },
     {
-      id: "4AB148067459DFF0"
-      title: "Путевая вагонетка"
-      description: ["Тяговый корпус, оси и крепления нужны даже обычной вагонетке. Добавь сундук и уплотнения."]
-      x: -1.690d
-      y: 0.406d
-      shape: "circle"
-      size: 0.910d
-      dependencies: ["4D60D05BAF857AC3","40D0767422E1249C"]
-      optional: true
-      tasks: [{
-        id: "4DB117546DAFB0AD"
-        type: "item"
-        item: "minecraft:chest_minecart"
-      }]
-      rewards: [{
-        id: "4C22AF0271F3DCCC"
-        type: "item"
-        item: "gtceu:steel_plate"
-        count: 1
-      }]
-    }
+      id: "4AB148067459DFF0",
+      title: "Путевая вагонетка",
+      description: ["{gs.q.8e7c4d7f53619e}"],
+      x: -1.69,
+      y: 0.406,
+      shape: "circle",
+      size: 0.91,
+      optional: true,
+      dependencies: ["4D60D05BAF857AC3", "40D0767422E1249C"],
+      tasks: [
+        {
+          id: "4DB117546DAFB0AD",
+          type: "item",
+          item: "minecraft:chest_minecart"
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 5,
+          id: "4C22AF0271F3DCCC"
+        }
+      ]
+    },
     {
-      id: "42F104BD2B146A1C"
-      title: "Восемь ящиков на рейс"
-      description: ["Два цикла сборщика упакуют 16 вкладышей. Загрузи восемь опломбированных ящиков в приклеенное хранилище."]
-      x: 1.690d
-      y: -1.670d
-      shape: "circle"
-      size: 1.090d
-      dependencies: ["4AB148067459DFF0","49101C0EF60D3F63"]
-      tasks: [{
-        id: "4EED245F704C7AC2"
-        type: "item"
-        item: "gtceu:gregsingularity_sealed_refractory_crate"
-        count: 8L
-      }]
-      rewards: [{
-        id: "4859843BF472C4F0"
-        type: "item"
-        item: "gtceu:steel_plate"
-        count: 1
-      }]
-    }
+      id: "42F104BD2B146A1C",
+      title: "Восемь ящиков на рейс",
+      description: ["{gs.q.a687440b8093f5}"],
+      x: 1.69,
+      y: -1.67,
+      shape: "circle",
+      size: 1.09,
+      dependencies: ["4AB148067459DFF0", "49101C0EF60D3F63"],
+      tasks: [
+        {
+          id: "4EED245F704C7AC2",
+          type: "item",
+          item: "gtceu:gregsingularity_sealed_refractory_crate",
+          count: 8
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 5,
+          id: "4859843BF472C4F0"
+        }
+      ]
+    },
     {
-      id: "4EF12C9F608B9D9F"
-      title: "Накладная на вагонетку"
-      description: ["Останови вагонетку с восемью опломбированными ящиками на рельсе-датчике. Нажми по рельсу накладной."]
-      x: 3.845d
-      y: 1.825d
-      shape: "circle"
-      size: 1.090d
-      dependencies: ["4B68CC0CBE01C563","42F104BD2B146A1C","4AB148067459DFF0"]
-      tasks: [{
-        id: "47A67C698E0C28BA"
-        type: "item"
-        item: "gtceu:gregsingularity_rail_waybill"
-      }]
-      rewards: [{
-        id: "41852F40357CF46D"
-        type: "item"
-        item: "gtceu:copper_plate"
-        count: 3
-      }]
-    }
+      id: "4EF12C9F608B9D9F",
+      title: "Накладная на вагонетку",
+      description: ["{gs.q.f26a2a45e4f115}"],
+      x: 3.845,
+      y: 1.825,
+      shape: "circle",
+      size: 1.09,
+      dependencies: ["4B68CC0CBE01C563", "42F104BD2B146A1C", "4AB148067459DFF0"],
+      tasks: [
+        {
+          id: "47A67C698E0C28BA",
+          type: "item",
+          item: "gtceu:gregsingularity_rail_waybill"
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 5,
+          id: "41852F40357CF46D"
+        }
+      ]
+    },
     {
-      id: "4D7BEFD3CE932B12"
-      title: "Приёмка вагонетки"
-      description: ["Доставь ту же вагонетку с восемью ящиками на другой рельс-датчик за 192 блока. Предъяви ту же накладную."]
-      x: 6.750d
-      y: 0.598d
-      shape: "circle"
-      size: 1.900d
-      dependencies: ["4EF12C9F608B9D9F"]
-      tasks: [{
-        id: "48095C99D70332F5"
-        type: "item"
-        item: "gtceu:gregsingularity_rail_delivery_receipt"
-      }]
-      rewards: [{
-        id: "451C748E218A5BF9"
-        type: "item"
-        item: "gtceu:steel_plate"
-        count: 4
-      }]
-    }
+      id: "4D7BEFD3CE932B12",
+      title: "Приёмка вагонетки",
+      description: ["{gs.q.74bf23bf488ba5}"],
+      x: 6.75,
+      y: 0.598,
+      shape: "circle",
+      size: 1.9,
+      dependencies: ["4EF12C9F608B9D9F"],
+      tasks: [
+        {
+          id: "48095C99D70332F5",
+          type: "item",
+          item: "gtceu:gregsingularity_rail_delivery_receipt"
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 5,
+          id: "451C748E218A5BF9"
+        }
+      ]
+    },
     {
-      id: "42383999A08CB602"
-      title: "Вторая смена поставок"
-      description: ["Оформи новый бланк и отвези вторую партию. Запас пригодится при серийной сборке корпусов HV."]
-      x: 9.790d
-      y: -1.841d
-      shape: "circle"
-      size: 0.910d
-      dependencies: ["4D7BEFD3CE932B12"]
-      optional: true
-      tasks: [{
-        id: "4E8037010BFC99E2"
-        type: "item"
-        item: "gtceu:gregsingularity_rail_delivery_receipt"
-        count: 2L
-      }]
-      rewards: [{
-        id: "45D2F409D9017C45"
-        type: "item"
-        item: "gtceu:copper_plate"
-        count: 2
-      }]
-    }
+      id: "42383999A08CB602",
+      title: "Вторая смена поставок",
+      description: ["{gs.q.fdafdf3f30642c}"],
+      x: 9.79,
+      y: -1.841,
+      shape: "circle",
+      size: 0.91,
+      optional: true,
+      dependencies: ["4D7BEFD3CE932B12"],
+      tasks: [
+        {
+          id: "4E8037010BFC99E2",
+          type: "item",
+          item: "gtceu:gregsingularity_rail_delivery_receipt",
+          count: 2
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 5,
+          id: "45D2F409D9017C45"
+        }
+      ]
+    },
     {
-      id: "4C76290595DB25BC"
-      title: "Профили на длинный участок пути"
-      description: ["Прокатай двадцать четыре профиля на гибочном станке MV. Отложи их для сборки пути вместе с крепежом."]
-      x: -1.690d
-      y: -4.162d
-      shape: "circle"
-      size: 0.910d
-      dependencies: ["47DB4A84865DF907","40D0767422E1249C"]
-      optional: true
-      tasks: [{
-        id: "45788C81CA3E71AD"
-        type: "item"
-        item: "gtceu:gregsingularity_rolled_rail"
-        count: 24L
-      }]
-      rewards: [{
-        id: "4916552A7CA7B3D3"
-        type: "item"
-        item: "gtceu:steel_plate"
-        count: 1
-      }]
-    }
+      id: "4C76290595DB25BC",
+      title: "Профили на длинный участок пути",
+      description: ["{gs.q.739ea180ca3b05}"],
+      x: -1.69,
+      y: -4.162,
+      shape: "circle",
+      size: 0.91,
+      optional: true,
+      dependencies: ["47DB4A84865DF907", "40D0767422E1249C"],
+      tasks: [
+        {
+          id: "45788C81CA3E71AD",
+          type: "item",
+          item: "gtceu:gregsingularity_rolled_rail",
+          count: 24
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 5,
+          id: "4916552A7CA7B3D3"
+        }
+      ]
+    },
     {
-      id: "4F203B8715C44062"
-      title: "Шпалы со стальным крепежом"
-      description: ["Подай в сборщик MV дубовые доски, волокно, нагели, сталь и смазку. Держи двадцать четыре готовые шпалы у рельсовых профилей."]
-      x: 1.010d
-      y: 2.787d
-      shape: "circle"
-      size: 0.910d
-      dependencies: ["43C8DEB0F7C8AB16","474063D887DA246B"]
-      optional: true
-      tasks: [{
-        id: "46C86899135BCE74"
-        type: "item"
-        item: "gtceu:gregsingularity_treated_sleeper"
-        count: 24L
-      }]
-      rewards: [{
-        id: "4DA968C017FDDAF2"
-        type: "item"
-        item: "gtceu:steel_plate"
-        count: 1
-      }]
-    }
+      id: "4F203B8715C44062",
+      title: "Шпалы со стальным крепежом",
+      description: ["{gs.q.3b02947f222673}"],
+      x: 1.01,
+      y: 2.787,
+      shape: "circle",
+      size: 0.91,
+      optional: true,
+      dependencies: ["43C8DEB0F7C8AB16", "474063D887DA246B"],
+      tasks: [
+        {
+          id: "46C86899135BCE74",
+          type: "item",
+          item: "gtceu:gregsingularity_treated_sleeper",
+          count: 24
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 5,
+          id: "4DA968C017FDDAF2"
+        }
+      ]
+    },
     {
-      id: "4A99438279F57B3D"
-      title: "Разъезд для вагонеток"
-      description: ["Продли линию и оставь место для второй вагонетки с сундуком."]
-      x: 1.568d
-      y: -5.397d
-      shape: "circle"
-      size: 0.910d
-      dependencies: ["474063D887DA246B"]
-      optional: true
-      tasks: [{
-        id: "41495CF8FBE671A1"
-        type: "item"
-        item: "minecraft:rail"
-        count: 64L
-      }]
-      rewards: [{
-        id: "4A20E335052BD7F5"
-        type: "item"
-        item: "gtceu:copper_plate"
-        count: 2
-      }]
-    }
+      id: "4A99438279F57B3D",
+      title: "Разъезд для вагонеток",
+      description: ["{gs.q.eef2d048d64523}"],
+      x: 1.568,
+      y: -5.397,
+      shape: "circle",
+      size: 0.91,
+      optional: true,
+      dependencies: ["474063D887DA246B"],
+      tasks: [
+        {
+          id: "41495CF8FBE671A1",
+          type: "item",
+          item: "minecraft:rail",
+          count: 64
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 5,
+          id: "4A20E335052BD7F5"
+        }
+      ]
+    },
     {
-      id: "4D12B423FF144A42"
-      title: "Накладные на повторные рейсы"
-      description: ["Подготовь три чистые накладные. Оформляй новую на каждую отправку по готовому маршруту."]
-      x: 9.110d
-      y: 2.935d
-      shape: "circle"
-      size: 0.910d
-      dependencies: ["4EF12C9F608B9D9F","4D7BEFD3CE932B12"]
-      optional: true
-      tasks: [{
-        id: "4D736A613FACC41C"
-        type: "item"
-        item: "gtceu:gregsingularity_rail_waybill"
-        count: 3L
-      }]
-      rewards: [{
-        id: "417D476BF2BABFEF"
-        type: "item"
-        item: "gtceu:stainless_steel_plate"
-        count: 1
-      }]
-    }
+      id: "4D12B423FF144A42",
+      title: "Накладные на повторные рейсы",
+      description: ["{gs.q.247eb1dfbe17d8}"],
+      x: 9.11,
+      y: 2.935,
+      shape: "circle",
+      size: 0.91,
+      optional: true,
+      dependencies: ["4EF12C9F608B9D9F", "4D7BEFD3CE932B12"],
+      tasks: [
+        {
+          id: "4D736A613FACC41C",
+          type: "item",
+          item: "gtceu:gregsingularity_rail_waybill",
+          count: 3
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 5,
+          id: "417D476BF2BABFEF"
+        }
+      ]
+    },
     {
-      id: "4EA21D6B4FB2B632"
-      title: "Вагонетки для осмотра путей"
-      description: ["Собери две путевые вагонетки. Оставь их по обе стороны перегона для осмотра и ремонта."]
-      x: 1.178d
-      y: 0.818d
-      shape: "circle"
-      size: 0.910d
-      dependencies: ["4AB148067459DFF0","4B68CC0CBE01C563"]
-      optional: true
-      tasks: [{
-        id: "4CA6F53D79D60573"
-        type: "item"
-        item: "minecraft:chest_minecart"
-        count: 2L
-      }]
-      rewards: [{
-        id: "48D9EE020AA3C9B8"
-        type: "item"
-        item: "gtceu:stainless_steel_plate"
-        count: 1
-      }]
+      id: "4EA21D6B4FB2B632",
+      title: "Вагонетки для осмотра путей",
+      description: ["{gs.q.dc859ce9409706}"],
+      x: 1.178,
+      y: 0.818,
+      shape: "circle",
+      size: 0.91,
+      optional: true,
+      dependencies: ["4AB148067459DFF0", "4B68CC0CBE01C563"],
+      tasks: [
+        {
+          id: "4CA6F53D79D60573",
+          type: "item",
+          item: "minecraft:chest_minecart",
+          count: 2
+        }
+      ],
+      rewards: [
+        {
+          type: "item",
+          item: "gtceu:gregsingularity_factory_token",
+          count: 5,
+          id: "48D9EE020AA3C9B8"
+        }
+      ]
     }
   ]
 }

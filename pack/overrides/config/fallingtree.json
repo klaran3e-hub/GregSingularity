@@ -34,7 +34,7 @@
     "damageMultiplicand": 1,
     "damageRounding": "ROUND_DOWN",
     "speedMultiplicand": 0,
-    "forceToolUsage": true
+    "forceToolUsage": false
   },
   "player": {
     "allowedTags": []
