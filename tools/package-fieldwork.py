@@ -10,7 +10,7 @@ ROOT = Path(__file__).resolve().parents[1]
 PACK = ROOT / 'pack'
 # pack/overrides/kubejs holds the Core sources: build.cjs bakes its scripts, assets and data into the Core JAR.
 # The profile carries only the KubeJS config and the files the pack itself owns.
-PACK_KUBEJS = ('config/', 'assets/gregsingularity_quests/lang/', 'assets/kubejs/textures/item/steel_press_blank.png')
+PACK_KUBEJS = ('config/', 'assets/kubejs/textures/item/steel_press_blank.png')
 CORE_PROJECT = 1815128
 GREGCROPS_PROJECT = 1814088
 
