@@ -2,7 +2,7 @@
   "parent": "minecraft:block/block",
   "ambientocclusion": true,
   "textures": {
-    "particle": "minecraft:block/spruce_planks",
+    "particle": "kubejs:block/trough_plank",
     "masonry": "kubejs:block/bloomery_masonry",
     "fireclay": "kubejs:block/bloomery_fireclay",
     "scorched": "kubejs:block/bloomery_scorched",
@@ -11,7 +11,8 @@
     "cold_coals": "kubejs:block/bloomery_cold_coals",
     "live_coals": "kubejs:block/bloomery_live_coals",
     "hearthstone": "kubejs:block/bloomery_hearthstone",
-    "plank": "minecraft:block/spruce_planks"
+    "plank": "kubejs:block/trough_plank",
+    "water": "kubejs:block/trough_water"
   },
   "elements": [
     {
@@ -781,6 +782,30 @@
             1
           ],
           "texture": "#plank"
+        }
+      }
+    },
+    {
+      "name": "water",
+      "from": [
+        2,
+        8,
+        2
+      ],
+      "to": [
+        14,
+        8,
+        14
+      ],
+      "faces": {
+        "up": {
+          "uv": [
+            2,
+            2,
+            14,
+            14
+          ],
+          "texture": "#water"
         }
       }
     }

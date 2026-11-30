@@ -89,6 +89,21 @@ def lamp():
     return im
 
 
+def lamp_strip(frames=8):
+    # The lens breathes: the core and glare brighten toward white and back. Frame 0 is the base lens.
+    import math
+    base=lamp();strip=Image.new('RGBA',(16,16*frames))
+    for i in range(frames):
+        s=(1-math.cos(2*math.pi*i/frames))/2;im=base.copy();px=im.load()
+        for y in range(16):
+            for x in range(16):
+                r,g,b,a=px[x,y]
+                if (x-7.5)**2+(y-7.5)**2<=20:px[x,y]=mix((r,g,b),(236,255,248),.42*s)+(a,)
+                elif (x-7.5)**2+(y-7.5)**2<=42:px[x,y]=mix((r,g,b),(150,240,214),.25*s)+(a,)
+        strip.paste(im,(0,16*i))
+    return strip
+
+
 def flame(core,edge,seed):
     # Exhaust plume: hot along the axis, cooler flickering streaks toward the edges.
     im=Image.new('RGBA',(16,16));px=im.load()
@@ -117,3 +132,6 @@ if __name__=='__main__':
     for name,image in {'iron':iron(),'steel':steel(),'rim':rim(),'gasket':gasket(),'lamp':lamp(),'safety':safety(),
                        'flame':flame((150,226,255),(30,140,236),13),'flamehot':flame((246,255,255),(150,220,248),17)}.items():
         image.save(OUT/f'{name}.png')
+    # The lamp is animated; the console model marks its faces full bright and code lights the beacons.
+    lamp_strip().save(OUT/'lamp.png')
+    (OUT/'lamp.png.mcmeta').write_text('{"animation":{"frametime":5,"interpolate":true}}\n',encoding='utf8')

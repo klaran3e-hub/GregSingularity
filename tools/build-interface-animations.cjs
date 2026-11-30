@@ -67,8 +67,42 @@ const palette = {
   cyan: [119, 202, 220],
 }
 
-function menuPlate(relative, {primary = false, hovered = false, disabled = false} = {}) {
-  const width = 216, height = 26
+// Small square icons baked into the compact title buttons. A custom background hides the vanilla
+// ImageButton sprite, so the globe and the accessibility figure are part of the plate itself.
+const icons = {
+  language: [
+    '....#####....',
+    '..##..#..##..',
+    '.#...#.#...#.',
+    '.#..#...#..#.',
+    '#############',
+    '#...#...#...#',
+    '#...#...#...#',
+    '#...#...#...#',
+    '#############',
+    '.#..#...#..#.',
+    '.#...#.#...#.',
+    '..##..#..##..',
+    '....#####....',
+  ],
+  accessibility: [
+    '.....###.....',
+    '.....###.....',
+    '.............',
+    '.###########.',
+    '......#......',
+    '......#......',
+    '.....###.....',
+    '.....###.....',
+    '.....#.#.....',
+    '....##.##....',
+    '....#...#....',
+    '...##...##...',
+    '...#.....#...',
+  ],
+}
+
+function menuPlate(relative, {primary = false, hovered = false, disabled = false, width = 216, height = 26, icon = null} = {}) {
   const seam = primary ? palette.copper : palette.cyan
   const line = hovered ? seam : primary ? [166, 104, 55] : [65, 91, 110]
   const paint = (time, pixel) => {
@@ -81,8 +115,13 @@ function menuPlate(relative, {primary = false, hovered = false, disabled = false
         const light = Math.round(11 * (1 - y / height))
         const body = primary ? [68, 39, 29] : [17, 31, 45]
         let color = border ? palette.ink : edge ? line : body.map(v => v + light + Math.round(10 * glow))
-        if (x >= 4 && x < 8 && y >= 5 && y < 21) color = primary || hovered ? seam : [76, 112, 133]
-        if (x >= width - 13 && x < width - 6 && (y === 7 || y === 18)) color = hovered ? seam : line
+        if (icon) {
+          const rows = icons[icon], ix = x - Math.floor((width - rows[0].length) / 2), iy = y - Math.floor((height - rows.length) / 2)
+          if (rows[iy] && rows[iy][ix] === '#') color = hovered ? seam : [150, 196, 210]
+        } else {
+          if (x >= 4 && x < 8 && y >= 5 && y < height - 5) color = primary || hovered ? seam : [76, 112, 133]
+          if (x >= width - 13 && x < width - 6 && (y === 7 || y === height - 8)) color = hovered ? seam : line
+        }
         if (disabled) color = color.map(v => Math.round(17 + v * 0.32))
         pixel(x,y,...color,255)
       }
@@ -106,6 +145,12 @@ menuPlate('gtibd-interface/menu-button-hover.apng', {hovered: true})
 menuPlate('gtibd-interface/menu-button-primary.png', {primary: true})
 menuPlate('gtibd-interface/menu-button-primary-hover.apng', {primary: true, hovered: true})
 menuPlate('gtibd-interface/menu-button-inactive.png', {disabled: true})
+for (const icon of Object.keys(icons)) {
+  const size = {width: 25, height: 24, icon}
+  menuPlate(`gtibd-interface/menu-button-${icon}.png`, size)
+  menuPlate(`gtibd-interface/menu-button-${icon}-hover.apng`, {...size, hovered: true})
+  menuPlate(`gtibd-interface/menu-button-${icon}-inactive.png`, {...size, disabled: true})
+}
 scrim('gtibd-interface/menu-scrim.png', 194)
 scrim('gtibd-interface/pause-scrim.png', 226)
 

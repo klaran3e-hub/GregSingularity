@@ -260,5 +260,14 @@ writeFileSync(join(modelDir,'field_bloomery.mtl'),materials.join('\n\n')+'\n')
 writeFurnaceMesh('field_bloomery_formed',false)
 writeFurnaceMesh('field_bloomery_lit',true)
 if (!process.argv.includes('--geometry-only')) {
-const plank='minecraft:block/spruce_planks';const trough=[cube('foot_a',[0,0,2],[16,2,5],'plank'),cube('foot_b',[0,0,11],[16,2,14],'plank'),cube('floor',[1,2,1],[15,4,15],'plank'),...ring('wall',0,16,4,9,0,16,2,'plank')];for(let z=4;z<14;z+=3)trough.push(cube('sluice_'+z,[2,4,z],[14,5,z+1],'plank'));mdl('ore_washing_trough',trough,{plank,particle:plank})
+// Trough boards: 4-texel spruce planks with dark seams, grain streaks and nail heads at the board ends.
+texture('trough_plank',['2c2219','3f3024','56412d','6b5237','80633f','9a7a4f'],(x,y)=>{const board=Math.floor(y/4),row=y%4,n=noise(x,y),end=(x+board*5)%16
+ if(row===3)return 0;if(end===0)return 1;if((end===1||end===14)&&row===1)return 0;if(row===0)return n<10?4:5;if((x*3+board*7+Math.floor(n/6))%11===0)return 1;return n<6?2:n<17?3:4})
+// Opaque water surface (the trough block renders cutout), slow ripples drifting across with glints.
+texture('trough_water',['1b3550','214767','2a5a80','356e98','4784b0','68a3cc','a6d2ea'],(x,y,t)=>{const n=noise(x,y),w=Math.sin((x+y*.5+t*2)*Math.PI/4)+Math.sin((y-x*.5-t*2)*Math.PI/8)*.6
+ if(w>1.35&&n<9)return 6;return Math.max(0,Math.min(5,Math.round(2.6+w*1.2+(n<4?-1:n>19?1:0))))},8)
+const plank='kubejs:block/trough_plank',water='kubejs:block/trough_water';const trough=[cube('foot_a',[0,0,2],[16,2,5],'plank'),cube('foot_b',[0,0,11],[16,2,14],'plank'),cube('floor',[1,2,1],[15,4,15],'plank'),...ring('wall',0,16,4,9,0,16,2,'plank')];for(let z=4;z<14;z+=3)trough.push(cube('sluice_'+z,[2,4,z],[14,5,z+1],'plank'))
+// Water fills the basin just below the rim; only the top face is visible, the sluice ribs sit underneath.
+trough.push({name:'water',from:[2,8,2],to:[14,8,14],faces:{up:{uv:[2,2,14,14],texture:'#water'}}})
+mdl('ore_washing_trough',trough,{plank,water,particle:plank})
 }

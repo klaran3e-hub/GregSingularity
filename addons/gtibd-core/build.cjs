@@ -166,7 +166,9 @@ const output=process.env.GREGSINGULARITY_CORE_OUTPUT ?? path.join(root,'dist','G
 const icons=path.join(stage,'assets/kubejs/textures/item');
 for(const name of fs.readdirSync(icons).filter(name=>name.endsWith('.png'))){
  const png=fs.readFileSync(path.join(icons,name));
- if(!png.subarray(1,4).equals(Buffer.from('PNG'))||png.readUInt32BE(16)!==16||png.readUInt32BE(20)!==16)throw Error('Invalid 16x16 item sprite: '+name);
+ // Animated sprites are 16-wide vertical strips of 16x16 frames with a matching .png.mcmeta.
+ const height=png.readUInt32BE(20),animated=height>16&&height%16===0&&fs.existsSync(path.join(icons,name+'.mcmeta'));
+ if(!png.subarray(1,4).equals(Buffer.from('PNG'))||png.readUInt32BE(16)!==16||(height!==16&&!animated))throw Error('Invalid 16x16 item sprite: '+name);
 }
 const archive=path.join(output,'GregSingularity-Core-'+version+'.jar');
 const partial=archive+'.partial';
