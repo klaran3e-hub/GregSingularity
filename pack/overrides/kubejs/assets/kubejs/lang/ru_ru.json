@@ -130,7 +130,7 @@
   "item.gtceu.gregsingularity_chemical_grade_seal": "Химстойкое уплотнение",
   "item.gtceu.gregsingularity_process_commissioning_kit": "Наладочный комплект химцеха",
   "fluid.kubejs.washed_crude": "Промытая нефть",
-  "message.zero_shift.oil_found": "В чанке %1$s / %2$s найдено сырьё %3$s. Оценка запаса — %4$s операций.",
+  "message.zero_shift.oil_found": "В чанке %1$s / %2$s найдено сырьё %3$s. Оценка запаса: %4$s операций.",
   "message.zero_shift.oil_absent": "В чанке %1$s / %2$s нет доступного нефтяного месторождения.",
   "item.gtceu.gregsingularity_flint_knife": "Кремнёвый нож",
   "item.gtceu.gregsingularity_stone_hammer": "Каменный молот",
@@ -618,5 +618,11 @@
   "item.kubejs.calorite_flight_gel_bucket": "Ведро · Калоритовый лётный гель",
   "item.kubejs.survey_propellant_bucket": "Ведро · Геодезическое топливо",
   "item.kubejs.europa_transfer_medium_bucket": "Ведро · Перелётная среда «Европа»",
-  "item.kubejs.titan_flight_matrix_bucket": "Ведро · Лётная матрица «Титан»"
+  "item.kubejs.titan_flight_matrix_bucket": "Ведро · Лётная матрица «Титан»",
+  "subtitles.kubejs.fieldwork.bloom_done": "Отливка шипит в чаше",
+  "subtitles.kubejs.spaceport.ignition": "Запуск двигателей ракеты",
+  "subtitles.kubejs.spaceport.launch_roar": "Рёв ракеты",
+  "subtitles.kubejs.spaceport.clamp_release": "Шипят захваты стола",
+  "subtitles.kubejs.spaceport.pad_alarm": "Сирена стартового стола",
+  "subtitles.kubejs.suit.oxygen_low": "Мало кислорода в скафандре"
 }

@@ -11,3 +11,6 @@ https://creativecommons.org/licenses/by/3.0/
 https://creativecommons.org/licenses/by-sa/3.0/
 https://creativecommons.org/publicdomain/zero/1.0/
 Original licenses retained. The six Kenney samples were mixed to mono for positional playback. Filenames normalized for Minecraft.
+Generated for GregSingularity (procedural synthesis, tools/sounds/generate.js, same license as the pack):
+fieldwork/bloom_done, spaceport/ignition, spaceport/launch_roar, spaceport/clamp_release, spaceport/pad_alarm,
+ui/click, ui/confirm, suit/oxygen_low.

@@ -618,5 +618,11 @@
   "item.kubejs.calorite_flight_gel_bucket": "Calorite Flight Gel Bucket",
   "item.kubejs.survey_propellant_bucket": "Survey Propellant Bucket",
   "item.kubejs.europa_transfer_medium_bucket": "Europa Transfer Medium Bucket",
-  "item.kubejs.titan_flight_matrix_bucket": "Titan Flight Matrix Bucket"
+  "item.kubejs.titan_flight_matrix_bucket": "Titan Flight Matrix Bucket",
+  "subtitles.kubejs.fieldwork.bloom_done": "Casting hisses in the basin",
+  "subtitles.kubejs.spaceport.ignition": "Rocket engines ignite",
+  "subtitles.kubejs.spaceport.launch_roar": "Rocket roars",
+  "subtitles.kubejs.spaceport.clamp_release": "Pad clamps hiss",
+  "subtitles.kubejs.spaceport.pad_alarm": "Launch pad alarm",
+  "subtitles.kubejs.suit.oxygen_low": "Suit oxygen low"
 }

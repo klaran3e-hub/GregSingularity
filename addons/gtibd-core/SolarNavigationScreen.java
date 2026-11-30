@@ -7,6 +7,7 @@ import earth.terrarium.adastra.common.constants.PlanetConstants;
 import earth.terrarium.adastra.common.items.armor.SpaceSuitItem;
 import earth.terrarium.adastra.common.menus.PlanetsMenu;
 import earth.terrarium.adastra.common.planets.AdAstraData;
+import gtibd.addon.compat.feedback.Sounds;
 import java.util.ArrayList;
 import java.util.Comparator;
 import java.util.List;
@@ -14,6 +15,7 @@ import java.util.Locale;
 import net.minecraft.client.Minecraft;
 import net.minecraft.client.gui.GuiGraphics;
 import net.minecraft.client.player.AbstractClientPlayer;
+import net.minecraft.client.resources.sounds.SimpleSoundInstance;
 import net.minecraft.core.BlockPos;
 import net.minecraft.core.registries.Registries;
 import net.minecraft.network.chat.Component;
@@ -429,6 +431,7 @@ public final class SolarNavigationScreen extends PlanetsScreen {
 
     private void depart(Planet target, Arrival point) {
         if (planning != null || waitingForSite || !enabled(target) || !point.selectable) return;
+        uiSound(Sounds.UI_CONFIRM);
         if (point.station != null) landOnSpaceStation(target.dimension(), point.station);
         else if (point.pad != null) FlightNavigation.request(point.pad);
         else land(target.dimension());
@@ -522,6 +525,7 @@ public final class SolarNavigationScreen extends PlanetsScreen {
         for (int i = controls.size() - 1; i >= 0; i--) {
             Target control = controls.get(i);
             if (control.bounds.contains(x, y)) {
+                uiSound(Sounds.UI_CLICK);
                 control.action.run();
                 return true;
             }
@@ -540,6 +544,7 @@ public final class SolarNavigationScreen extends PlanetsScreen {
                 best = distance;
             }
             if (closest != null) {
+                uiSound(Sounds.UI_CLICK);
                 select(closest.body, true);
                 return true;
             }
@@ -594,6 +599,7 @@ public final class SolarNavigationScreen extends PlanetsScreen {
             return true;
         }
         if ((key == 257 || key == 335) && keyboardFocus >= 0 && keyboardFocus < controls.size()) {
+            uiSound(Sounds.UI_CLICK);
             controls.get(keyboardFocus).action.run();
             return true;
         }
@@ -702,6 +708,10 @@ public final class SolarNavigationScreen extends PlanetsScreen {
     }
 
     private net.minecraft.client.gui.Font font() { return Minecraft.m_91087_().f_91062_; }
+
+    private static void uiSound(net.minecraft.sounds.SoundEvent sound) {
+        Minecraft.m_91087_().m_91106_().m_120367_(SimpleSoundInstance.m_119755_(sound, 1, 1));
+    }
 
     private void lineText(GuiGraphics g, String value, int x, int y, int color, int width) {
         if (width <= 3) return;

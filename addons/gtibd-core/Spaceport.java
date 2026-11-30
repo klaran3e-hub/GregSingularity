@@ -3,7 +3,9 @@ package gtibd.addon;
 import earth.terrarium.adastra.common.config.AdAstraConfig;
 import earth.terrarium.adastra.common.entities.vehicles.Rocket;
 import earth.terrarium.adastra.common.items.vehicles.RocketItem;
+import earth.terrarium.botarium.common.fluid.FluidConstants;
 import earth.terrarium.botarium.common.fluid.base.FluidHolder;
+import gtibd.addon.compat.feedback.Sounds;
 import java.util.ArrayList;
 import java.util.LinkedHashMap;
 import java.util.List;
@@ -65,6 +67,8 @@ public final class Spaceport {
     static final int MINIMUM_ASCENT = 12;
     static final int LOCK_TICKS = 68;
     static final int TOWER_RELEASE_TICKS = 80;
+    // Countdown tick at which the engines light, matching the exhaust ramp in RocketExhaust.
+    private static final int IGNITION_TICKS = 38;
     static final float TOWER_TILT = 38;
     static final float TOWER_PIVOT_Y = .72f;
     private static final double TOWER_SLOPE = Math.tan(Math.toRadians(TOWER_TILT));
@@ -418,6 +422,10 @@ public final class Spaceport {
             if (rocket.isLaunching()) {
                 if (remaining == 156 || remaining == TOWER_RELEASE_TICKS || remaining == 47) hydraulic(level, at, false);
                 if (remaining == 12) hydraulic(level, at, true);
+                // The one-second klaxon repeats from the console guard opening until ignition.
+                if (remaining <= 186 && remaining > IGNITION_TICKS && (186 - remaining) % 20 == 0)
+                    level.m_5594_(null, at, Sounds.PAD_ALARM, SoundSource.BLOCKS, 2, 1);
+                if (remaining == IGNITION_TICKS) level.m_5594_(null, at, Sounds.IGNITION, SoundSource.BLOCKS, 3, 1);
             } else if (elapsed == 3 || elapsed == 26 || elapsed == LOCK_TICKS - 2) {
                 hydraulic(level, at, true);
             }
@@ -425,9 +433,7 @@ public final class Spaceport {
     }
 
     private static void hydraulic(Level level, BlockPos at, boolean lock) {
-        var sound = ForgeRegistries.SOUND_EVENTS.getValue(
-            new ResourceLocation("minecraft", lock ? "block.piston.extend" : "block.piston.contract"));
-        if (sound != null) level.m_5594_(null, at, sound, SoundSource.BLOCKS, .46f, lock ? .68f : .78f);
+        level.m_5594_(null, at, Sounds.CLAMP_RELEASE, SoundSource.BLOCKS, 1, lock ? .78f : 1);
     }
 
     private static Pad matchingPad(Rocket rocket) {
@@ -442,6 +448,34 @@ public final class Spaceport {
         if (deckDistance <= .12 || (deckDistance <= .42 && level.m_7702_(center) instanceof PadTile tile
                 && tile.isBound(rocket))) return pad;
         return null;
+    }
+
+    // Jade lines for any block of a pad. Runs on the client from the synced pad tile and rocket data.
+    public static List<Component> padTooltip(Level level, BlockPos pos) {
+        Block block = level.m_8055_(pos).m_60734_();
+        if (!(block instanceof Pad) && !(block instanceof Cell)) return List.of();
+        BlockPos center = owner(level, pos);
+        if (center == null || !(level.m_7702_(center) instanceof PadTile tile)) return List.of();
+        int tier = tile.layout().tier();
+        List<Component> lines = new ArrayList<>(3);
+        lines.add(Component.m_237110_("tooltip.gregsingularity.launch_pad.tier", roman(tier)));
+        Rocket ship = level.m_6443_(Rocket.class, new AABB(center).m_82377_(0, 1, 0),
+            rocket -> rocket.tier() == tier && !rocket.hasLaunched()).stream().findFirst().orElse(null);
+        if (ship == null) {
+            lines.add(Component.m_237115_("tooltip.gregsingularity.launch_pad.empty"));
+            return lines;
+        }
+        long fuel = FluidConstants.toMillibuckets(ship.fluid().getFluidAmount());
+        lines.add(fuel > 0 ? Component.m_237110_("tooltip.gregsingularity.launch_pad.fuel", fuel)
+            : Component.m_237115_("tooltip.gregsingularity.launch_pad.no_fuel"));
+        if (ship.isLaunching()) {
+            lines.add(Component.m_237110_("tooltip.gregsingularity.launch_pad.countdown",
+                Math.max(0, (ship.launchTicks() + 19) / 20)));
+        } else {
+            lines.add(Component.m_237115_("tooltip.gregsingularity.launch_pad."
+                + (tile.locked(ship) ? "locked" : "locking")));
+        }
+        return lines;
     }
 
     static Pad compatible(Level level, BlockPos pos, int tier) {
@@ -538,6 +572,7 @@ public final class Spaceport {
                 && clearTowerMotion(ship.m_9236_(), at, pad.layout, ship.m_9236_().m_8055_(at).m_61143_(FACING))
                 && (prepaid || ship.consumeFuel(false))) {
             recordPad(ship);
+            ship.m_9236_().m_5594_(null, at, Sounds.LAUNCH_ROAR, SoundSource.BLOCKS, 4, 1);
             FlightNavigation.remember(pilot, at, ship.tier());
             if (ship.m_9236_().m_7702_(at) instanceof PadTile tile) tile.release();
             data.m_128473_(FUEL_TYPE);

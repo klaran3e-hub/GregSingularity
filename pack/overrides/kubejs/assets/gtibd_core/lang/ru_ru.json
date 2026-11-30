@@ -1939,7 +1939,7 @@
   "tooltip.gtibd_core.pneumaticcraft.gregsingularity_mv_energy_hatch.hint": "Сборщик MV · 96 EU/т. Вход люка до 128 В и 2 А.",
   "tooltip.gtibd_core.pneumaticcraft.gregsingularity_mv_energy_hatch.kind": "Камера давления · MV",
   "tooltip.gtibd_core.pneumaticcraft.gregsingularity_mv_energy_hatch.use": "Заменяет воздушный клапан. Подведи кабель GregTech к наружной стороне.",
-  "tooltip.gtibd_core.storagedrawers.gregsingularity_drawer_cartridge.hint": "Серийный маршрут — сборщик LV, 24 EU/т.",
+  "tooltip.gtibd_core.storagedrawers.gregsingularity_drawer_cartridge.hint": "Серийный маршрут: сборщик LV, 24 EU/т.",
   "tooltip.gtibd_core.storagedrawers.gregsingularity_drawer_cartridge.kind": "Складирование",
   "tooltip.gtibd_core.storagedrawers.gregsingularity_drawer_cartridge.use": "Вставка для ящиков Storage Drawers."
 }

@@ -15,8 +15,18 @@ import com.lowdragmc.lowdraglib.gui.modular.ModularUI;
 import com.lowdragmc.lowdraglib.gui.texture.ResourceTexture;
 import com.lowdragmc.lowdraglib.gui.widget.LabelWidget;
 import com.lowdragmc.lowdraglib.gui.widget.ProgressWidget;
+import com.gregtechceu.gtceu.api.machine.trait.RecipeLogic;
+import gtibd.addon.compat.feedback.Sounds;
 import net.minecraft.core.BlockPos;
+import net.minecraft.core.Direction;
+import net.minecraft.core.particles.ParticleTypes;
 import net.minecraft.network.chat.Component;
+import net.minecraft.sounds.SoundEvents;
+import net.minecraft.sounds.SoundSource;
+import net.minecraft.util.RandomSource;
+import com.tterrag.registrate.util.nullness.NonNullUnaryOperator;
+import net.minecraft.world.level.block.state.BlockBehaviour;
+import net.minecraft.world.level.block.state.BlockState;
 import net.minecraft.world.level.block.state.properties.BooleanProperty;
 import net.minecraft.world.entity.player.Player;
 import net.minecraft.world.item.ItemStack;
@@ -109,7 +119,47 @@ public final class FieldBloomery extends PrimitiveFancyUIWorkableMachine {
 
     public static MultiblockMachineBuilder configureModel(MultiblockMachineBuilder builder) {
         builder.modelProperty(GTMachineModelProperties.IS_FORMED, Boolean.FALSE);
+        NonNullUnaryOperator<BlockBehaviour.Properties> glow = properties -> properties.m_60953_(state -> lit(state) ? 13 : 0);
+        builder.blockProp(glow);
         return builder;
+    }
+
+    private static boolean lit(BlockState state) {
+        return state.m_61138_(GTMachineModelProperties.IS_FORMED) && state.m_61143_(GTMachineModelProperties.IS_FORMED)
+            && state.m_61138_(GTMachineModelProperties.RECIPE_LOGIC_STATUS)
+            && state.m_61143_(GTMachineModelProperties.RECIPE_LOGIC_STATUS) == RecipeLogic.Status.WORKING;
+    }
+
+    // Client display tick: smoke from the stack, flames and sparks at the mouth, a campfire crackle.
+    @Override
+    public void animateTick(RandomSource random) {
+        var level = getLevel();
+        if (level == null || !lit(getBlockState())) return;
+        BlockPos pos = getPos();
+        Direction front = getFrontFacing();
+        // The stack sits one block behind the controller, its top three blocks above the controller's base.
+        BlockPos stack = pos.m_121945_(front.m_122424_());
+        for (int i = 0; i < 2; i++) {
+            level.m_6485_(ParticleTypes.f_123777_, true,
+                stack.m_123341_() + .5 + (random.m_188500_() - .5) * .3, stack.m_123342_() + 4 + random.m_188500_() * .4,
+                stack.m_123343_() + .5 + (random.m_188500_() - .5) * .3, 0, .06, 0);
+        }
+        double x = pos.m_123341_() + .5 + front.m_122429_() * .53, z = pos.m_123343_() + .5 + front.m_122431_() * .53;
+        double side = (random.m_188500_() - .5) * .5;
+        level.m_7106_(ParticleTypes.f_175834_, x + side * front.m_122431_(), pos.m_123342_() + .25 + random.m_188500_() * .3,
+            z + side * front.m_122429_(), front.m_122429_() * .01, .01, front.m_122431_() * .01);
+        if (random.m_188503_(4) == 0) level.m_7106_(ParticleTypes.f_123756_, x, pos.m_123342_() + .35, z, 0, 0, 0);
+        if (random.m_188503_(3) == 0) level.m_7785_(x, pos.m_123342_() + .5, z, SoundEvents.f_11784_, SoundSource.BLOCKS,
+            .6f + random.m_188501_() * .4f, .7f + random.m_188501_() * .5f, false);
+    }
+
+    // A finished casting drops into the basin in front of the mouth.
+    @Override
+    public void afterWorking() {
+        super.afterWorking();
+        var level = getLevel();
+        if (level != null && !level.m_5776_())
+            level.m_5594_(null, getPos().m_121945_(getFrontFacing()), Sounds.BLOOM_DONE, SoundSource.BLOCKS, 1, 1);
     }
 
     @Override

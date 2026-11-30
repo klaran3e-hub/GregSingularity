@@ -94,5 +94,76 @@
         "volume": 0.7
       }
     ]
+  },
+  "fieldwork.bloom_done": {
+    "subtitle": "subtitles.kubejs.fieldwork.bloom_done",
+    "sounds": [
+      {
+        "name": "kubejs:fieldwork/bloom_done",
+        "volume": 0.6
+      }
+    ]
+  },
+  "spaceport.ignition": {
+    "subtitle": "subtitles.kubejs.spaceport.ignition",
+    "sounds": [
+      {
+        "name": "kubejs:spaceport/ignition",
+        "volume": 0.9
+      }
+    ]
+  },
+  "spaceport.launch_roar": {
+    "subtitle": "subtitles.kubejs.spaceport.launch_roar",
+    "sounds": [
+      {
+        "name": "kubejs:spaceport/launch_roar",
+        "volume": 1.0,
+        "stream": true
+      }
+    ]
+  },
+  "spaceport.clamp_release": {
+    "subtitle": "subtitles.kubejs.spaceport.clamp_release",
+    "sounds": [
+      {
+        "name": "kubejs:spaceport/clamp_release",
+        "volume": 0.6
+      }
+    ]
+  },
+  "spaceport.pad_alarm": {
+    "subtitle": "subtitles.kubejs.spaceport.pad_alarm",
+    "sounds": [
+      {
+        "name": "kubejs:spaceport/pad_alarm",
+        "volume": 0.45
+      }
+    ]
+  },
+  "ui.click": {
+    "sounds": [
+      {
+        "name": "kubejs:ui/click",
+        "volume": 0.8
+      }
+    ]
+  },
+  "ui.confirm": {
+    "sounds": [
+      {
+        "name": "kubejs:ui/confirm",
+        "volume": 0.8
+      }
+    ]
+  },
+  "suit.oxygen_low": {
+    "subtitle": "subtitles.kubejs.suit.oxygen_low",
+    "sounds": [
+      {
+        "name": "kubejs:suit/oxygen_low",
+        "volume": 0.5
+      }
+    ]
   }
 }
