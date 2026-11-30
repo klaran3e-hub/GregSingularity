@@ -13,7 +13,11 @@
     "compat.PneumaticEnergyCapabilityMixin",
     "compat.PneumaticDynamoEuMixin",
     "compat.PneumaticPressureHatchMixin",
-    "compat.PneumaticHatchBlockEntityMixin"
+    "compat.PneumaticHatchBlockEntityMixin",
+    "compat.PipioFilterSizeMixin",
+    "compat.PipioFilterMenuMixin",
+    "compat.DrawerLockToggleMixin",
+    "compat.DrawerLockExtractionMixin"
   ],
   "client": [
     "WorldEntryMixin",
@@ -34,7 +38,8 @@
     "compat.ShaderShadowOptionsMixin",
     "compat.ShaderShadowIntervalMixin",
     "compat.PlanetSkyAlphaMixin",
-    "lighting.BloomeryModelLightingMixin"
+    "lighting.BloomeryModelLightingMixin",
+    "compat.PipioFilterScreenMixin"
   ],
   "injectors": {
     "defaultRequire": 1

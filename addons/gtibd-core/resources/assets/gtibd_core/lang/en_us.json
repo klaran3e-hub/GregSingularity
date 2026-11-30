@@ -27,5 +27,7 @@
   "gregsingularity.mallet.built": "Multiblock assembled.",
   "gregsingularity.mallet.blocked": "The site is blocked, protected or outside loaded chunks.",
   "gregsingularity.mallet.mismatch": "The preview does not match the controller or the existing blocks.",
-  "gregsingularity.mallet.missing": "Missing %1$s × %2$s. Other missing block types: %3$s."
+  "gregsingularity.mallet.missing": "Missing %1$s × %2$s. Other missing block types: %3$s.",
+  "message.gregsingularity.drawer_locked": "Drawer locked: pipes and ME buses can no longer take items",
+  "message.gregsingularity.drawer_unlocked": "Drawer unlocked: pipes can take items again"
 }

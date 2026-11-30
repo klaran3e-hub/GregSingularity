@@ -14,7 +14,7 @@ const mods=process.argv[2]||path.join(root,'.dev/toolbatch-qa/mods');
 const compatibility=path.join(__dirname,'compat');
 const compatibilitySources=fs.readdirSync(compatibility,{recursive:true})
  .filter(name=>name.endsWith('.java')).map(name=>path.join(compatibility,name)).sort();
-const dependencies=['kubejs-forge-','rhino-forge-','ad_astra-forge-','botarium-forge-','resourcefullib-forge-','gtceu-','jei-','Jade-','pneumaticcraft-repressurized-'].map(prefix=>{const match=fs.readdirSync(mods).filter(n=>n.startsWith(prefix)&&n.endsWith('.jar'));if(match.length!==1)throw Error('Expected one '+prefix+' dependency');return path.resolve(mods,match[0])});
+const dependencies=['kubejs-forge-','rhino-forge-','ad_astra-forge-','botarium-forge-','resourcefullib-forge-','gtceu-','jei-','Jade-','pneumaticcraft-repressurized-','StorageDrawers-forge-'].map(prefix=>{const match=fs.readdirSync(mods).filter(n=>n.startsWith(prefix)&&n.endsWith('.jar'));if(match.length!==1)throw Error('Expected one '+prefix+' dependency');return path.resolve(mods,match[0])});
 const pipioName=fs.readdirSync(mods).find(name=>/^PipIO-1\.20\.1-1\.1\.1\.jar$/i.test(name));
 if(!pipioName)throw Error('Expected PipIO 1.1.1 for Forge 1.20.1 in '+mods);
 const pipio=path.resolve(mods,pipioName);

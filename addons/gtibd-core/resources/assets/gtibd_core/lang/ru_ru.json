@@ -65,5 +65,7 @@
   "gregsingularity.mallet.built": "Многоблок собран.",
   "gregsingularity.mallet.blocked": "Участок занят, защищён или выходит за пределы загруженных чанков.",
   "gregsingularity.mallet.mismatch": "Предпросмотр не совпадает с контроллером или уже установленными блоками.",
-  "gregsingularity.mallet.missing": "Не хватает %1$s × %2$s. Других недостающих типов блоков: %3$s."
+  "gregsingularity.mallet.missing": "Не хватает %1$s × %2$s. Других недостающих типов блоков: %3$s.",
+  "message.gregsingularity.drawer_locked": "Ящик заперт: трубы и шины ME больше не забирают предметы",
+  "message.gregsingularity.drawer_unlocked": "Ящик открыт: трубы снова забирают предметы"
 }
