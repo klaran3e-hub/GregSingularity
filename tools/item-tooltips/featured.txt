@@ -14,7 +14,7 @@ gtibd_core:surveyor|Доставляет экспедицию к соляным 
 @Обогащение · Марс · EV|Ore processing · Mars · EV
 mill_mars_heavy|Выщелачивается с сырым острумом в реакторе на Марсе.|Leach with raw ostrum in a chemical reactor on Mars.|На одну порцию нужно 625 мБ серной кислоты.|One batch takes 625 mB of sulfuric acid.
 @Складирование|Storage
-storagedrawers:gregsingularity_drawer_cartridge|Вставка для ящиков Storage Drawers.|A cartridge for Storage Drawers.|Серийный маршрут — сборщик LV, 24 EU/т.|Batch route: LV Assembler, 24 EU/t.
+storagedrawers:gregsingularity_drawer_cartridge|Вставка для ящиков Storage Drawers.|A cartridge for Storage Drawers.|Серийный маршрут: сборщик LV, 24 EU/т.|Batch route: LV Assembler, 24 EU/t.
 @Огнеупоры|Refractories
 gtceu:gregsingularity_fired_refractory_liner|Обожжённая вставка для высокотемпературных узлов.|A fired lining for high-temperature assemblies.|Обжиг в печи или плавильне сплавов MV, 96 EU/т.|Fire in a furnace or an MV Alloy Smelter, 96 EU/t.
 @Камера давления · MV|Pressure chamber · MV
