@@ -8,8 +8,9 @@ from zipfile import ZIP_DEFLATED, ZipFile
 
 ROOT = Path(__file__).resolve().parents[1]
 PACK = ROOT / 'pack'
-# Core ships the KubeJS scripts. The pack keeps only its own assets and config under kubejs.
-SCRIPTS = ('server_scripts', 'startup_scripts', 'client_scripts')
+# pack/overrides/kubejs holds the Core sources: build.cjs bakes its scripts, assets and data into the Core JAR.
+# The profile carries only the KubeJS config and the files the pack itself owns.
+PACK_KUBEJS = ('config/', 'assets/gregsingularity_quests/lang/', 'assets/kubejs/textures/item/steel_press_blank.png')
 CORE_PROJECT = 1815128
 GREGCROPS_PROJECT = 1814088
 
@@ -54,7 +55,7 @@ def package(core=None, core_file_id=None):
                 parts = entry.relative_to(overrides).parts
                 if any(part.startswith('.') for part in parts):
                     continue
-                if len(parts) > 1 and parts[0] == 'kubejs' and parts[1] in SCRIPTS:
+                if parts[0] == 'kubejs' and not '/'.join(parts[1:]).startswith(PACK_KUBEJS):
                     continue
                 out.write(entry, entry.relative_to(PACK).as_posix())
             if not core_pins:

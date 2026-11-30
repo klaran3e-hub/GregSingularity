@@ -1,2 +1,15 @@
+# Local client/server profiles and release builds (releases go to GitHub Releases and CurseForge)
 .dev/
+_.dev/
 dist/
+logs/
+*.log
+
+# Build and tool caches
+__pycache__/
+.gradle/
+build/
+
+# Stale GregCrops stub: the real sources live in the GregCrops-Addon repository
+addons/gtibd-crops/
+addons/gtibd-jei-batch/
