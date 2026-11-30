@@ -431,6 +431,21 @@ const industrialOffers = {
 
 const tierValue = new Map(shelves.map(([chapter], index) => [chapter, Math.min(18, 2 + 2 * index)]));
 
+// Early side chapters run alongside the start and steam shelves, so they pay like the start shelf.
+// At 5 tokens a quest, woodworking and drawers alone used to fund every steam machine in the shop.
+export const sideChapters = new Set(['woodworking', 'drawers', 'masonry', 'forestry', 'gregcrops', 'railway']);
+export const sideChapterBase = 1;
+export const otherChapterBase = 5;
+// A machine or part from an industrial offer is sold only after the player obtained one in its chapter.
+export const industrialProducts = new Map(Object.entries(industrialOffers)
+  .flatMap(([chapter, offers]) => offers.map(([, id]) => [chapter + '|' + id, {chapter, id}])));
+
+function chapterBase(chapter) {
+  if (tierValue.has(chapter)) return tierValue.get(chapter);
+  if (chapter.startsWith('post_uv') || chapter === 'final_operation') return 18;
+  return sideChapters.has(chapter) ? sideChapterBase : otherChapterBase;
+}
+
 export function buildFactoryShop({ add, find, item, chapters, check }) {
   const shop = 'factory_shop';
   chapters.set(shop, {filename: shop, title: 'Заводской магазин', icon: factoryToken, quests: []});
@@ -450,9 +465,13 @@ export function buildFactoryShop({ add, find, item, chapters, check }) {
       throw new Error('Duplicate shop product in ' + chapter);
     }
     stock.forEach(([name, id, quantity, cost], index) => {
+      let firstBuilt = null;
+      if (industrialProducts.has(chapter + '|' + id)) {
+        try { firstBuilt = find(chapter, id); } catch { firstBuilt = null; }
+      }
       add(shop, 'shop-buy-' + chapter + '-' + id.split(':')[1], name + ' ×' + quantity,
         'Цена: ' + cost + ' жет. После оплаты нажми кнопку получения. Следующая покупка доступна через 10 секунд.',
-        [shelf], [{...item(factoryToken, cost), consume_items: true}], [item(id, quantity)], {
+        firstBuilt ? [shelf, firstBuilt] : [shelf], [{...item(factoryToken, cost), consume_items: true}], [item(id, quantity)], {
           position: {x: 2.2 + (index % 5) * 1.85, y: y + Math.floor(index / 5) * 1.65},
           properties: {storePurchase: true, repeatSeconds: 10, icon: id}
         });
@@ -470,7 +489,7 @@ export function useTokenRewards(chapters, item) {
   for (const [chapter, data] of chapters) {
     for (const quest of data.quests) {
       if (quest.storePurchase) continue;
-      const base = tierValue.get(chapter) ?? (chapter.startsWith('post_uv') || chapter === 'final_operation' ? 18 : 5);
+      const base = chapterBase(chapter);
       const work = quest.tasks.some(task => task.type === 'structure' || task.type === 'dimension') ? 2 : 0;
       const supplied = Math.min(4, Math.max(0, (quest.rewards?.length ?? 0) - 1) + Math.max(0, quest.tasks.length - 1));
       quest.rewards = [item(factoryToken, quest.tokenPay ?? (base + work + supplied))];
