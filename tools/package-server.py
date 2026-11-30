@@ -28,8 +28,8 @@ CLIENT_ONLY = {
     1688083: 'Emberlens', 686911: 'ImmediatelyFast', 448233: 'Entity Culling', 1700987: 'MezzConfigGUI',
     250398: 'Controlling', 858542: 'Searchables',
 }
-# Admin tools that belong on the server only: (project, file).
-SERVER_ONLY = [(225608, 4586218)]  # WorldEdit 7.2.15
+# Mods that belong on the server only: (project, file).
+SERVER_ONLY = []
 
 
 def api(path):
