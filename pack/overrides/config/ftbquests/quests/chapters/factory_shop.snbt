@@ -1080,7 +1080,7 @@
       size: 1,
       optional: true,
       icon: "gtceu:tin_single_cable",
-      dependencies: ["4BFB8E38A7047EA9"],
+      dependencies: ["4BFB8E38A7047EA9", "483DC5169C43ED8D"],
       can_repeat: true,
       repeat_cooldown: 10,
       tasks: [
@@ -1368,7 +1368,7 @@
       size: 1,
       optional: true,
       icon: "gtceu:rubber_plate",
-      dependencies: ["4BFB8E38A7047EA9"],
+      dependencies: ["4BFB8E38A7047EA9", "483DC5169C43ED8D"],
       can_repeat: true,
       repeat_cooldown: 10,
       tasks: [

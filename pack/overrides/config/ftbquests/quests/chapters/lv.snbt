@@ -796,7 +796,7 @@
           id: "43AD981E9B10829F",
           type: "item",
           item: "gtceu:tin_single_cable",
-          count: 16
+          count: 8
         }
       ],
       rewards: [
@@ -1498,7 +1498,7 @@
       shape: "circle",
       size: 0.91,
       optional: true,
-      dependencies: ["4CC8AB5DFBC80996", "4386D434088CF29C", "4FCC63C022147426", "46894CF1BA803E52"],
+      dependencies: ["4CC8AB5DFBC80996", "4386D434088CF29C", "4FCC63C022147426", "46894CF1BA803E52", "483DC5169C43ED8D"],
       tasks: [
         {
           id: "4EAA6A4F5AC2F492",

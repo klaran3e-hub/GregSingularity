@@ -619,10 +619,14 @@ function balanceRecipes(catalog, add, remove) {
     machineItem('gtceu:tin_plate', 2), machineItem('minecraft:glass_pane'), machineItem('gtceu:rubber_plate')
   ], item('gtceu:universal_fluid_cell'), 120, 24);
 
-  // This feedstock comes from the existing steam extractor recipe and predates LV.
+  // Rubber sheets come from liquid rubber (LV chemical reactor, then the fluid solidifier or cutter). The only
+  // other source is this deliberately poor bootstrap: three sticky resin per sheet, against three sheets per resin
+  // through the reactor. It exists so the first tin cables, and with them the reactor, can be built.
   add['zero_shift:alloy_smelter/workshop/cure_rubber_sheets'] = route('alloy_smelter', [
-    machineItem(gs('insulating_gum'), 2)
-  ], item('gtceu:rubber_plate', 2), 160, 4);
+    machineItem(gs('insulating_gum'), 6)
+  ], item('gtceu:rubber_plate'), 600, 4);
+  remove.push('gtceu:alloy_smelter/rubber_sheet', 'gtceu:alloy_smelter/rubber_bar',
+    'gtceu:extruder/extrude_rubber_to_plate', 'gtceu:extruder/extrude_rubber_dust_to_plate');
 
   add['zero_shift:lv/wrap_tin_cable'] = {
     type:'minecraft:crafting_shapeless', category:'misc',
