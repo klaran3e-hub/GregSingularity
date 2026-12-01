@@ -5672,7 +5672,7 @@
       size: 1,
       optional: true,
       icon: "gtceu:gregsingularity_sealed_boiler_joint",
-      dependencies: ["4AA40E9198CDBB89", "4950A05DC49E2608"],
+      dependencies: ["4AA40E9198CDBB89"],
       can_repeat: true,
       repeat_cooldown: 10,
       tasks: [{type: "item", item: "gtceu:gregsingularity_factory_token", count: 28, consume_items: true, id: "419D0F778FD0D425"}],
