@@ -11,8 +11,8 @@
   },
   "manifestType": "minecraftModpack",
   "manifestVersion": 1,
-  "name": "GregSingularity 0.3.1",
-  "version": "0.3.1",
+  "name": "GregSingularity 0.3.2",
+  "version": "0.3.2",
   "author": "",
   "overrides": "overrides",
   "files": [
@@ -482,7 +482,7 @@
     },
     {
       "projectID": 1814088,
-      "fileID": 9927747,
+      "fileID": 9949310,
       "required": true,
       "isLocked": false
     },
