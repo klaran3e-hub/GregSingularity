@@ -39,5 +39,16 @@
   "gregsingularity.mallet.mismatch": "The preview does not match the controller or the existing blocks.",
   "gregsingularity.mallet.missing": "Missing %1$s × %2$s. Other missing block types: %3$s.",
   "message.gregsingularity.drawer_locked": "Drawer locked: pipes and ME buses can no longer take items",
-  "message.gregsingularity.drawer_unlocked": "Drawer unlocked: pipes can take items again"
+  "message.gregsingularity.drawer_unlocked": "Drawer unlocked: pipes can take items again",
+  "jei.gregsingularity.tarred_cloth.1": "Insulation for the first cables, before liquid rubber.",
+  "jei.gregsingularity.tarred_cloth.2": "By hand: 3 white carpets and a bucket of creosote from the coke oven give 3 strips. A chemical bath makes one strip from a carpet and 250 mB of creosote.",
+  "jei.gregsingularity.tarred_cloth.3": "A tin or red alloy wire with 2 strips and a string becomes a single cable.",
+  "jei.gregsingularity.first_cable.1": "Early cables are wrapped by hand: wire, 2 strips of tarred cloth and a string.",
+  "jei.gregsingularity.first_cable.2": "After the chemical reactor, an assembler insulates every cable with liquid rubber, which is cheaper.",
+  "jei.gregsingularity.drawer_lock.1": "Sneak and right click a filled slot with an empty hand to lock it. A padlock appears on the label.",
+  "jei.gregsingularity.drawer_lock.2": "Pipes, conduits and ME storage buses cannot take items from a locked slot. Deliveries still arrive and players can still take items by hand.",
+  "jei.gregsingularity.drawer_lock.3": "Each slot locks separately. Repeat the click to unlock.",
+  "jei.gregsingularity.drawer_lock_compacting.1": "Sneak and right click a filled slot with an empty hand to lock the drawer against pipe extraction.",
+  "jei.gregsingularity.drawer_lock_compacting.2": "Compacting drawers share one storage, so the whole drawer locks at once. Players can still take items by hand.",
+  "jei.gregsingularity.drawer_lock_compacting.3": "The lock also keeps the item type when the drawer empties, like the Storage Drawers key."
 }
