@@ -28,6 +28,35 @@ CLIENT_ONLY = {
     1688083: 'Emberlens', 686911: 'ImmediatelyFast', 448233: 'Entity Culling', 1700987: 'MezzConfigGUI',
     250398: 'Controlling', 858542: 'Searchables',
 }
+# Starting server settings for a GregTech factory pack. Only the zip carries them, so QA folders keep their own.
+SERVER_PROPERTIES = """# GregSingularity defaults. Change freely; the pack does not overwrite this file.
+motd=GregSingularity
+# Factories keep many block entities ticking: a shorter simulation distance saves the most server time.
+view-distance=8
+simulation-distance=6
+# Writing chunks asynchronously avoids stalls on autosave.
+sync-chunk-writes=false
+# Large GregTech multiblocks and backups can hold a tick longer than the watchdog allows.
+max-tick-time=-1
+# Ad Astra jetpacks and space suits fly.
+allow-flight=true
+spawn-protection=0
+"""
+# Memory and GC flags for Forge's run scripts, so the server starts with enough memory.
+USER_JVM_ARGS = """# GregSingularity: memory and garbage collector settings for run.bat / run.sh.
+-Xms6G
+-Xmx6G
+-XX:+UseG1GC
+-XX:+ParallelRefProcEnabled
+-XX:MaxGCPauseMillis=200
+-XX:+UnlockExperimentalVMOptions
+-XX:+DisableExplicitGC
+-XX:G1NewSizePercent=30
+-XX:G1MaxNewSizePercent=40
+-XX:G1HeapRegionSize=8M
+-XX:G1ReservePercent=20
+-XX:InitiatingHeapOccupancyPercent=15
+"""
 # Mods that belong on the server only: (project, file).
 SERVER_ONLY = []
 
@@ -85,13 +114,18 @@ def package(core, folder=None):
         entries.append((jar, 'mods/' + jar.name.split('-', 2)[2]))
     entries.append((core, 'mods/' + core.name))
     readme = ('GregSingularity %s server\n\nInstall Forge %s with its installer (--installServer) into this folder,\n'
-              'accept eula.txt and start the server with at least 6 GB of memory (-Xmx6G or more).\n'
+              'accept eula.txt and start it with run.bat or run.sh.\n'
+              'user_jvm_args.txt gives the server 6 GB of memory and tuned garbage collection; raise -Xmx there\n'
+              'for large bases. If the installer replaced that file, copy the lines back from this zip.\n'
+              'server.properties holds tuned defaults: simulation distance 6, async chunk writes, flight allowed.\n'
               'Clients need the GregSingularity %s modpack from CurseForge.\n') % (version, FORGE, version)
     output = ROOT / 'dist' / ('GregSingularity-%s-server' % version)
     output.mkdir(parents=True, exist_ok=True)
     target = output / ('GregSingularity-%s-server.zip' % version)
     with ZipFile(target, 'w', compression=ZIP_DEFLATED, compresslevel=6) as out:
         out.writestr('README.txt', readme)
+        out.writestr('server.properties', SERVER_PROPERTIES)
+        out.writestr('user_jvm_args.txt', USER_JVM_ARGS)
         for source, name in entries:
             out.write(source, name)
     if folder is not None:

@@ -1,2 +1,4 @@
 # The branded resource-loading screen takes over as soon as Minecraft's window opens.
 earlyWindowControl = false
+# Mod update checks only add web requests to every launch; the pack pins its mod versions.
+versionCheck = false

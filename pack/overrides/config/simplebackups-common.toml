@@ -1,0 +1,5 @@
+# GregSingularity: back up only the files that changed since the last full backup, with a full backup once a week.
+# Full zips of a large factory world every two hours stall the game; fast compression keeps backups short.
+backupType = "MODIFIED_SINCE_FULL"
+fullBackupTimer = 10080
+compressionLevel = 1
